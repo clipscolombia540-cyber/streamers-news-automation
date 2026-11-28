@@ -1,6 +1,17 @@
 {
-  "actualizado": "2026-11-28T11:43:48.684244-05:00",
+  "actualizado": "2026-11-28T18:29:16.939880-05:00",
   "series": [
+    {
+      "nombre": "STAR FINDS KIWI 🤧😭 in MINECRAFT SAGA",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-11-28T18:29:16.939880-05:00",
+      "ultima_deteccion": "2026-11-28T18:29:16.939880-05:00",
+      "canal_muestra": "Enano Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=I-ZXBmt2By4"
+      ]
+    },
     {
       "nombre": "¡GTA 6 incluye insultos colombianos! Reacción a los videos más virales El Gallo",
       "tipo": "serie_o_tema_candidato",
