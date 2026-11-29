@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 29/11/2026 11:50 AM (hora de Colombia)
+Actualizado: 29/11/2026 06:51 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 12.
-Noticias recientes: 7.
-Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 4, Emergente por verificar: 1.
+Clips incluidos: 10.
+Noticias recientes: 6.
+Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 5, Emergente por verificar: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -15,9 +15,9 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 4, Emergente
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos Minecraft
 - Canal que publico: Enano Clips
-- Publicado: 28/11/2026 06:00 PM
+- Publicado: 28/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 7.405
+- Vistas reportadas por YouTube: 9.450
 - Puntaje heurístico de interés: 5
 - Enlace directo: https://www.youtube.com/watch?v=I-ZXBmt2By4
 
@@ -27,7 +27,7 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 4, Emergente
 - Canal que publico: rdjavifan.10k_live
 - Publicado: 28/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 76
+- Vistas reportadas por YouTube: 80
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=qBW3repa61Y
 
@@ -35,39 +35,11 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 4, Emergente
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos Minecraft
 - Canal que publico: ClippeRRs
-- Publicado: 28/11/2026 05:00 PM
+- Publicado: 28/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 16
+- Vistas reportadas por YouTube: 19
 - Puntaje heurístico de interés: 1
 - Enlace directo: https://www.youtube.com/watch?v=s40qZhWoKy0
-
-### WEST HASN'T FORGOTTEN MILI.... 😬 DROPPING PERSONAL BOMBS WITH THE CREW | Samulx
-- Categoria: Clip de terceros
-- Creador/canal detectado: Samulx
-- Canal que publico: Canal no identificado
-- Publicado: 29/11/2026 11:10 AM
-- Fuente: YouTube / yt-dlp
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=1s_ZZM52d5U
-
-### REACTING TO THE ICEBERG OF EVENTS THAT HAPPENED ON STREAM 😰 - Pelicanger Extra
-- Categoria: Clip de terceros
-- Creador/canal detectado: Pelicanger
-- Canal que publico: Canal no identificado
-- Publicado: 28/11/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=qMTGzH-BvR8
-
-### LA NOVIA DEL REYDELACITY ESTA EMBARAZADA 😯 REY SERA PADRE?
-- Categoria: Clip de terceros
-- Creador/canal detectado: Rey de la City
-- Canal que publico: 𝑪𝒍𝒊𝒑𝒔 𝑫𝒐𝒎𝒊𝒏𝒊𝒄𝒂𝒏𝒐 𝑪𝒊𝒕𝒚
-- Publicado: 28/11/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 35
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=UZWBbwgunNI
 
 ### 😂 ¡EL ROBOT LE DIO UNA PATADA A WESTCOL! 🤖💥 #Shorts
 - Categoria: Clip de terceros
@@ -79,27 +51,38 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 4, Emergente
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=OPiNus7jCRA
 
-### 🥵WE BUILT THE WORST SQUAD OF NOOBS WITH CARE HUEVO😂|Mrstiven
+### Pelicanger en GTA VI | Los mejores momentos #1
 - Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: MR Moroclips
-- Creador relacionado en el título: MrStivenTC
-- Canal que publico: MR Moroclips
-- Publicado: 27/11/2026 07:00 PM
+- Creador/canal detectado: Cuenta de clips: COLGamerClips
+- Creador relacionado en el título: Pelicanger
+- Canal que publico: COLGamerClips
+- Publicado: 28/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 26.733
-- Puntaje heurístico de interés: 6
-- Enlace directo: https://www.youtube.com/watch?v=vPiOpo9S14U
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 3
+- Enlace directo: https://www.youtube.com/watch?v=2q9cS4XDihk
 
 ### MR STIVEN FUTBOL BOX CON TATA Y LOS PANAS
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: MRSTIVEN TC CLIPSS
 - Creador relacionado en el título: MrStivenTC
 - Canal que publico: MRSTIVEN TC CLIPSS
-- Publicado: 28/11/2026 07:00 PM
+- Publicado: 27/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3.608
+- Vistas reportadas por YouTube: 3.744
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=qSPJGto8eGM
+
+### CONCIERTO DE NTG EN EL BACKSTAGE.🔥YKJUNNA,CHUCKY73,MESSIAH TODOS LOS ARTISTAS DE NYC🗽|REY DE LA CITY
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Reydelacityclips
+- Creador relacionado en el título: Rey de la City
+- Canal que publico: Reydelacityclips
+- Publicado: 29/11/2026 03:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 28
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=SvkD-H-qhzs
 
 ### Chanty y Laura se fueron de compras: ¡más de un MILLÓN en el mercado!
 - Categoria: Cuenta de clips
@@ -108,7 +91,7 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 4, Emergente
 - Canal que publico: Clips de Streamers
 - Publicado: 28/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 16
+- Vistas reportadas por YouTube: 47
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=I4dOy_8uQ_E
 
@@ -129,7 +112,7 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 4, Emergente
 - Canal que publico: Solo West
 - Publicado: 28/11/2026 11:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
+- Vistas reportadas por YouTube: 3
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=dtfoHYmt2tI
 
@@ -167,36 +150,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=s40qZhWoKy0
 
-### WEST HASN'T FORGOTTEN MILI.... 😬 DROPPING PERSONAL BOMBS WITH THE CREW | Samulx
-- **Gancho A:** ¿Ya habías visto este momento de Samulx? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Samulx.
-- **Título sugerido:** WEST HASN'T FORGOTTEN MILI.... 😬 DROPPING PERSONAL BOMBS WITH THE CREW | Samulx
-- **Texto en pantalla:** WEST HASN'T FORGOTTEN MILI.... 😬 DROPPING PERSONAL BOMBS WITH THE CREW
-- **Descripción:** Fragmento relacionado con Samulx. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=1s_ZZM52d5U
-
-### REACTING TO THE ICEBERG OF EVENTS THAT HAPPENED ON STREAM 😰 - Pelicanger Extra
-- **Gancho A:** ¿Ya habías visto este momento de Pelicanger? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Pelicanger.
-- **Título sugerido:** REACTING TO THE ICEBERG OF EVENTS THAT HAPPENED ON STREAM 😰 - Pelicanger Extra
-- **Texto en pantalla:** REACTING TO THE ICEBERG OF EVENTS THAT HAPPENED ON STREAM 😰 - Pelicang
-- **Descripción:** Fragmento relacionado con Pelicanger. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=qMTGzH-BvR8
-
-### LA NOVIA DEL REYDELACITY ESTA EMBARAZADA 😯 REY SERA PADRE?
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** LA NOVIA DEL REYDELACITY ESTA EMBARAZADA 😯 REY SERA PADRE?
-- **Texto en pantalla:** LA NOVIA DEL REYDELACITY ESTA EMBARAZADA 😯 REY SERA PADRE?
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=UZWBbwgunNI
-
 ### 😂 ¡EL ROBOT LE DIO UNA PATADA A WESTCOL! 🤖💥 #Shorts
 - **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -207,15 +160,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=OPiNus7jCRA
 
-### 🥵WE BUILT THE WORST SQUAD OF NOOBS WITH CARE HUEVO😂|Mrstiven
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+### Pelicanger en GTA VI | Los mejores momentos #1
+- **Gancho A:** ¿Ya habías visto este momento de Pelicanger? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** 🥵WE BUILT THE WORST SQUAD OF NOOBS WITH CARE HUEVO😂|Mrstiven
-- **Texto en pantalla:** 🥵WE BUILT THE WORST SQUAD OF NOOBS WITH CARE HUEVO😂|Mrstiven
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Pelicanger.
+- **Título sugerido:** Pelicanger en GTA VI | Los mejores momentos #1
+- **Texto en pantalla:** Pelicanger en GTA VI | Los mejores momentos #1
+- **Descripción:** Fragmento relacionado con Pelicanger. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=vPiOpo9S14U
+- **Fuente original:** https://www.youtube.com/watch?v=2q9cS4XDihk
 
 ### MR STIVEN FUTBOL BOX CON TATA Y LOS PANAS
 - **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
@@ -226,6 +179,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=qSPJGto8eGM
+
+### CONCIERTO DE NTG EN EL BACKSTAGE.🔥YKJUNNA,CHUCKY73,MESSIAH TODOS LOS ARTISTAS DE NYC🗽|REY DE LA CITY
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** CONCIERTO DE NTG EN EL BACKSTAGE.🔥YKJUNNA,CHUCKY73,MESSIAH TODOS LOS ARTISTAS DE NYC🗽|REY DE LA CITY
+- **Texto en pantalla:** CONCIERTO DE NTG EN EL BACKSTAGE.🔥YKJUNNA,CHUCKY73,MESSIAH TODOS LOS A
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=SvkD-H-qhzs
 
 ### Chanty y Laura se fueron de compras: ¡más de un MILLÓN en el mercado!
 - **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
@@ -259,13 +222,12 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 ## Noticias y contexto
 
+- **[Creadores] Westcol presumió su millonario regalo de Navidad; habría lanzado indirecta a Luisa Castro - La Kalle** — 29/11/2026 02:09 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaEhaSHJBeTBPMTRaSXdoMnhrVF9ERThVckhIRDZlUzV5UlRWYXZBdGkxYmxkdEtVMjhTeE02aHpaRnVxYjFZNWJlOXp4bUJDWFhZVHIzSm1rT3lYakRCYjhNRmk1bTJjWlhGZUtaZXNxWXBLV25uNlI3TEN5eW1ucFlTN0J4YzVORHJKR1QwZC01U2Q1ZndwcUw5eF9ibEFLZldSYzZHOVBZaEl5djlDQUVPdzVLWU5iRGFrV2hONEpWY21QdlBGYUFEaGdmb1l3VENybzFVMlpJeGdyQXhucVdn?oc=5)
+- **[Creadores] La Liendra quiso sorprender a Dani Duke por su cumpleaños, pero por un error le salio mal - HSB Noticias** — 29/11/2026 02:05 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUGd6NzU0UGZLV2xObDJwZ1hldFVMS1hIZDR5bnFXNmI3dE9jakFQQkZNcE1tdWpvSExWYlhtVWZ2bFZnUnk1QktRS20yZ0hQc1pSVlk5N0hCanhSeVgzTUpNb01ENlZ1Q2REZDdmT3hXSlRON3M5Qk1EdE5PYWJJV3RnWjk3TGtLNm9wamhxWmRrZS1zVndQbVlndEVHSVE3QzBTSDRpQ0QwTUszZTBFdlh1amJJaTBuUFh0Z0xVUUJKekVaTFhPSnRHOXVGcHVHVmluYVdSTFdaWXNBT1RITHhnQkNJcGpCT1dLdWVTQ1RfZ2J0?oc=5)
 - **[Creadores] ¿Sheila Gandara, ex de Juanda Caribe, se comprometió? Foto ha causado polémica en redes - Vibra** — 29/11/2026 10:13 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiwFBVV95cUxORnhGMjZsNGJodHhoRHh6S2RZWmlGamg4Wmh6QTJvU2lMb1hOVjdrWm41TWVja1BIaDJVNXUzck8xUjlDODVybzFlVzNVbUdNb0IyQjlKV1NQZXI2MF9LMHlBNGE1TEQtanpReXZrR0FzSjhrZUVXem00c3NXX2lLYUdPcmlwS3ZXX1lv?oc=5)
 - **[Creadores] Westcol reveló reclamación de $54 millones por daños en Guatapé: “Se van a quedar aterrados” - Revista Semana** — 28/11/2026 08:04 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmx4YUs1TFVGUWtaRzEyemJDNlIzZWZnWklwWUgyWEVZYlFhRGZIclNDRlV4RUIxMm93LUJsUTNtRmdEYWJtUUREZGNETkJzSkRtVHlqUnhvVmJWdUpneEFuUVNvMEt1b0pjOE9RenJ4TDJoanc0TkpIMU5WTUpOQ2J1OWY0d2wtSElfRzRodFZKVXA0ekZzaGpkaUFVS292T0RmRlRMZHdMbXpoTjNLYnVLaldQNG5XQ3lRZmwtM1JXc2E0RWxjLXpLcjVqWjZ4VmVOU9IB1AFBVV95cUxPRmx4YUs1TFVGUWtaRzEyemJDNlIzZWZnWklwWUgyWEVZYlFhRGZIclNDRlV4RUIxMm93LUJsUTNtRmdEYWJtUUREZGNETkJzSkRtVHlqUnhvVmJWdUpneEFuUVNvMEt1b0pjOE9RenJ4TDJoanc0TkpIMU5WTUpOQ2J1OWY0d2wtSElfRzRodFZKVXA0ekZzaGpkaUFVS292T0RmRlRMZHdMbXpoTjNLYnVLaldQNG5XQ3lRZmwtM1JXc2E0RWxjLXpLcjVqWjZ4VmVOUw?oc=5)
-- **[Creadores] Westcol reveló la millonaria cuenta que pagó por los daños de su viaje a Guatapé - Minuto30** — 28/11/2026 07:00 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRnRuRjREZE91U3dVbVdwN3BReXdLaUhWNlJuRFY2MDhCb2I2RkRjV05XQkhjM2pWaTlxTzdXTmRMRkxTYm0zWG9taXNic0dpdVRSalRNVXROOVhxSmxZUmNfeFQ3clZpZzM3bUhlNHFPbGYxR3d1UktqbFZsUHdJbUphZEJNc0RxSWtRdUFST1F3NGZrME12OVRiekk4T2RDdGp2bFF5bU5WdVI5aS01VGZGTTQ?oc=5)
 - **[Creadores] La Liendra quiso sorprender a Dani Duke por su cumpleaños con torta y canción: le salió mal - Infobae** — 28/11/2026 04:13 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMizAFBVV95cUxONzlWdUZocFhvYnZObndJY2wyZjJEWkFhSy14TFhZaEpkbXZoeWFHUHFZd2lOV3ZiRm1FUlZHaEhEVVhtRHlnYUdldmkyMnR3WENfajFuSEEtRXdCQkNPZUZNOHNIekw5LVd5WmQxQTF0ZXNtR0ktRGduZ2dPUi1lWTB0VTl2MEJlQllDcmdGMHZIVXBmMkN2WERnanpvVElUTDhzY1I5U0VLVEwzNU1YZ29aYnhCeDR3dUx2T2NWcTNKQWNCVFRFNjNuMm7SAecBQVVfeXFMTkY3dXdHLWxBTV9BRVJNQ0o3TXpsNC1Nb0JDUkVqWjVmcHlDbEs0TDJVak4zcUM3YnM1QU5xMGpyVDVtc0x1YTZseS1xdXFsX0w4MWE5UWY1ZjIwNDVJeUc0djZJbkpPRTk1M1dYR29kNU1fdmZuVGI4TFBvRlpYMlFBRzBHdDZpLVg5Y1ZpV2otNmkzcXFjWlI0dGFFT0lKaEd2XzVsY3ZTeUFVZF9rNlhCa1BpWTlCSmVlM2kwMVFSd3NQdGgySWh6Sy1JNG1rdWxFQmdudnhiMXNsQVE2Vkk1M0ZzdUZr?oc=5)
 - **[Creadores] La Segura preocupó al revelar el problema de salud que enfrenta su bebé Lucca - Eluniversal.com.co** — 27/11/2026 07:10 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa19xOFItQnRXdW80djlmSmF2a0s0UlJNNW5zbkQzZDZFT1ctWFJ0QVpmYmVtQWpOb3k3cjF2S3Y2alhaaWttWTVlLXphR3FaaWY5OXJNR21sdDVXMVE1T0NJYjlZazVvNnN1OVBIM1E3ZG9uTHNudHV6UEs3MFo2Z3hKS3U4RUpzUHJQVC0tcUxEMzBaTmhTN0tGMzBPQzM0VG95TU1SUjk4R2R2V0R2WjVNX2FOMGFKeXlnM2dmb3o0bWZBZkJjQ2pR?oc=5)
-- **[Creadores] Tulio Recomienda celebró el éxito e impacto social de la primera edición de Pollo Week: “Fue algo sorprendente” - Revista Semana** — 27/11/2026 04:20 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRVFqajdNUlNZblU4RUw3ZkpTWC1oYklkT3R3dlpzZmRrR21zMHRsS1BWVGVsQ2JvWGY4NWJtTHEzWUR5YXMtNklqZjZ2SUNNcXN0cmFBLTBMZ3pkVUhPSXNwM2VQTEs3MHJJVXdQTFplQnFsNDNmYUVvRkl5Y3VpM1M1d0gzVWl2cS1YSFp6dFlib0RwY0IwT3ZsOGpVSTJXQ1p4SVZyVEdaM3Y1TkwzaTRTRUpLcXZ2QjRrc3R6OHBUV2JoeE5HdE5xcE1NVGlyVlVfWmt2YmI2U2ZXeklhRjhSZXNkTnBXUkdKMkdWQdIB7wFBVV95cUxPRVFqajdNUlNZblU4RUw3ZkpTWC1oYklkT3R3dlpzZmRrR21zMHRsS1BWVGVsQ2JvWGY4NWJtTHEzWUR5YXMtNklqZjZ2SUNNcXN0cmFBLTBMZ3pkVUhPSXNwM2VQTEs3MHJJVXdQTFplQnFsNDNmYUVvRkl5Y3VpM1M1d0gzVWl2cS1YSFp6dFlib0RwY0IwT3ZsOGpVSTJXQ1p4SVZyVEdaM3Y1TkwzaTRTRUpLcXZ2QjRrc3R6OHBUV2JoeE5HdE5xcE1NVGlyVlVfWmt2YmI2U2ZXeklhRjhSZXNkTnBXUkdKMkdWQQ?oc=5)
-- **[Creadores] Laura Acuña comparte emotiva imagen junto a sus hijos; Yeferson Cossio le dejó un mensaje - La Kalle** — 27/11/2026 12:57 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa25CUkR5aThUaEFKcU5BdE1tZHNsZXBkOENhTjFqellRYlNBWXhjY04zSUNmR3RBWTBzMlVpZFBBbEtJczlIbXVnNlVzSDJWRVhOa1lBelVWekI5a3ZkS3lteHBPTUdSVnlOVEFSZkF3RHFlanZsTG93RzB5Sk9DaFRNaGhZYlBXaVF1V19iY2lOQjcxYUVBd2FmVkM2M1Q4NWw0b2VMcTJ4ODZDS01UY0QzcmVsdlhyV0lCVC10Q1ZVa0hyM3VtU0NLbFRob0pIU1d3V1FpVGVDNUd1dlFwVUFB0gHvAUFVX3lxTE0wbzhZblhXUkFoZHF2el9walItWFdNUHl1S3JNZi1XbXNYSzRpNm5LZVVRa1hYQXREVUpnMkcxLTJ5LWdFNnM3bEQtLXJUamZlZHktNS14MU5tN0tWZ2tjdjc3cG1abW9QX2NfTU1ndU80eWxZLXdKbnBOOFhFOFVjTVBQc21aMktsMGI0QnkxOUJGUHVYdEFFWjZMTHRQSkV4RG1SUkNyQk5HSEpzekxmWGxiMUNxQVVpY1NITFJZWmk4UGxYXy1sY0N0QXNhUzFLR2JzZVpVdDdiSEdPZi0xTU1QeGg4MGp2SGdTWjFB?oc=5)
 
 ## Creadores principales vigilados
 
