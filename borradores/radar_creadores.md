@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 29/11/2026 01:40 AM (hora de Colombia)
+Actualizado: 29/11/2026 11:50 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
 Clips incluidos: 12.
-Noticias recientes: 6.
-Distribución por categoría: Clip de terceros: 5, Cuenta de clips: 6, Emergente por verificar: 1.
+Noticias recientes: 7.
+Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 4, Emergente por verificar: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -17,7 +17,7 @@ Distribución por categoría: Clip de terceros: 5, Cuenta de clips: 6, Emergente
 - Canal que publico: Enano Clips
 - Publicado: 28/11/2026 06:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 5.494
+- Vistas reportadas por YouTube: 7.405
 - Puntaje heurístico de interés: 5
 - Enlace directo: https://www.youtube.com/watch?v=I-ZXBmt2By4
 
@@ -25,26 +25,36 @@ Distribución por categoría: Clip de terceros: 5, Cuenta de clips: 6, Emergente
 - Categoria: Clip de terceros
 - Creador/canal detectado: Rey de la City
 - Canal que publico: rdjavifan.10k_live
-- Publicado: 28/11/2026 03:00 AM
+- Publicado: 28/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 64
+- Vistas reportadas por YouTube: 76
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=qBW3repa61Y
 
-### ¿CUANDO FUE LA ULTIMA VEZ?.... CONVERSAICION MAS FUNABLE CON LA GANGA 😂 | Samulx
+### CaseOh Plays MINECRAFT CAVE HORROR PROJECT🕷️ #5 - FULL EPISODE✅
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos Minecraft
+- Canal que publico: ClippeRRs
+- Publicado: 28/11/2026 05:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 16
+- Puntaje heurístico de interés: 1
+- Enlace directo: https://www.youtube.com/watch?v=s40qZhWoKy0
+
+### WEST HASN'T FORGOTTEN MILI.... 😬 DROPPING PERSONAL BOMBS WITH THE CREW | Samulx
 - Categoria: Clip de terceros
 - Creador/canal detectado: Samulx
 - Canal que publico: Canal no identificado
-- Publicado: 29/11/2026 12:53 AM
+- Publicado: 29/11/2026 11:10 AM
 - Fuente: YouTube / yt-dlp
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=fKn87sqT8JI
+- Enlace directo: https://www.youtube.com/watch?v=1s_ZZM52d5U
 
 ### REACTING TO THE ICEBERG OF EVENTS THAT HAPPENED ON STREAM 😰 - Pelicanger Extra
 - Categoria: Clip de terceros
 - Creador/canal detectado: Pelicanger
 - Canal que publico: Canal no identificado
-- Publicado: 27/11/2026 07:00 PM
+- Publicado: 28/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=qMTGzH-BvR8
@@ -53,11 +63,21 @@ Distribución por categoría: Clip de terceros: 5, Cuenta de clips: 6, Emergente
 - Categoria: Clip de terceros
 - Creador/canal detectado: Rey de la City
 - Canal que publico: 𝑪𝒍𝒊𝒑𝒔 𝑫𝒐𝒎𝒊𝒏𝒊𝒄𝒂𝒏𝒐 𝑪𝒊𝒕𝒚
-- Publicado: 27/11/2026 07:00 PM
+- Publicado: 28/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 33
+- Vistas reportadas por YouTube: 35
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=UZWBbwgunNI
+
+### 😂 ¡EL ROBOT LE DIO UNA PATADA A WESTCOL! 🤖💥 #Shorts
+- Categoria: Clip de terceros
+- Creador/canal detectado: Westcol
+- Canal que publico: EL ESPACIO DEL STREAMING 🎮🔥
+- Publicado: 27/11/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 2
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=OPiNus7jCRA
 
 ### 🥵WE BUILT THE WORST SQUAD OF NOOBS WITH CARE HUEVO😂|Mrstiven
 - Categoria: Cuenta de clips
@@ -66,29 +86,18 @@ Distribución por categoría: Clip de terceros: 5, Cuenta de clips: 6, Emergente
 - Canal que publico: MR Moroclips
 - Publicado: 27/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 25.108
+- Vistas reportadas por YouTube: 26.733
 - Puntaje heurístico de interés: 6
 - Enlace directo: https://www.youtube.com/watch?v=vPiOpo9S14U
-
-### Pelicanger en GTA VI | Los mejores momentos #1
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: COLGamerClips
-- Creador relacionado en el título: Pelicanger
-- Canal que publico: COLGamerClips
-- Publicado: 27/11/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
-- Puntaje heurístico de interés: 3
-- Enlace directo: https://www.youtube.com/watch?v=2q9cS4XDihk
 
 ### MR STIVEN FUTBOL BOX CON TATA Y LOS PANAS
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: MRSTIVEN TC CLIPSS
 - Creador relacionado en el título: MrStivenTC
 - Canal que publico: MRSTIVEN TC CLIPSS
-- Publicado: 27/11/2026 07:00 PM
+- Publicado: 28/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3.449
+- Vistas reportadas por YouTube: 3.608
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=qSPJGto8eGM
 
@@ -99,20 +108,9 @@ Distribución por categoría: Clip de terceros: 5, Cuenta de clips: 6, Emergente
 - Canal que publico: Clips de Streamers
 - Publicado: 28/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 8
+- Vistas reportadas por YouTube: 16
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=I4dOy_8uQ_E
-
-### Chanty confesó su miedo a quedarse calvo y buscó una solución
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Clips de Streamers
-- Creador relacionado en el título: Chanty
-- Canal que publico: Clips de Streamers
-- Publicado: 28/11/2026 12:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=nAaWgE__Ahw
 
 ### WESTCOL COMPRÓ EL ROBOT MÁS RANDOM DEL MUNDO 💀
 - Categoria: Cuenta de clips
@@ -127,10 +125,11 @@ Distribución por categoría: Clip de terceros: 5, Cuenta de clips: 6, Emergente
 
 ### Momentos con West / Ultimo stream
 - Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: Canal no identificado
-- Canal que publico: Canal no identificado
+- Creador/canal detectado: Emergente: Solo West
+- Canal que publico: Solo West
 - Publicado: 28/11/2026 11:00 PM
 - Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 0
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=dtfoHYmt2tI
 
@@ -158,15 +157,25 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=qBW3repa61Y
 
-### ¿CUANDO FUE LA ULTIMA VEZ?.... CONVERSAICION MAS FUNABLE CON LA GANGA 😂 | Samulx
+### CaseOh Plays MINECRAFT CAVE HORROR PROJECT🕷️ #5 - FULL EPISODE✅
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
+- **Título sugerido:** CaseOh Plays MINECRAFT CAVE HORROR PROJECT🕷️ #5 - FULL EPISODE✅
+- **Texto en pantalla:** CaseOh Plays MINECRAFT CAVE HORROR PROJECT🕷️ #5 - FULL EPISODE✅
+- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=s40qZhWoKy0
+
+### WEST HASN'T FORGOTTEN MILI.... 😬 DROPPING PERSONAL BOMBS WITH THE CREW | Samulx
 - **Gancho A:** ¿Ya habías visto este momento de Samulx? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Samulx.
-- **Título sugerido:** ¿CUANDO FUE LA ULTIMA VEZ?.... CONVERSAICION MAS FUNABLE CON LA GANGA 😂 | Samulx
-- **Texto en pantalla:** ¿CUANDO FUE LA ULTIMA VEZ?.... CONVERSAICION MAS FUNABLE CON LA GANGA 
+- **Título sugerido:** WEST HASN'T FORGOTTEN MILI.... 😬 DROPPING PERSONAL BOMBS WITH THE CREW | Samulx
+- **Texto en pantalla:** WEST HASN'T FORGOTTEN MILI.... 😬 DROPPING PERSONAL BOMBS WITH THE CREW
 - **Descripción:** Fragmento relacionado con Samulx. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=fKn87sqT8JI
+- **Fuente original:** https://www.youtube.com/watch?v=1s_ZZM52d5U
 
 ### REACTING TO THE ICEBERG OF EVENTS THAT HAPPENED ON STREAM 😰 - Pelicanger Extra
 - **Gancho A:** ¿Ya habías visto este momento de Pelicanger? 👀
@@ -188,6 +197,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=UZWBbwgunNI
 
+### 😂 ¡EL ROBOT LE DIO UNA PATADA A WESTCOL! 🤖💥 #Shorts
+- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Westcol.
+- **Título sugerido:** 😂 ¡EL ROBOT LE DIO UNA PATADA A WESTCOL! 🤖💥 #Shorts
+- **Texto en pantalla:** 😂 ¡EL ROBOT LE DIO UNA PATADA A WESTCOL! 🤖💥 #Shorts
+- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=OPiNus7jCRA
+
 ### 🥵WE BUILT THE WORST SQUAD OF NOOBS WITH CARE HUEVO😂|Mrstiven
 - **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -197,16 +216,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=vPiOpo9S14U
-
-### Pelicanger en GTA VI | Los mejores momentos #1
-- **Gancho A:** ¿Ya habías visto este momento de Pelicanger? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Pelicanger.
-- **Título sugerido:** Pelicanger en GTA VI | Los mejores momentos #1
-- **Texto en pantalla:** Pelicanger en GTA VI | Los mejores momentos #1
-- **Descripción:** Fragmento relacionado con Pelicanger. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=2q9cS4XDihk
 
 ### MR STIVEN FUTBOL BOX CON TATA Y LOS PANAS
 - **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
@@ -228,16 +237,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=I4dOy_8uQ_E
 
-### Chanty confesó su miedo a quedarse calvo y buscó una solución
-- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Chanty.
-- **Título sugerido:** Chanty confesó su miedo a quedarse calvo y buscó una solución
-- **Texto en pantalla:** Chanty confesó su miedo a quedarse calvo y buscó una solución
-- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=nAaWgE__Ahw
-
 ### WESTCOL COMPRÓ EL ROBOT MÁS RANDOM DEL MUNDO 💀
 - **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -249,17 +248,18 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Fuente original:** https://www.youtube.com/watch?v=6nIeK0BpgKY
 
 ### Momentos con West / Ultimo stream
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: Canal no identificado? 👀
+- **Gancho A:** ¿Ya habías visto este momento de Emergente: Solo West? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: Canal no identificado.
+- **Gancho C:** Un momento para revisar del contenido de Emergente: Solo West.
 - **Título sugerido:** Momentos con West / Ultimo stream
 - **Texto en pantalla:** Momentos con West / Ultimo stream
-- **Descripción:** Fragmento relacionado con Emergente: Canal no identificado. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Descripción:** Fragmento relacionado con Emergente: Solo West. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
 - **Fuente original:** https://www.youtube.com/watch?v=dtfoHYmt2tI
 
 ## Noticias y contexto
 
+- **[Creadores] ¿Sheila Gandara, ex de Juanda Caribe, se comprometió? Foto ha causado polémica en redes - Vibra** — 29/11/2026 10:13 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiwFBVV95cUxORnhGMjZsNGJodHhoRHh6S2RZWmlGamg4Wmh6QTJvU2lMb1hOVjdrWm41TWVja1BIaDJVNXUzck8xUjlDODVybzFlVzNVbUdNb0IyQjlKV1NQZXI2MF9LMHlBNGE1TEQtanpReXZrR0FzSjhrZUVXem00c3NXX2lLYUdPcmlwS3ZXX1lv?oc=5)
 - **[Creadores] Westcol reveló reclamación de $54 millones por daños en Guatapé: “Se van a quedar aterrados” - Revista Semana** — 28/11/2026 08:04 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmx4YUs1TFVGUWtaRzEyemJDNlIzZWZnWklwWUgyWEVZYlFhRGZIclNDRlV4RUIxMm93LUJsUTNtRmdEYWJtUUREZGNETkJzSkRtVHlqUnhvVmJWdUpneEFuUVNvMEt1b0pjOE9RenJ4TDJoanc0TkpIMU5WTUpOQ2J1OWY0d2wtSElfRzRodFZKVXA0ekZzaGpkaUFVS292T0RmRlRMZHdMbXpoTjNLYnVLaldQNG5XQ3lRZmwtM1JXc2E0RWxjLXpLcjVqWjZ4VmVOU9IB1AFBVV95cUxPRmx4YUs1TFVGUWtaRzEyemJDNlIzZWZnWklwWUgyWEVZYlFhRGZIclNDRlV4RUIxMm93LUJsUTNtRmdEYWJtUUREZGNETkJzSkRtVHlqUnhvVmJWdUpneEFuUVNvMEt1b0pjOE9RenJ4TDJoanc0TkpIMU5WTUpOQ2J1OWY0d2wtSElfRzRodFZKVXA0ekZzaGpkaUFVS292T0RmRlRMZHdMbXpoTjNLYnVLaldQNG5XQ3lRZmwtM1JXc2E0RWxjLXpLcjVqWjZ4VmVOUw?oc=5)
 - **[Creadores] Westcol reveló la millonaria cuenta que pagó por los daños de su viaje a Guatapé - Minuto30** — 28/11/2026 07:00 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRnRuRjREZE91U3dVbVdwN3BReXdLaUhWNlJuRFY2MDhCb2I2RkRjV05XQkhjM2pWaTlxTzdXTmRMRkxTYm0zWG9taXNic0dpdVRSalRNVXROOVhxSmxZUmNfeFQ3clZpZzM3bUhlNHFPbGYxR3d1UktqbFZsUHdJbUphZEJNc0RxSWtRdUFST1F3NGZrME12OVRiekk4T2RDdGp2bFF5bU5WdVI5aS01VGZGTTQ?oc=5)
 - **[Creadores] La Liendra quiso sorprender a Dani Duke por su cumpleaños con torta y canción: le salió mal - Infobae** — 28/11/2026 04:13 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMizAFBVV95cUxONzlWdUZocFhvYnZObndJY2wyZjJEWkFhSy14TFhZaEpkbXZoeWFHUHFZd2lOV3ZiRm1FUlZHaEhEVVhtRHlnYUdldmkyMnR3WENfajFuSEEtRXdCQkNPZUZNOHNIekw5LVd5WmQxQTF0ZXNtR0ktRGduZ2dPUi1lWTB0VTl2MEJlQllDcmdGMHZIVXBmMkN2WERnanpvVElUTDhzY1I5U0VLVEwzNU1YZ29aYnhCeDR3dUx2T2NWcTNKQWNCVFRFNjNuMm7SAecBQVVfeXFMTkY3dXdHLWxBTV9BRVJNQ0o3TXpsNC1Nb0JDUkVqWjVmcHlDbEs0TDJVak4zcUM3YnM1QU5xMGpyVDVtc0x1YTZseS1xdXFsX0w4MWE5UWY1ZjIwNDVJeUc0djZJbkpPRTk1M1dYR29kNU1fdmZuVGI4TFBvRlpYMlFBRzBHdDZpLVg5Y1ZpV2otNmkzcXFjWlI0dGFFT0lKaEd2XzVsY3ZTeUFVZF9rNlhCa1BpWTlCSmVlM2kwMVFSd3NQdGgySWh6Sy1JNG1rdWxFQmdudnhiMXNsQVE2Vkk1M0ZzdUZr?oc=5)
@@ -289,6 +289,8 @@ Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferi
 
 - **STAR FINDS KIWI 🤧😭 in MINECRAFT SAGA** (candidata por revisar) — última detección: 2026-11-29
   - https://www.youtube.com/watch?v=I-ZXBmt2By4
+- **CaseOh Plays MINECRAFT CAVE HORROR PROJECT🕷️ #5 FULL EPISODE✅** (candidata por revisar) — última detección: 2026-11-29
+  - https://www.youtube.com/watch?v=s40qZhWoKy0
 - **¡GTA 6 incluye insultos colombianos! Reacción a los videos más virales El Gallo** (candidata por revisar) — última detección: 2026-11-26
   - https://www.youtube.com/watch?v=o__-fOfc8fY
 - **WESTCOL JUGANDO GTA 6 EN DIRECTO ( 😂)** (candidata por revisar) — última detección: 2026-11-22
@@ -348,8 +350,6 @@ Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferi
   - https://www.youtube.com/watch?v=JBysDDxW1qY
 - **My 2026 Streamer Award Winners** (candidata por revisar) — última detección: 2026-10-23
   - https://www.youtube.com/watch?v=E6bU1L-p_7c
-- **LOS MÁS divertidos DE LA HISTORIA en Minecraft #199** (candidata por revisar) — última detección: 2026-10-22
-  - https://www.youtube.com/watch?v=mFmraA8akfA
 
 ## Busquedas de emergentes
 
