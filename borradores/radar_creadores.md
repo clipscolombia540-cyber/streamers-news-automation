@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 30/11/2026 02:21 AM (hora de Colombia)
+Actualizado: 30/11/2026 04:00 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 9.
-Noticias recientes: 5.
-Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 4, Emergente por verificar: 1.
+Clips incluidos: 7.
+Noticias recientes: 6.
+Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 4.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -15,41 +15,53 @@ Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 4, Emergente
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos Minecraft
 - Canal que publico: Enano Clips
-- Publicado: 28/11/2026 07:00 PM
+- Publicado: 29/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 11.033
+- Vistas reportadas por YouTube: 11.970
 - Puntaje heurístico de interés: 5
 - Enlace directo: https://www.youtube.com/watch?v=I-ZXBmt2By4
 
-### REACCIONANDO a PELEA DE ENANOS en VIVO! 🥊 | Westcol
+### EL REY DE LA CITY SE ROBÓ EL SHOW 😂🔥 #ReyDeLaCity #clips
 - Categoria: Clip de terceros
-- Creador/canal detectado: Westcol
-- Canal que publico: La Bóveda de West
-- Publicado: 29/11/2026 10:00 AM
+- Creador/canal detectado: Rey de la City
+- Canal que publico: rdjavifan.10k_live
+- Publicado: 28/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 891
+- Vistas reportadas por YouTube: 81
 - Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=LQ95ACh_VsM
+- Enlace directo: https://www.youtube.com/watch?v=qBW3repa61Y
 
 ### CaseOh Plays MINECRAFT CAVE HORROR PROJECT🕷️ #5 - FULL EPISODE✅
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos Minecraft
 - Canal que publico: ClippeRRs
-- Publicado: 28/11/2026 07:00 PM
+- Publicado: 29/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 23
+- Vistas reportadas por YouTube: 24
 - Puntaje heurístico de interés: 1
 - Enlace directo: https://www.youtube.com/watch?v=s40qZhWoKy0
 
-### ✨MANEJANDO LA TRANQUILIDAD 😂 3 Doritos 😡 JUEGO DE MRD* 🤣 #mrstiven #freefire
-- Categoria: Clip de terceros
-- Creador/canal detectado: MrStivenTC
-- Canal que publico: INMORTAL FF
-- Publicado: 29/11/2026 11:00 PM
+### MrStivenTC - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: MrStiven Clips
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: MrStiven Clips
+- Publicado: 30/11/2026 01:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 962
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=7KYXDNUeMq4
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 3
+- Enlace directo: https://www.youtube.com/watch?v=GL94JXg5i9s
+
+### Chanty - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: El Chanty Clips
+- Creador relacionado en el título: Chanty
+- Canal que publico: El Chanty Clips
+- Publicado: 30/11/2026 01:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 3
+- Enlace directo: https://www.youtube.com/watch?v=neM0Bv3mWV4
 
 ### LE SAQUE UN PELUCHE A MI NOVIA DE LA MAQUINA😍 *W/ LA CREMA* | REY DE LA CITY
 - Categoria: Cuenta de clips
@@ -58,52 +70,20 @@ Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 4, Emergente
 - Canal que publico: Reydelacityclips
 - Publicado: 30/11/2026 12:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3
+- Vistas reportadas por YouTube: 586
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=hNSUV1EKVeM
 
-### REYDELACITY SE LE COMEN LA COMIDA SU NOVIA Y SU HERMANA…..SALE BIEN
+### MR STIVEN FUTBOL BOX CON TATA Y LOS PANAS
 - Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Thereydelacity_clips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Thereydelacity_clips
-- Publicado: 29/11/2026 10:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 274
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=OJ6dGfU6dFs
-
-### Chanty y Laura hablan de HIJOS y matrimonio: ¿qué quieren para su futuro?
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Clips de Streamers
-- Creador relacionado en el título: Chanty
-- Canal que publico: Clips de Streamers
-- Publicado: 29/11/2026 05:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 11
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=4KHn37sNRSc
-
-### Chanty y Laura se fueron de compras: ¡más de un MILLÓN en el mercado!
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Clips de Streamers
-- Creador relacionado en el título: Chanty
-- Canal que publico: Clips de Streamers
+- Creador/canal detectado: Cuenta de clips: Pelusa Clips TC
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: Pelusa Clips TC
 - Publicado: 28/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 91
+- Vistas reportadas por YouTube: 67
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=I4dOy_8uQ_E
-
-### Momentos con West / Ultimo stream
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: Solo West
-- Canal que publico: Solo West
-- Publicado: 28/11/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=dtfoHYmt2tI
+- Enlace directo: https://www.youtube.com/watch?v=7OaHIw_OolA
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
@@ -119,15 +99,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=I-ZXBmt2By4
 
-### REACCIONANDO a PELEA DE ENANOS en VIVO! 🥊 | Westcol
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
+### EL REY DE LA CITY SE ROBÓ EL SHOW 😂🔥 #ReyDeLaCity #clips
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** REACCIONANDO a PELEA DE ENANOS en VIVO! 🥊 | Westcol
-- **Texto en pantalla:** REACCIONANDO a PELEA DE ENANOS en VIVO! 🥊 | Westcol
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** EL REY DE LA CITY SE ROBÓ EL SHOW 😂🔥 #ReyDeLaCity #clips
+- **Texto en pantalla:** EL REY DE LA CITY SE ROBÓ EL SHOW 😂🔥 #ReyDeLaCity #clips
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=LQ95ACh_VsM
+- **Fuente original:** https://www.youtube.com/watch?v=qBW3repa61Y
 
 ### CaseOh Plays MINECRAFT CAVE HORROR PROJECT🕷️ #5 - FULL EPISODE✅
 - **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
@@ -139,15 +119,25 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=s40qZhWoKy0
 
-### ✨MANEJANDO LA TRANQUILIDAD 😂 3 Doritos 😡 JUEGO DE MRD* 🤣 #mrstiven #freefire
+### MrStivenTC - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
 - **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** ✨MANEJANDO LA TRANQUILIDAD 😂 3 Doritos 😡 JUEGO DE MRD* 🤣 #mrstiven #freefire
-- **Texto en pantalla:** ✨MANEJANDO LA TRANQUILIDAD 😂 3 Doritos 😡 JUEGO DE MRD* 🤣 #mrstiven #fr
+- **Título sugerido:** MrStivenTC - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
+- **Texto en pantalla:** MrStivenTC - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
 - **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=7KYXDNUeMq4
+- **Fuente original:** https://www.youtube.com/watch?v=GL94JXg5i9s
+
+### Chanty - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
+- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Chanty.
+- **Título sugerido:** Chanty - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
+- **Texto en pantalla:** Chanty - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
+- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=neM0Bv3mWV4
 
 ### LE SAQUE UN PELUCHE A MI NOVIA DE LA MAQUINA😍 *W/ LA CREMA* | REY DE LA CITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -159,52 +149,23 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=hNSUV1EKVeM
 
-### REYDELACITY SE LE COMEN LA COMIDA SU NOVIA Y SU HERMANA…..SALE BIEN
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+### MR STIVEN FUTBOL BOX CON TATA Y LOS PANAS
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** REYDELACITY SE LE COMEN LA COMIDA SU NOVIA Y SU HERMANA…..SALE BIEN
-- **Texto en pantalla:** REYDELACITY SE LE COMEN LA COMIDA SU NOVIA Y SU HERMANA…..SALE BIEN
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** MR STIVEN FUTBOL BOX CON TATA Y LOS PANAS
+- **Texto en pantalla:** MR STIVEN FUTBOL BOX CON TATA Y LOS PANAS
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=OJ6dGfU6dFs
-
-### Chanty y Laura hablan de HIJOS y matrimonio: ¿qué quieren para su futuro?
-- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Chanty.
-- **Título sugerido:** Chanty y Laura hablan de HIJOS y matrimonio: ¿qué quieren para su futuro?
-- **Texto en pantalla:** Chanty y Laura hablan de HIJOS y matrimonio: ¿qué quieren para su futu
-- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=4KHn37sNRSc
-
-### Chanty y Laura se fueron de compras: ¡más de un MILLÓN en el mercado!
-- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Chanty.
-- **Título sugerido:** Chanty y Laura se fueron de compras: ¡más de un MILLÓN en el mercado!
-- **Texto en pantalla:** Chanty y Laura se fueron de compras: ¡más de un MILLÓN en el mercado!
-- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=I4dOy_8uQ_E
-
-### Momentos con West / Ultimo stream
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: Solo West? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: Solo West.
-- **Título sugerido:** Momentos con West / Ultimo stream
-- **Texto en pantalla:** Momentos con West / Ultimo stream
-- **Descripción:** Fragmento relacionado con Emergente: Solo West. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=dtfoHYmt2tI
+- **Fuente original:** https://www.youtube.com/watch?v=7OaHIw_OolA
 
 ## Noticias y contexto
 
+- **[Creadores] Tulio Recomienda celebró el éxito e impacto social de la primera edición de Pollo Week: “Fue algo sorprendente” - Revista Semana** — 30/11/2026 09:55 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWExlLUNUTkZ2Rjl2c09JbTVtYzR5SXV5VHE1ejVQOVpxQzlnQlBMVWNSLXMtRmRuQ0JCYXBvZ1lDZUVGazBTTm5oX0lPYmw3MG41U1NYUkk5X3pxVlBGVXJETzIxWkYzTXAyOFp3LTdGcnpxdUs3YkhVMzVDUnN4QVdZUV9WeXp4R3NTYXVuZGFBYzVRcERQaGYtVHN4Vi1rb09hNmxBRDl6NndUdV9HTGJoOGx5Ry12eU8yeWhfRkM0ODEzN2RUdkFRWmFvbnhmM1p6eHZHZHVOMzZjcWFKeE10ZWtQX0xSQUHSAe8BQVVfeXFMT0VRamo3TVJTWW5VOEVMN2ZKU1gtaGJJZE90d3Zac2Zka0dtczB0bEtQVlRlbENib1hmODVibUxxM1lEeWFzLTZJamY2dklDTXFzdHJhQS0wTGd6ZFVIT0lzcDNlUExLNzBySVV3UExaZUJxbDQzZmFFb0ZJeWN1aTNTNXdIM1VpdnEtWEhaenRZYm9EcGNCME92bDhqVUkyV0NaeElWclRHWjN2NU5MM2k0U0VKS3F2dkI0a3N0ejhwVFdiaHhOR3ROcXBNTVRpclZVX1prdmJiNlNmV3pJYUY4UmVzZE5wV1JHSjJHVkE?oc=5)
 - **[Creadores] Westcol presumió su millonario regalo de Navidad; habría lanzado indirecta a Luisa Castro - La Kalle** — 29/11/2026 02:09 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaEhaSHJBeTBPMTRaSXdoMnhrVF9ERThVckhIRDZlUzV5UlRWYXZBdGkxYmxkdEtVMjhTeE02aHpaRnVxYjFZNWJlOXp4bUJDWFhZVHIzSm1rT3lYakRCYjhNRmk1bTJjWlhGZUtaZXNxWXBLV25uNlI3TEN5eW1ucFlTN0J4YzVORHJKR1QwZC01U2Q1ZndwcUw5eF9ibEFLZldSYzZHOVBZaEl5djlDQUVPdzVLWU5iRGFrV2hONEpWY21QdlBGYUFEaGdmb1l3VENybzFVMlpJeGdyQXhucVdn?oc=5)
 - **[Creadores] La Liendra quiso sorprender a Dani Duke por su cumpleaños, pero por un error le salio mal - HSB Noticias** — 29/11/2026 02:05 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUGd6NzU0UGZLV2xObDJwZ1hldFVMS1hIZDR5bnFXNmI3dE9jakFQQkZNcE1tdWpvSExWYlhtVWZ2bFZnUnk1QktRS20yZ0hQc1pSVlk5N0hCanhSeVgzTUpNb01ENlZ1Q2REZDdmT3hXSlRON3M5Qk1EdE5PYWJJV3RnWjk3TGtLNm9wamhxWmRrZS1zVndQbVlndEVHSVE3QzBTSDRpQ0QwTUszZTBFdlh1amJJaTBuUFh0Z0xVUUJKekVaTFhPSnRHOXVGcHVHVmluYVdSTFdaWXNBT1RITHhnQkNJcGpCT1dLdWVTQ1RfZ2J0?oc=5)
 - **[Creadores] ¿Sheila Gandara, ex de Juanda Caribe, se comprometió? Foto ha causado polémica en redes - Vibra** — 29/11/2026 10:13 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiwFBVV95cUxORnhGMjZsNGJodHhoRHh6S2RZWmlGamg4Wmh6QTJvU2lMb1hOVjdrWm41TWVja1BIaDJVNXUzck8xUjlDODVybzFlVzNVbUdNb0IyQjlKV1NQZXI2MF9LMHlBNGE1TEQtanpReXZrR0FzSjhrZUVXem00c3NXX2lLYUdPcmlwS3ZXX1lv?oc=5)
-- **[Creadores] Westcol reveló reclamación de $54 millones por daños en Guatapé: “Se van a quedar aterrados” - Revista Semana** — 28/11/2026 08:04 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmx4YUs1TFVGUWtaRzEyemJDNlIzZWZnWklwWUgyWEVZYlFhRGZIclNDRlV4RUIxMm93LUJsUTNtRmdEYWJtUUREZGNETkJzSkRtVHlqUnhvVmJWdUpneEFuUVNvMEt1b0pjOE9RenJ4TDJoanc0TkpIMU5WTUpOQ2J1OWY0d2wtSElfRzRodFZKVXA0ekZzaGpkaUFVS292T0RmRlRMZHdMbXpoTjNLYnVLaldQNG5XQ3lRZmwtM1JXc2E0RWxjLXpLcjVqWjZ4VmVOU9IB1AFBVV95cUxPRmx4YUs1TFVGUWtaRzEyemJDNlIzZWZnWklwWUgyWEVZYlFhRGZIclNDRlV4RUIxMm93LUJsUTNtRmdEYWJtUUREZGNETkJzSkRtVHlqUnhvVmJWdUpneEFuUVNvMEt1b0pjOE9RenJ4TDJoanc0TkpIMU5WTUpOQ2J1OWY0d2wtSElfRzRodFZKVXA0ekZzaGpkaUFVS292T0RmRlRMZHdMbXpoTjNLYnVLaldQNG5XQ3lRZmwtM1JXc2E0RWxjLXpLcjVqWjZ4VmVOUw?oc=5)
+- **[Creadores] Westcol reveló reclamación de $54 millones por daños en Guatapé: “Se van a quedar aterrados” - Revista Semana** — 28/11/2026 08:04 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMizwFBVV95cUxOanpJWkJ1emRWOWppTnJ5T1loWGtzcEVld1ZyNWxNRVlycWU3Ui1sV3FIY2NiR3R6YVhyXzhVZnYwRGctWTFhMWI3SjdiUVBFTFYyaUVBa1E5bzNsYll4cnlsUWlhdlpDelZHOXNxVlRlTmhfWlVNZGNvNjdqSFFfOVQ4QVo1VGNkVVZZOUQxbWJfaHA2eXVwZjgwVnYwbWp1UmNuX01NV0NmV3dHQ05tSW5CanpvMmpQTjB2RE0xaVBiTHZLcE4xUHljZ2Q1cmPSAdQBQVVfeXFMT0ZseGFLNUxVRlFrWkcxMnpiQzZSM2VmZ1pJcFlIMlhFWWJRYURmSHJTQ0ZVeEVCMTJvdy1CbFEzbUZnRGFibVFERGRjRE5Cc0pEbVR5alJ4b1ZiVnVKZ3hBblFTbzBLdW9KYzhPUXpyeEwyaGp3NE5KSDFOVk1KTkNidTlmNHdsLUhJX0c0aHRWSlVwNHpGc2hqZGlBVUtvdk9EZkZUTGR3TG16aE4zS2J1S2pXUDRuV0N5UWZsLTNSV3NhNEVsYy16S3I1alo2eFZlTlM?oc=5)
 - **[Creadores] La Liendra quiso sorprender a Dani Duke por su cumpleaños con torta y canción: le salió mal - Infobae** — 28/11/2026 04:13 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMizAFBVV95cUxONzlWdUZocFhvYnZObndJY2wyZjJEWkFhSy14TFhZaEpkbXZoeWFHUHFZd2lOV3ZiRm1FUlZHaEhEVVhtRHlnYUdldmkyMnR3WENfajFuSEEtRXdCQkNPZUZNOHNIekw5LVd5WmQxQTF0ZXNtR0ktRGduZ2dPUi1lWTB0VTl2MEJlQllDcmdGMHZIVXBmMkN2WERnanpvVElUTDhzY1I5U0VLVEwzNU1YZ29aYnhCeDR3dUx2T2NWcTNKQWNCVFRFNjNuMm7SAecBQVVfeXFMTkY3dXdHLWxBTV9BRVJNQ0o3TXpsNC1Nb0JDUkVqWjVmcHlDbEs0TDJVak4zcUM3YnM1QU5xMGpyVDVtc0x1YTZseS1xdXFsX0w4MWE5UWY1ZjIwNDVJeUc0djZJbkpPRTk1M1dYR29kNU1fdmZuVGI4TFBvRlpYMlFBRzBHdDZpLVg5Y1ZpV2otNmkzcXFjWlI0dGFFT0lKaEd2XzVsY3ZTeUFVZF9rNlhCa1BpWTlCSmVlM2kwMVFSd3NQdGgySWh6Sy1JNG1rdWxFQmdudnhiMXNsQVE2Vkk1M0ZzdUZr?oc=5)
 
 ## Creadores principales vigilados
