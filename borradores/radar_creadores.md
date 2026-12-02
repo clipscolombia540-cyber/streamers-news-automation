@@ -1,100 +1,74 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 01/12/2026 05:31 AM (hora de Colombia)
+Actualizado: 02/12/2026 05:29 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
 Clips incluidos: 5.
-Noticias recientes: 7.
-Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 3.
+Noticias recientes: 10.
+Distribución por categoría: Cuenta de clips: 5.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
-
-### MrStivenTC - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
-- Categoria: Clip de terceros
-- Creador/canal detectado: MrStivenTC
-- Canal que publico: Canal no identificado
-- Publicado: 30/11/2026 01:00 PM
-- Fuente: YouTube / yt-dlp
-- Puntaje heurístico de interés: 3
-- Enlace directo: https://www.youtube.com/watch?v=GL94JXg5i9s
-
-### REYDELACITY REACCIONA A LA ENTREVISTA DE HUAN62!
-- Categoria: Clip de terceros
-- Creador/canal detectado: Rey de la City
-- Canal que publico: Canal no identificado
-- Publicado: 01/12/2026 01:00 AM
-- Fuente: YouTube / yt-dlp
-- Puntaje heurístico de interés: 1
-- Enlace directo: https://www.youtube.com/watch?v=dAFMRVuyQ0c
-
-### Chanty - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: El Chanty Clips
-- Creador relacionado en el título: Chanty
-- Canal que publico: El Chanty Clips
-- Publicado: 30/11/2026 01:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 4
-- Puntaje heurístico de interés: 3
-- Enlace directo: https://www.youtube.com/watch?v=neM0Bv3mWV4
 
 ### REGALANDOLE LA NAVIDAD A UNA FAMILIA | MR STIVEN TC
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: MRSTIVEN TC CLIPSS
 - Creador relacionado en el título: MrStivenTC
 - Canal que publico: MRSTIVEN TC CLIPSS
-- Publicado: 30/11/2026 06:00 PM
+- Publicado: 30/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 2.568
-- Puntaje heurístico de interés: 2
+- Vistas reportadas por YouTube: 5.394
+- Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=XCLUE5AFi4Q
 
-### LE SAQUE UN PELUCHE A MI NOVIA DE LA MAQUINA😍 *W/ LA CREMA* | REY DE LA CITY
+### MrStivenTC - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
 - Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
-- Publicado: 29/11/2026 07:00 PM
+- Creador/canal detectado: Cuenta de clips: MrStiven Clips
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: MrStiven Clips
+- Publicado: 30/11/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 2.051
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=hNSUV1EKVeM
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 3
+- Enlace directo: https://www.youtube.com/watch?v=GL94JXg5i9s
+
+### Chanty - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: El Chanty Clips
+- Creador relacionado en el título: Chanty
+- Canal que publico: El Chanty Clips
+- Publicado: 30/11/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 4
+- Puntaje heurístico de interés: 3
+- Enlace directo: https://www.youtube.com/watch?v=neM0Bv3mWV4
+
+### REYDELACITY REACCIONA A LA MUSICA DE LA GANGA😱🔥!!
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: TheReyClips
+- Creador relacionado en el título: Rey de la City
+- Canal que publico: TheReyClips
+- Publicado: 30/11/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 2.102
+- Puntaje heurístico de interés: 3
+- Enlace directo: https://www.youtube.com/watch?v=-cVr3UHUhCk
+
+### ROBAN A MAZZA 😱 I CHANTY, PARCHANDO CON LEANDRO Y MAZZA
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: YESSIR CLIPS
+- Creador relacionado en el título: Chanty
+- Canal que publico: YESSIR CLIPS
+- Publicado: 01/12/2026 09:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=Sqe-pSeWBFk
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
-
-### MrStivenTC - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** MrStivenTC - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
-- **Texto en pantalla:** MrStivenTC - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=GL94JXg5i9s
-
-### REYDELACITY REACCIONA A LA ENTREVISTA DE HUAN62!
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** REYDELACITY REACCIONA A LA ENTREVISTA DE HUAN62!
-- **Texto en pantalla:** REYDELACITY REACCIONA A LA ENTREVISTA DE HUAN62!
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=dAFMRVuyQ0c
-
-### Chanty - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
-- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Chanty.
-- **Título sugerido:** Chanty - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
-- **Texto en pantalla:** Chanty - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
-- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=neM0Bv3mWV4
 
 ### REGALANDOLE LA NAVIDAD A UNA FAMILIA | MR STIVEN TC
 - **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
@@ -106,25 +80,58 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=XCLUE5AFi4Q
 
-### LE SAQUE UN PELUCHE A MI NOVIA DE LA MAQUINA😍 *W/ LA CREMA* | REY DE LA CITY
+### MrStivenTC - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** MrStivenTC - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
+- **Texto en pantalla:** MrStivenTC - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=GL94JXg5i9s
+
+### Chanty - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
+- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Chanty.
+- **Título sugerido:** Chanty - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
+- **Texto en pantalla:** Chanty - ¡MEJORES MOMENTOS DE LA SEMANA #48! 😂🔥 #3 [Recopilación]
+- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=neM0Bv3mWV4
+
+### REYDELACITY REACCIONA A LA MUSICA DE LA GANGA😱🔥!!
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** LE SAQUE UN PELUCHE A MI NOVIA DE LA MAQUINA😍 *W/ LA CREMA* | REY DE LA CITY
-- **Texto en pantalla:** LE SAQUE UN PELUCHE A MI NOVIA DE LA MAQUINA😍 *W/ LA CREMA* | REY DE L
+- **Título sugerido:** REYDELACITY REACCIONA A LA MUSICA DE LA GANGA😱🔥!!
+- **Texto en pantalla:** REYDELACITY REACCIONA A LA MUSICA DE LA GANGA😱🔥!!
 - **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=hNSUV1EKVeM
+- **Fuente original:** https://www.youtube.com/watch?v=-cVr3UHUhCk
+
+### ROBAN A MAZZA 😱 I CHANTY, PARCHANDO CON LEANDRO Y MAZZA
+- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Chanty.
+- **Título sugerido:** ROBAN A MAZZA 😱 I CHANTY, PARCHANDO CON LEANDRO Y MAZZA
+- **Texto en pantalla:** ROBAN A MAZZA 😱 I CHANTY, PARCHANDO CON LEANDRO Y MAZZA
+- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=Sqe-pSeWBFk
 
 ## Noticias y contexto
 
+- **[Creadores] Yeferson Cossio preocupó tras ingresar a urgencias una vez más: “Ya sabemos lo que tengo” - Noticias RCN** — 01/12/2026 09:49 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGV1UTNiT1VnTWVqa3ZqUHBMRTUwT1NIaXhmWU5tZGNNSVpmVzVycXVadVBWMmNaUEF1ekNHYldvMHFrUi1Zd0FQQzFHM19DYnBZekdMdTcyQ3BHeVZsdHdMS181RkNLOU40Q19VaGpPMHo0eDlZZmxmcXY3ZTNWQ1c2VlNyTXctUkY0OTNib1pvMTlkc3I1aHFn0gGaAUFVX3lxTFAzMzVhVGdndkdNclBqN0xhX1Z1dXdhVjZ4Smo3X2E4OEdwWHN3ZWM3enpTNXUyXzVKejRzLXY1TlktMWdVNTZiNFY1U1YwLVRueUZMUkN2UGh0c05FSFdtLUpqU3JNekhEdTBoZ0tIczk0NFRFYW5wOXZDTWVROVl4RDRXdm9RZGxhV2J6RFVpb2ozUDgwMk1FQVE?oc=5)
+- **[Creadores] Detuvo ICE al streamer “Lonche de Huevito”; le confiscaron su celular - El Canal de las Noticias** — 01/12/2026 03:55 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMikAFBVV95cUxONmREbWF5WmtpVWlyQXZNTXozaDE5Ulh4NlZKMjlwVHlGSFJZOGVWT1oyV0NsZVJLTGIwQzVkd3lyUDFHMmR5YWtMbUFYUjk1SUNnZTVzZ2ZnRUh0Q0c0N3o1Sm02SGd2anVGb0lyM2xVZFFjd1FQc2RMZjlBZ2NzMlNlc3UyWVFQOVFKd2RQbmo?oc=5)
+- **[Creadores] Video de Yeferson Cossio besando a otra mujer sorprende tras su ruptura con Carolina Gómez - Eluniversal.com.co** — 01/12/2026 03:16 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi2wFBVV95cUxONFVxdFR4NEdzUVJ4eWVtZjYxWWtyUVNhNnNjSEJ6QWtHejJ0Q3ZMNnBIaEZDZC1xY0gtbFNKVkMxM2Jxdk1RMS1leFYzNFpHR3JZYlc2Si1QYTlmanF3elpJa3QzaHhRTTNGLXNMcWZ4bGRqRzRYdjJZRWZpRUJVUzItM2hhZThDSV8wWGtZTTB4THY0QndoM202dER4NE1wRnJFYjNMaVZmejl6Z3pVcEp3VWpsbHlERjRHLVlBa3lNVGtjZWFUcDNIdXJKb2JVVHROdGtQMHlQVUE?oc=5)
+- **[Creadores] Westcol se estrenó como cantante despertó rumores de ruptura con Luisa Castro por una barra - LOS40** — 01/12/2026 03:08 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS05YWmw2OXp6T3hpQUdPRDh1aklnTXpNRWpndEJXbWJEUVdWM1ZvZ3czblRSRU1GaXVwS2hpdUFkVktSb2pNMVhURVJHU1hoVG96eWRwSTcxOF9oOTF0OFNTNVhQejFVUmxNZmpHdm14d2NLSlN0MnpidS1CX3FjdVpleW1pYkY2dkVMXzhBTTVwd3NFMWNWRXpvckpwRWJlbV92cDlSdmVITC1KU1VlakdNalRyb3hhY1NUaExpSkZxQdIB1gFBVV95cUxOa0k5MWRtWU91Z3dnbVBRVkYtZVFqVnQ3ejZZUWgxSndUVEo0aVpOcjVZNFhBTTB6N2o5bEo1aEd1cV9OTnFKMkdOY1FVVGtFRW8xR2NGYkgzVEFjdHBFRDc5cWR5ZDZMbEdkN2NFZTZKTzFaT2huYkdmZW1IZ1V2cU0zdGgyMzJiN1NHdkV0MGRZV1JXMGRYWEVteFJERVN1X2ktMXo4NlItMld4QjhHWnkxU0FqUEpCVG1lcW0zV1k5aDZyaXNIb1IyNFF6U2ZJNlE5ZGFB?oc=5)
+- **[Creadores] Mr. Stiven defendió a JH y le respondió a Westcol por sus críticas - Eluniversal.com.co** — 01/12/2026 02:23 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM2hPUXRmeXZDMFZhT291a2JKY2I4Z09kY0hfbWZtMDdjYmhveF9MT056SDhWUzREcU5QNzZwdWFDbXJON2ZGUEpBNWxJcXR5eWlaeVNVZGw2S1F2Qlp3TXZqaS1qaFBNZFk4SElyR0NJU0V2M2kyOXliMk9ORnZ6S1VvRjhQMmY4WERpc21hbmgtT2x3aTBCcVBfMVo0d1VGRnpla1h1VV80NXFyTDhxQzkwWm8yc0dUc2c?oc=5)
+- **[Creadores] ¡Agárrense, chicas! Yen Video anuncia a Juan David Zapata como el primer participante de su reality - Mi Diario** — 01/12/2026 01:01 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFh2czl5UGJhajZUTFZWXzZoN1hoSGdQcm9YNVUya0U0cDcwUmdncVpNMEJuUXRRcHl2a1U5Q1hiYmFhME0taWJRMW1zazd4MUFmWDBRcmhyVkd0amdkX0tVc2hBRDFIUENPYWdlWFNWZmN0dW82dlo4VFl2azhwd2FsckVmVEFxWWR1SkZjSUZVRElMUEczdnI5eUtvM2hqSDZKb0ltZ3Y1R2huSXdRT0pwNnhPNU16dDRWUVZ3S1pYdmJIeXcyYkltSmg?oc=5)
+- **[Creadores] ‘El Agropecuario’ dice que lleva cuatro meses sin ver a Emiliano, su hijo con Aida Victoria Merlano: “Solo queda el deseo de abrazarlo otra vez” - Infobae** — 01/12/2026 08:36 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQamdnMldCZTNOTVpNeE53bDFRSEN5YlQtZ1FpUHZvc3Q0VmNrOVgzVTFabHYzS3FYRWNPZDZkdFFJbDR3TldVTGV2clM5TnBHZ3ZwcFhHTkF4WFRLOGRncXFYYmVFWTU3VEFzS2tkQjBMZWVIeDJ5OFFoUjlWMENJTWY5cjhhMFVxM3hnZWwtRVUtSmloc2xaRWlCSTFuUldQcGY1UXZsWWFVVndoekMyOUVIbzlpSFdpYUJmdkhtb0tfWFN6QTJkYk5rMmRmMHZaVVNLdEFRbmFQZ3ZEWGpwRjhkY29IZnR4VUltdDZn0gGIAkFVX3lxTE54SWhKRkwzWTBmTHA1X01sRHM3MlFBQkVqcWlxX2NkdWhpNGtDMjNiQk9wWnd3NkdJQ2h1ejFweXdtZ05wOFpHZFBQaFUtRmhfSXdTR25jWTFhZjhMajF2Rm0xR0prVG5JSVVhb05ENTBTeGZDQkR1R2N2S0tFY0xxLXVsYzhnMUN4d2VHNGc5TjAyeDhMVVNBSTB0aFFqLUJkdzNqd0RCRzNwcXlCR0pHRUVjMmEzcmxKZVBFaEYwbGg4cHVwc0NwOGg1aHlqVnBJdy1Vc0g5dmVoMXpXcHNoVU5VeHUzVG1wRlhLU3VKMC02U24yNl9wVTdvOWpHaEt0NUIyaGxzaw?oc=5)
 - **[Creadores] Luisa Fernanda W y Pipe Bueno: lecciones de su startup - El Ecosistema Startup** — 30/11/2026 07:51 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMjRlaFl5YXB4U1ZXLTNvdGozYWU2SzkxSWk3QUNIZV9fM1J5WlpTLVhCc0hvU0ltOEJsY2dhZVRHcFZJc3VrakRncG1OWWVMdmMwcjRBSnRpamkxTTQ5OFJCTUtsVjZROUZ1Q3RON283OGFSRndRZElUMXZEMDk1MzdXNy05NW5zX21qdw?oc=5)
 - **[Creadores] Reportan detención del streamer “Lonche de Huevito” al ingresar a Estados Unidos y decomiso de su celular - Mercurio Sinaloa** — 30/11/2026 05:51 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeFZkVVRYX3VYQUEySlo4Q3Yydm5FVEd5cjJVQ3ZLRjZUY2pVRmIyM01QdUVzbGttd0d3cjE0VDZNQTdyZlNyRm5TZFhrekI4V2dDejBzcFpqSVBwbmJNY0xnRlFpdW4yRXZqbFVWbG83VXJTS1hNTmI1dWxuTU0zTW0zNGtyRU4xZG4xY2lGOUpid3cwY1dERkNfM2I5ZWJ0TFVjR0J0VldLd05uZnFuYmM1RTd2T1l1Y21UTUZCaDRoT0ZOcnJLeHVObU5pVGdNRzN2X0E5VQ?oc=5)
 - **[Creadores] Luisa Fernanda W y Pipe Bueno: lo que la fama no les enseñó sobre los negocios - Forbes Colombia** — 30/11/2026 05:34 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRzNJdFhtNF81RGw1eEYyN3pfMHk3ZEdqNDlURlJUZkNwd3pRSll2SFRaR1JpUkliMkRsWDBZQlZWNXd5b2o4amFXVlhTXzQ1bGlaTHl2OWdxQU1fckpfRXlza29OS19IUVhjOGEyMnNud04wdWpIREhWR0lmYWRWWkZzQ3hialhGN3E2bWxTbHhsU1JCeDk5a2llMEU1aTRpbnBSTjJuYnplZkh0VVdzVE40cERfYmoxdi14WA?oc=5)
-- **[Creadores] Tulio Recomienda celebró el éxito e impacto social de la primera edición de Pollo Week: “Fue algo sorprendente” - Revista Semana** — 30/11/2026 09:55 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWExlLUNUTkZ2Rjl2c09JbTVtYzR5SXV5VHE1ejVQOVpxQzlnQlBMVWNSLXMtRmRuQ0JCYXBvZ1lDZUVGazBTTm5oX0lPYmw3MG41U1NYUkk5X3pxVlBGVXJETzIxWkYzTXAyOFp3LTdGcnpxdUs3YkhVMzVDUnN4QVdZUV9WeXp4R3NTYXVuZGFBYzVRcERQaGYtVHN4Vi1rb09hNmxBRDl6NndUdV9HTGJoOGx5Ry12eU8yeWhfRkM0ODEzN2RUdkFRWmFvbnhmM1p6eHZHZHVOMzZjcWFKeE10ZWtQX0xSQUHSAe8BQVVfeXFMT0VRamo3TVJTWW5VOEVMN2ZKU1gtaGJJZE90d3Zac2Zka0dtczB0bEtQVlRlbENib1hmODVibUxxM1lEeWFzLTZJamY2dklDTXFzdHJhQS0wTGd6ZFVIT0lzcDNlUExLNzBySVV3UExaZUJxbDQzZmFFb0ZJeWN1aTNTNXdIM1VpdnEtWEhaenRZYm9EcGNCME92bDhqVUkyV0NaeElWclRHWjN2NU5MM2k0U0VKS3F2dkI0a3N0ejhwVFdiaHhOR3ROcXBNTVRpclZVX1prdmJiNlNmV3pJYUY4UmVzZE5wV1JHSjJHVkE?oc=5)
-- **[Creadores] Westcol presumió su millonario regalo de Navidad; habría lanzado indirecta a Luisa Castro - La Kalle** — 29/11/2026 02:09 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaEhaSHJBeTBPMTRaSXdoMnhrVF9ERThVckhIRDZlUzV5UlRWYXZBdGkxYmxkdEtVMjhTeE02aHpaRnVxYjFZNWJlOXp4bUJDWFhZVHIzSm1rT3lYakRCYjhNRmk1bTJjWlhGZUtaZXNxWXBLV25uNlI3TEN5eW1ucFlTN0J4YzVORHJKR1QwZC01U2Q1ZndwcUw5eF9ibEFLZldSYzZHOVBZaEl5djlDQUVPdzVLWU5iRGFrV2hONEpWY21QdlBGYUFEaGdmb1l3VENybzFVMlpJeGdyQXhucVdn?oc=5)
-- **[Creadores] La Liendra quiso sorprender a Dani Duke por su cumpleaños, pero por un error le salio mal - HSB Noticias** — 29/11/2026 02:05 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUGd6NzU0UGZLV2xObDJwZ1hldFVMS1hIZDR5bnFXNmI3dE9jakFQQkZNcE1tdWpvSExWYlhtVWZ2bFZnUnk1QktRS20yZ0hQc1pSVlk5N0hCanhSeVgzTUpNb01ENlZ1Q2REZDdmT3hXSlRON3M5Qk1EdE5PYWJJV3RnWjk3TGtLNm9wamhxWmRrZS1zVndQbVlndEVHSVE3QzBTSDRpQ0QwTUszZTBFdlh1amJJaTBuUFh0Z0xVUUJKekVaTFhPSnRHOXVGcHVHVmluYVdSTFdaWXNBT1RITHhnQkNJcGpCT1dLdWVTQ1RfZ2J0?oc=5)
-- **[Creadores] ¿Sheila Gandara, ex de Juanda Caribe, se comprometió? Foto ha causado polémica en redes - Vibra** — 29/11/2026 10:13 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiwFBVV95cUxORnhGMjZsNGJodHhoRHh6S2RZWmlGamg4Wmh6QTJvU2lMb1hOVjdrWm41TWVja1BIaDJVNXUzck8xUjlDODVybzFlVzNVbUdNb0IyQjlKV1NQZXI2MF9LMHlBNGE1TEQtanpReXZrR0FzSjhrZUVXem00c3NXX2lLYUdPcmlwS3ZXX1lv?oc=5)
 
 ## Creadores principales vigilados
 
