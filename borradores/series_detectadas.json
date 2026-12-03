@@ -1,6 +1,28 @@
 {
-  "actualizado": "2026-12-02T05:29:44.598244-05:00",
+  "actualizado": "2026-12-03T09:49:12.082341-05:00",
   "series": [
+    {
+      "nombre": "FAIL KISSES a MAN? 🤣🏳️‍🌈",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-03T09:49:12.082341-05:00",
+      "ultima_deteccion": "2026-12-03T09:49:12.082341-05:00",
+      "canal_muestra": "Enano Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=l8elW0a9ptI"
+      ]
+    },
+    {
+      "nombre": "Trying to find fih in Minecraft",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-03T09:49:12.082341-05:00",
+      "ultima_deteccion": "2026-12-03T09:49:12.082341-05:00",
+      "canal_muestra": "DougDoug Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=l9oWCVp3L4M"
+      ]
+    },
     {
       "nombre": "STAR FINDS KIWI 🤧😭 in MINECRAFT SAGA",
       "tipo": "serie_o_tema_candidato",
