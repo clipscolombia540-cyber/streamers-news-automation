@@ -1,45 +1,45 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 04/12/2026 03:54 AM (hora de Colombia)
+Actualizado: 04/12/2026 01:51 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 11.
-Noticias recientes: 9.
-Distribución por categoría: Clip de terceros: 5, Cuenta de clips: 3, Emergente por verificar: 3.
+Clips incluidos: 10.
+Noticias recientes: 10.
+Distribución por categoría: Clip de terceros: 6, Cuenta de clips: 2, Emergente por verificar: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### Can I catch at least one fish in Minecraft?
+### Why I'm awful at fishing in Minecraft
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos Minecraft
 - Canal que publico: DougDoug Clips
 - Publicado: 02/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 184.322
+- Vistas reportadas por YouTube: 189.748
 - Puntaje heurístico de interés: 9
 - Enlace directo: https://www.youtube.com/watch?v=l9oWCVp3L4M
 
-### ASÍ ES el NUEVO FERRARI y MANSIÓN de LONCHE y WILLITO en USA | SOYPAN
+### Can I Turn a Streamers Base into DIRT Before he Notices
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos de streamers
+- Canal que publico: Farex Clips
+- Publicado: 03/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 45.873
+- Puntaje heurístico de interés: 7
+- Enlace directo: https://www.youtube.com/watch?v=CZ4dHOYomrg
+
+### ASÍ ES la VIDA NOCTURNA en LOS ANGELES con LONCHE y WILLITO | SOYPAN
 - Categoria: Clip de terceros
 - Creador/canal detectado: Lonche de Huevito
 - Canal que publico: Soypan live
-- Publicado: 03/12/2026 07:00 AM
+- Publicado: 03/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 6.119
+- Vistas reportadas por YouTube: 16.707
 - Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=iETYfBlCN_A
-
-### FAIL KISSES a MAN? 🤣🏳️‍🌈
-- Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos de streamers
-- Canal que publico: Enano Clips
-- Publicado: 02/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 4.634
-- Puntaje heurístico de interés: 3
-- Enlace directo: https://www.youtube.com/watch?v=l8elW0a9ptI
+- Enlace directo: https://www.youtube.com/watch?v=Gy0kUdfbSq8
 
 ### Westcol y la Ganga salen de ruta en motos y la aventura se complica
 - Categoria: Clip de terceros
@@ -51,26 +51,24 @@ Distribución por categoría: Clip de terceros: 5, Cuenta de clips: 3, Emergente
 - Puntaje heurístico de interés: 1
 - Enlace directo: https://www.youtube.com/watch?v=V_GOgDhBhgc
 
-### DISPARANDO ARMAS REALES en ESTADOS UNIDOS con LONCHE y JELTY | SOYPAN
+### REYDELACITY AND ASHLYE FIGHT! 😳💔 REY LEAVES IRL THROUGH COLOMBIA AND REUNITES WITH HIS GIRLFRIEND...
 - Categoria: Clip de terceros
-- Creador/canal detectado: Lonche de Huevito
-- Canal que publico: Soypan live
-- Publicado: 04/12/2026 12:00 AM
+- Creador/canal detectado: Rey de la City
+- Canal que publico: xVEXARØx_44
+- Publicado: 04/12/2026 01:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 450
+- Vistas reportadas por YouTube: 85
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=njNa2ttyglM
+- Enlace directo: https://www.youtube.com/watch?v=OIMJMYfONWU
 
-### REACCION A LA CANCION DE LA GANGA, QUIEN ROMPIO MAS? | REY DE LA CITY
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
+### FREE LOS BA LIL NAAY & HUAN 62| REY DE LA CITY
+- Categoria: Clip de terceros
+- Creador/canal detectado: Rey de la City
+- Canal que publico: Canal no identificado
 - Publicado: 02/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 20.969
-- Puntaje heurístico de interés: 5
-- Enlace directo: https://www.youtube.com/watch?v=jkBCQ0q19Vk
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=hhfy2qZC824
 
 ### Leandro y Chanty Mejores Momentos YouTube
 - Categoria: Cuenta de clips
@@ -83,22 +81,22 @@ Distribución por categoría: Clip de terceros: 5, Cuenta de clips: 3, Emergente
 - Puntaje heurístico de interés: 3
 - Enlace directo: https://www.youtube.com/watch?v=ImonYNbcDsM
 
-### POR FIN LLEGO LA MOCHILA DE 30MIL DOLARES💸*Y NO LA PUEDO USAR*😭| REY DE LA CITY
+### SPENDING ALL OUR MONEY on CHRISTMAS SHOPPING in the USA | LONCHE AND WILLITO
 - Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
-- Publicado: 02/12/2026 07:00 PM
+- Creador/canal detectado: Cuenta de clips: Clips de Willito
+- Creador relacionado en el título: Lonche de Huevito
+- Canal que publico: Clips de Willito
+- Publicado: 03/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.792
+- Vistas reportadas por YouTube: 1.177
 - Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=u3EA0863p50
+- Enlace directo: https://www.youtube.com/watch?v=bmtS47BMeV4
 
 ### COPA KICK JORNADA 1(GRUPO I ) RESUMEN| MEJORES MOMENTOS 🔥
 - Categoria: Emergente por verificar
 - Creador/canal detectado: Emergente: NIC∅_GANER
 - Canal que publico: NIC∅_GANER
-- Publicado: 02/12/2026 07:00 PM
+- Publicado: 03/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
 - Vistas reportadas por YouTube: 6
 - Puntaje heurístico de interés: 3
@@ -110,53 +108,43 @@ Distribución por categoría: Clip de terceros: 5, Cuenta de clips: 3, Emergente
 - Canal que publico: basuquito
 - Publicado: 03/12/2026 11:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 117
+- Vistas reportadas por YouTube: 400
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=JDXcjs3Ilb0
-
-### NAIM DARRECHI: "NO ME ESPERABA QUE ME HICIERAN ESTO"… LO QUE HIZO DESPUÉS
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: Naim darrechi Kick
-- Canal que publico: Naim darrechi Kick
-- Publicado: 03/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.444
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=_Ga1Nd9V1nQ
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### Can I catch at least one fish in Minecraft?
+### Why I'm awful at fishing in Minecraft
 - **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** Can I catch at least one fish in Minecraft?
-- **Texto en pantalla:** Can I catch at least one fish in Minecraft?
+- **Título sugerido:** Why I'm awful at fishing in Minecraft
+- **Texto en pantalla:** Why I'm awful at fishing in Minecraft
 - **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=l9oWCVp3L4M
 
-### ASÍ ES el NUEVO FERRARI y MANSIÓN de LONCHE y WILLITO en USA | SOYPAN
-- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
-- **Título sugerido:** ASÍ ES el NUEVO FERRARI y MANSIÓN de LONCHE y WILLITO en USA | SOYPAN
-- **Texto en pantalla:** ASÍ ES el NUEVO FERRARI y MANSIÓN de LONCHE y WILLITO en USA | SOYPAN
-- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=iETYfBlCN_A
-
-### FAIL KISSES a MAN? 🤣🏳️‍🌈
+### Can I Turn a Streamers Base into DIRT Before he Notices
 - **Gancho A:** ¿Ya habías visto este momento de Series y eventos de streamers? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Series y eventos de streamers.
-- **Título sugerido:** FAIL KISSES a MAN? 🤣🏳️‍🌈
-- **Texto en pantalla:** FAIL KISSES a MAN? 🤣🏳️‍🌈
+- **Título sugerido:** Can I Turn a Streamers Base into DIRT Before he Notices
+- **Texto en pantalla:** Can I Turn a Streamers Base into DIRT Before he Notices
 - **Descripción:** Fragmento relacionado con Series y eventos de streamers. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=l8elW0a9ptI
+- **Fuente original:** https://www.youtube.com/watch?v=CZ4dHOYomrg
+
+### ASÍ ES la VIDA NOCTURNA en LOS ANGELES con LONCHE y WILLITO | SOYPAN
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** ASÍ ES la VIDA NOCTURNA en LOS ANGELES con LONCHE y WILLITO | SOYPAN
+- **Texto en pantalla:** ASÍ ES la VIDA NOCTURNA en LOS ANGELES con LONCHE y WILLITO | SOYPAN
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=Gy0kUdfbSq8
 
 ### Westcol y la Ganga salen de ruta en motos y la aventura se complica
 - **Gancho A:** ¿Ya habías visto este momento de Series y eventos de streamers? 👀
@@ -168,25 +156,25 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=V_GOgDhBhgc
 
-### DISPARANDO ARMAS REALES en ESTADOS UNIDOS con LONCHE y JELTY | SOYPAN
-- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
-- **Título sugerido:** DISPARANDO ARMAS REALES en ESTADOS UNIDOS con LONCHE y JELTY | SOYPAN
-- **Texto en pantalla:** DISPARANDO ARMAS REALES en ESTADOS UNIDOS con LONCHE y JELTY | SOYPAN
-- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=njNa2ttyglM
-
-### REACCION A LA CANCION DE LA GANGA, QUIEN ROMPIO MAS? | REY DE LA CITY
+### REYDELACITY AND ASHLYE FIGHT! 😳💔 REY LEAVES IRL THROUGH COLOMBIA AND REUNITES WITH HIS GIRLFRIEND...
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** REACCION A LA CANCION DE LA GANGA, QUIEN ROMPIO MAS? | REY DE LA CITY
-- **Texto en pantalla:** REACCION A LA CANCION DE LA GANGA, QUIEN ROMPIO MAS? | REY DE LA CITY
+- **Título sugerido:** REYDELACITY AND ASHLYE FIGHT! 😳💔 REY LEAVES IRL THROUGH COLOMBIA AND REUNITES WITH HIS GIRLFRIEND...
+- **Texto en pantalla:** REYDELACITY AND ASHLYE FIGHT! 😳💔 REY LEAVES IRL THROUGH COLOMBIA AND R
 - **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=jkBCQ0q19Vk
+- **Fuente original:** https://www.youtube.com/watch?v=OIMJMYfONWU
+
+### FREE LOS BA LIL NAAY & HUAN 62| REY DE LA CITY
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** FREE LOS BA LIL NAAY & HUAN 62| REY DE LA CITY
+- **Texto en pantalla:** FREE LOS BA LIL NAAY & HUAN 62| REY DE LA CITY
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=hhfy2qZC824
 
 ### Leandro y Chanty Mejores Momentos YouTube
 - **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
@@ -198,15 +186,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=ImonYNbcDsM
 
-### POR FIN LLEGO LA MOCHILA DE 30MIL DOLARES💸*Y NO LA PUEDO USAR*😭| REY DE LA CITY
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+### SPENDING ALL OUR MONEY on CHRISTMAS SHOPPING in the USA | LONCHE AND WILLITO
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** POR FIN LLEGO LA MOCHILA DE 30MIL DOLARES💸*Y NO LA PUEDO USAR*😭| REY DE LA CITY
-- **Texto en pantalla:** POR FIN LLEGO LA MOCHILA DE 30MIL DOLARES💸*Y NO LA PUEDO USAR*😭| REY D
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** SPENDING ALL OUR MONEY on CHRISTMAS SHOPPING in the USA | LONCHE AND WILLITO
+- **Texto en pantalla:** SPENDING ALL OUR MONEY on CHRISTMAS SHOPPING in the USA | LONCHE AND W
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=u3EA0863p50
+- **Fuente original:** https://www.youtube.com/watch?v=bmtS47BMeV4
 
 ### COPA KICK JORNADA 1(GRUPO I ) RESUMEN| MEJORES MOMENTOS 🔥
 - **Gancho A:** ¿Ya habías visto este momento de Emergente: NIC∅_GANER? 👀
@@ -228,26 +216,17 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
 - **Fuente original:** https://www.youtube.com/watch?v=JDXcjs3Ilb0
 
-### NAIM DARRECHI: "NO ME ESPERABA QUE ME HICIERAN ESTO"… LO QUE HIZO DESPUÉS
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: Naim darrechi Kick? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: Naim darrechi Kick.
-- **Título sugerido:** NAIM DARRECHI: "NO ME ESPERABA QUE ME HICIERAN ESTO"… LO QUE HIZO DESPUÉS
-- **Texto en pantalla:** NAIM DARRECHI: "NO ME ESPERABA QUE ME HICIERAN ESTO"… LO QUE HIZO DESP
-- **Descripción:** Fragmento relacionado con Emergente: Naim darrechi Kick. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=_Ga1Nd9V1nQ
-
 ## Noticias y contexto
 
+- **[Creadores] Andrea Valdiri reveló la millonada que le pagó WestCol por pelear en ‘Stream Fighters 5′: “Solo por montarme” - Infobae** — 04/12/2026 01:31 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOajgyZklZX1lYdU1SQXFFeDdHRmdVajJId0FWakpZVDlVUVM3dEJuWGh1ZzBiTlo3SjNUaWJXUUFrRTR0MFNGVzI0TXRnRDRqTTRNY3hicWgxLTBQTG1qTVZyRmU1WURxVTJ0azZWQjhaLTJkbTlIa2tnTExRRnRaUlItVkwwUlhScG95c3gwSVlwNmd6aTJ6MWQxcnZJU01qNUNzZWl2eTJzV1ZjM1lQLTdRcFkwQ3dEbXpXeTluelZBNFdWMnotMlNNNGtzM2Ntbkg0OEc4dVVkVzdjRnNUNGhCY9IB_gFBVV95cUxOcTJTQjZjQlVla09lTFRXMm5oS19pckZ4U1ItRVZzSEFncUNaYjBUS2RIR1hDM2dLWS13NFVURjRtRmJQVE5WbVdsUVpiTmxyNUhGdGg2ankwdlNGOUxpVXN6RFRhamRBRVQxdXRzRXVPNG1aQ3FCSWkwU3ZUaTJoNFB0c3laY2dVZld3Wjl0bzhldHJxcDZKMTRNQXd2ZWlob29ndTNYd0dEaWhPdVpkN0YtVmU4ZUJBNkZkRk9ReFNwd0J1eXhpcHZucFdZVkNhZzBndjl6UktZYVZRUWk0SWJfX244X2ZGblkzNWFFVF8xTm02OTN0bVp5OTVqdw?oc=5)
+- **[Creadores] Show de Juanda Caribe amenizó las vísperas de los 400 años de Plato en el campus universitario, por gestión de - EL INFORMADOR - Santa Marta, Colombia** — 04/12/2026 12:48 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMirAJBVV95cUxPVS1UbWFZWW1FZkZhM3NlWGtId2pkeTk4WFF1elJYZVFjS0FCRDRmaHUyUXRwckVpOGVxcVBIbm9OelB4UTJCanRHaE5zV3JzbDVsdGZ6QjJ6VW9jQ1pMclRaUUpJZ21VZzJvbTNjcDI1UFgyUHlsbl9BWnQ5b2E0WE5lNzg4YktGWXVfOS1BcDNHRFBXOExVbS13dzV3U091TTRQUFRxREV4dXk2OU9QOVlacVVWS0t2Q3labzQwR2laaW5XZUVUZHppYUlaVjVNSUVRbEVVNzZqRFhHWDV4b184TGJTZTdaaFZHTmNqVGlBbWdsemRGWFdibVlaUGEtbHkzN0NZWk5kS2RrRldmeHpUU2hnNWdzdTJWdVMteVdhT3V5eEtSemFqVlQ?oc=5)
+- **[Creadores] Yeferson Cossio respondió a las críticas del mexicano Poncho de Nigris, quien lo retó a pelear en un ring de boxeo: “Tengo a mi mamá en una finca que yo le compré, no en un ‘reality’” - Infobae** — 04/12/2026 12:37 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNLXF1bFI5dGI4Z2JqRWI4QVBOSFJpQ01EOWZYUmRWejBSbWdvVm03STZGeGdDQnNaUmRhVURRY3AwZDNDcGZVbTBzb3VHY3RUTUhzRDNGUjNEbEY5aFFZVGlJTzc4ZjZYcmlsN0VxZ1dMRHJUUkp6WVhUWlNlSFZCblltVmgxdzdUaE5UbVo4Y05zdXFEODFpTHBlVnNQUXN1YmxTN1hWY1FNRXctNUV4bU9yV1U5VGFmZElyRHBPdFhjQ01LYmFfMXNyZGpPdDBrTzQ5bUtVM0VDajNPcGo3cEhoUjFDZTdVLTRsRmNvQUNQRHIyRnFBVGtpUzRWVVhSUVJJN2p2YXA2NktKTnZvYnBtREJNbHRTMklSV3F6cnF0VjllUlVYMFkyQllOb1pDVndYVGoxdWREZk9xcnR0MVBua9IB3gJBVV95cUxQUFVDMXFxcXBfSndpSHpvLWtPX3YwM2tKeDR0TEVQNmM1a2xwQks5c24zM29veUFLdmtHZldzT19aajhVbW1YTktMMkhncDBFUkoxUHFGQUtXemxLaEs0RzQwSkZLcFVZVWRWYkIyWEdJaFFZRDczdDFMWjJrRm15VFpiVGVtTW9aeXlPQVFfYUJnRXhmN0EwanlYd2hkcDhFWVlibW1YRVVHQmdZd1F5cVE2eEJjZmFFakdpdEstNkw2SnBpVGhIaUpKb25DejFTOU1KNmRMXzVaNE93RVRzaVBGcFhoVmlQOGlNVlc5SGZYaHJtVHowQUY2VWZxVlZRUWV4Y05BcWlVUmNuUWQtNjM0NzQxSnVJaGExNk1QREJGTzZ4YWFEVUxlQUJSMW1BQlN1bUh5bFFDc05jaVQ3T2F1QngxdmNNci1uYlhpOGxJcFFpYWhXeWV2bTNrdw?oc=5)
+- **[Creadores] ‘Lonche de huevito’ fue retenido en frontera de EU; le confiscan tres teléfonos e indagan sus ingresos - Super Channel 12** — 04/12/2026 12:34 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa2VyQ0RTMXJRZnVoN1hNUDJBM0FTc202aE9mTVBUWjBGUFVTZl91T3ozOUY5LTJaZTBCZ3Z4WmhoZXAxbG9vcHZXdWtpZjExaXctN18zckZ0ODRnOHkwZ0VUcmJpajlzRk45SkdpUUZ5b0o0bTYxWmVCTEc4ZXVSOGRQYkQzRGNoYjM4NjRkRlNjT1ZHQy1HZXNHaTNzc3ZlUVRPMFNUMHdJM1FUcS0xUl9ZOE1EanVqdWl4OGtBYkd1OVE?oc=5)
+- **[Creadores] Yina Calderón cuestionó a Aida Victoria Merlano por la guerra que tiene con el Agropecuario por su hijo: “No saben escoger al papá” - Infobae** — 04/12/2026 11:07 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMigwJBVV95cUxQODh1TWhEVHhSa0dOaHZJMHJKU2RDWjk1N2ZhYTJlZlhOUUFCMzNGend4cjVRaHpESGxxQV9fQWtDTUprdEdva0FQdzRPR0phTnNrdllFd2lnWWMxNkg4VXFjVl8tUExuS1lJVDZ6cUZDTVVGbklYU1djbFlNQXNZMVpid2pkdzExNTU3d0pPd0ZoZjBEc1hoOFYzWWEzMnFRc1BXa3YzWFZPMElDWWVKQ3NweU4zUFRWR21BdGdGY08xRWo2SVBYLTBjdU00bGFTc2ptaXF2QXZmN3JlSXpHbVVITFJBSlpSazA5NVhfcW1kUUNTNjZUbTJSdkFhWG96THM40gGeAkFVX3lxTE1tQ3U4aWJzaktGcEt4aFAyQWlPTXcxYXhFdUwxMHZVTlZQdFM3R2w4S2NTdmNIc1FuZHBEN3YtcjBRaDZsQkI2UTJQQXJTci1QNEpSdHlXV2lheUhXRVNMMUxkdlJEN3I2dnpJM2JFS0lXS3NUTm15YjUwSFdGbnJPUVluSGdERlo1WFVFLUJLWDcta08zUjBlTTZIRTVQcF9YZURtdmxWMG1xMkxyNHlwMmREM0dJbTBKaURRMHkwVXdiWTNMWkZXNS1fWnpya29iQVBHWTFyY3RjeEo4MkctTjFONzYxM3hwQ0pwdGRlQkJsMWRIbHVCU3UxX19ZT2NXNjJtWHkyWldWTjJNTHdfcUhBYy1nOGtGZU9UckE?oc=5)
+- **[Creadores] Juanda Caribe se presentó en el campus universitario de Plato en vísperas de sus 400 años - Seguimiento.co** — 04/12/2026 10:02 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVXRYZEhOcHZEWGlmNm12YS1NSzhQb1Y3VHRnaXYzUlhFelh6TG4tYUlaZmE1bFR6QlJlU1NIXzFEelcyZ2I4SFN3ZFhFVXdkMlVCUU12ZlNRWkI5WXRFdVJIMk1pdVVNbmFLTFVxNXBudkxoTDhMenVJVUx4SXBwWXg0elhZd0NXWUppWExtb3ZOeXY1QXdubk1RWFRXQUh2Y1ZsYjNPNmJaN0hOVFRnSVdJNDR5T2JscXZaTlczNTRpUnRsMU5iQWdxMXo0Q09VUFVrM2JaNnhsVEZ1TWc?oc=5)
+- **[Creadores] Revelan la millonada que WestCol le pagó a Andrea Valdiri por pelear en Stream Fighters 5 ¿La mejor paga? - LOS40** — 04/12/2026 09:47 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSkZYMzZDTExGN1hsU214Y1pWUmxObkRvRTJ5bzBTZlJpc0V2a3UtV3k0bFJtWUVPQlRUSUwwNkZmcFBJdmtnaVhBN0pUdHFGQnEzVnBTZ2FZdXdwaTA3ZzdjdGlfNmdKOEdBLVdvLVFDNVZLa2FselBWRmtmSzBjNEZPdVJ5YjNkVEZpWWw4M1QtQUM4RmEwZWF4MjBVaHdNSXRmZ0o4eW1hbkoxNDlXbnZzbnIxMTlhVDVkc0RvYkQ5MEZHd09xMGc4dEtWUE5wN1N0NUxlV0JvRlNUaS04andvYUVrUdIB5gFBVV95cUxQSkZYMzZDTExGN1hsU214Y1pWUmxObkRvRTJ5bzBTZlJpc0V2a3UtV3k0bFJtWUVPQlRUSUwwNkZmcFBJdmtnaVhBN0pUdHFGQnEzVnBTZ2FZdXdwaTA3ZzdjdGlfNmdKOEdBLVdvLVFDNVZLa2FselBWRmtmSzBjNEZPdVJ5YjNkVEZpWWw4M1QtQUM4RmEwZWF4MjBVaHdNSXRmZ0o4eW1hbkoxNDlXbnZzbnIxMTlhVDVkc0RvYkQ5MEZHd09xMGc4dEtWUE5wN1N0NUxlV0JvRlNUaS04andvYUVrUQ?oc=5)
 - **[Creadores] Streamer Lonche de Huevito revela el incómodo momento que vivió ante agentes fronterizos de EU - Debate** — 04/12/2026 01:21 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM3RLSkc3bC1HZjJRZnFZUXAzV0dneGNiVFg5SUFlaTNQdU95Y0tla0x1NWxhU0pSWUVjVVNtMTNpdmhKOWswWVdETDFuWFdBZXRSTTlfQlBnY2FteVFWcUpfSERxWGMxTUNCTDctMWt1T05ESHJFSmVaVU5NNkhCcTdOSWtIWEhzVW1wX0RlOFBjX3hjTVE4TWFDYjZmNmlPMXRaVW1ITVdWTTZ6OW96Z0plU3JmZlVrX29VaUNOSFc3UFVwVnVoS0pTelo5ZXI4TkN0M3loeTNUTnNqeTZsODJ6NEY?oc=5)
-- **[Creadores] Show de Juanda Caribe amenizó las vísperas de los 400 años de Plato en el campus universitario, por gestión de Margarita Guerra - Gobernación del Magdalena** — 03/12/2026 11:30 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNWkhFYWRmMXRrRXhmYWtBNmVFS2pNVUJGMlFFVmlsVnZ4eVdDR1VFUmpzellPUVJOTXpRVUEteGlLUTNLNVpmem9WXzVPNm1JX1FNRmFuSDBoYkJiZ0JwT284cmNySVpuQktiZnN2WUVmNXhOQS11UUpmcUNkenIxQ3FRbHB5MXJzc2xlRmJ6VENQamZrYWl3bk9MMFBYa3c2cmJDMjNSZnVlUUN5LXBsMjFEajBDcHVkYTlaMDhnaTB1NndyN2xlOW5kanNSU0RpTjVjZHJrWnh5eEcwMHBUeHV5NE5veXlqQWg4OTEzLWZTdS01VGswRFNwTnhXTzA?oc=5)
-- **[Creadores] ‘Lonche de huevito’ es retenido en la frontera con EU e indagan sobre sus ingresos, revela - La Razón de México** — 03/12/2026 09:37 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZjZxYlVSUGR2Q3U4ajVhaUJ1S1NVbGVOMXVacHhnZEVYVS05U2RGZTFIbmI5NkJlalhlZTJTRy05ZFZtbkRVbkpBaTBKWmV2NzhvU0hUVWJhampnS3RTbzdtM2hLMGcwaWxyN095V2hpSFJTSGZ4bVFPWnM2Ny1jd1pQSlZidnZITi02WWhVNkhyaFdwcTc5cC01R1VHS3UyRWxTcXlXRW5VTzE3NFA5ZXJjbVNsY1VxYTUyZ0JyMXo4VXRKSHJyNEtNODA3TWpLd2dwdGJMQ0hzRDhSWjlYbjFXSGtiV3h4OVJrWUR4V3RWd9IB8gFBVV95cUxPZjZxYlVSUGR2Q3U4ajVhaUJ1S1NVbGVOMXVacHhnZEVYVS05U2RGZTFIbmI5NkJlalhlZTJTRy05ZFZtbkRVbkpBaTBKWmV2NzhvU0hUVWJhampnS3RTbzdtM2hLMGcwaWxyN095V2hpSFJTSGZ4bVFPWnM2Ny1jd1pQSlZidnZITi02WWhVNkhyaFdwcTc5cC01R1VHS3UyRWxTcXlXRW5VTzE3NFA5ZXJjbVNsY1VxYTUyZ0JyMXo4VXRKSHJyNEtNODA3TWpLd2dwdGJMQ0hzRDhSWjlYbjFXSGtiV3h4OVJrWUR4V3RWdw?oc=5)
-- **[Creadores] La verdad detrás de la hija “escondida” de Westcol: ¿qué tiene que ver MeloodyG? - La Kalle** — 03/12/2026 06:27 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMizgFBVV95cUxNeFdoM08tOW1nMXFINVpfcHFUaGRuLVFPNFJvQ2R4VFBBSHRreDR0bTcwNVZvMFBUZkFTWGVOUWxubUE1eE03Vk9oN3RhVV81aWFSMTJlNnJWYU80TXYxZ3gxV3l6TU1sVzZpUkVNUlhwa0d4SzRkYUdNdXYyWFVtQ0NLU2xsbURXSGxVX3d1bExkYlc2dTNNRHZaVlNfbWkzVFNiY0RLankwSV9NUUZ0MkRsQzZmYnRTTUtDaTd0MDVCSk1hdEdaMWRabTJOZ9IB2wFBVV95cUxQLTBJWjhrOGhGcHlCMUFUMmtlT0ZGZVJnVVpHaEVpTXRhMkNfVWRfU1dMdTUwenBUQUIwdjMzaXJJa3pFcWsxM3RTeTJGNDhmb3VKV3pyRTRwYmdHYUVSVXB0SEFXRDRBQl9IbmEya2gwZEFwV0tOQ2RhMF9aTHNEeWNNSDk3ZkxkbjJQWnBQY2ktaFFOeUFrRXVUcWVUN2dJZzVraGhIN0RMdFJsR1Faemg1YTB3RkxzWXBRdzlaRkwtV2lGVFpFQzJiS0tDTndMUnpIWW5aQS1nUWc?oc=5)
-- **[Creadores] La verdad detrás de la hija “escondida” de Westcol: ¿qué tiene que ver MeloodyG? - La Kalle** — 03/12/2026 06:27 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLTBJWjhrOGhGcHlCMUFUMmtlT0ZGZVJnVVpHaEVpTXRhMkNfVWRfU1dMdTUwenBUQUIwdjMzaXJJa3pFcWsxM3RTeTJGNDhmb3VKV3pyRTRwYmdHYUVSVXB0SEFXRDRBQl9IbmEya2gwZEFwV0tOQ2RhMF9aTHNEeWNNSDk3ZkxkbjJQWnBQY2ktaFFOeUFrRXVUcWVUN2dJZzVraGhIN0RMdFJsR1Faemg1YTB3RkxzWXBRdzlaRkwtV2lGVFpFQzJiS0tDTndMUnpIWW5aQS1nUWfSAdsBQVVfeXFMUC0wSVo4azhoRnB5QjFBVDJrZU9GRmVSZ1VaR2hFaU10YTJDX1VkX1NXTHU1MHpwVEFCMHYzM2lySWt6RXFrMTN0U3kyRjQ4Zm91Sld6ckU0cGJnR2FFUlVwdEhBV0Q0QUJfSG5hMmtoMGRBcFdLTkNkYTBfWkxzRHljTUg5N2ZMZG4yUFpwUGNpLWhRTnlBa0V1VHFlVDdnSWc1a2hoSDdETHRSbEdRWnpoNWEwd0ZMc1lwUXc5WkZMLVdpRlRaRUMyYktLQ053TFJ6SFluWkEtZ1Fn?oc=5)
-- **[Creadores] Yeferson Cossio defendió a su hermana Cintia y desató enfrentamiento con Poncho de Nigris - Diario del Sur** — 03/12/2026 03:12 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOQnBzaXpOUXBaMEJyWGxCRWllRXBOYjBFaTVSNm5sT2Q5bmpxRU5Fd29IVGNGamc4ZWQtd244Q0JibU8yMklNdGNha3hMY0N5X2tBR3hRQk54Yi1ZQ2gybUZ2UXFBdFVsOWtfTXJId29WZlJmRmRLSVhxa2NkUkhhQkptZW96NnFMeEFEeE5hYVdHMUlKVmJnVzE2Mk9POTlSVjFvaVppbVhMMDQtX2hOampWMWF3SFE5X1M2NmVqaGZKbWp0Skh6Znd0cW9CQ3dIdEhLckxlNnRwNnVsLVg3M1pqZ2FJVnF5SjZzTGw3VzFndXQ5djZ6cjF3Skx4N3VPbGFkVjE0UUpQVlZWNWFoMWtTRmJQRWp1SDRobUVXUVoyQTltOFAySUk1Ym1wekhTQ3l5TG9JdF8zX2s?oc=5)
-- **[Creadores] Estalla pleito entre Yeferson Cossio y Poncho de Nigris por Doña Alegría y Cintia Cossio: "Súbete al ring" - La Mejor FM** — 03/12/2026 12:30 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOFgtWkZNQVR4dUxMeWdCVkJyUmpsOTFHRWZjbWdHNXZCMlhrSDlsQXpLYldDZnBia1V3U0xsUEhMS0duQmE3c04tRXhycHAyVEV5dWlvbU9UOVVNa3A3WTFUel9rVGhZcVZoUGc2a3hnVEdOZlZ2M2NCdTRzbVh3TmpGMWlnUVJ4cEt5Mm1IT3lkUmVJV0NINkhMMXlQVTZfcmYxWFJNZHRDLWhlb2JEUEtBVi1QWnNBbXFPN0RCR3NQdzZCZE1seWtFNHl5cDV3MlNV?oc=5)
-- **[Creadores] ¡Mañana es el show! Juanda Caribe llega a Ibagué con todo su humor - El Nuevo Dia (Colombia)** — 03/12/2026 10:15 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUmFaT0VGNTI5bXpmZ3pXdFRsMG5ONHlzRnRXMjA0ZHI1VkdzZUJRTXQyd3FOUVJvOHhnMHNwQXk2eUNkYjRRVmpKZzRsSGlUUlFodnVIT01YcThZZDRTQzlPN0tGeW55b1FpdDBITEVIWTM3YVpsWFdveVNDZmV6b05OUkp1eXM5d1hwcXRGaVNfOXhHZGdyYWc1U3RYc3UySDBSLS1UY2dCek8xT1BON055Z1Y3bmsybTdzUW5ISXhodVk?oc=5)
+- **[Creadores] Yeferson Cossio defendió a su hermana Cintia y desató enfrentamiento con Poncho de Nigris - Diario del Cauca** — 03/12/2026 03:12 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZzVXdmEzZ3FmdW5TbTF4bUQ1MUxoSjBBZ0RTUnpfMVo2YXZrMlNIWi1FeEJVTnhnVUtjdGxHamh2LXBrNzkwRlEzQ1VBaU9zZ0pDMlR0VXZ4ZVR6M2cydTV2c1UycG1LVWhMcW9XdUNDMElDd2tlNzIxa25lYjl2dWdPMEZGaUIyQVVwWWdlekxlMEp2VXljclVybWdFVUVKYlh5Nmo1Sy1LQWJ4d2M0RDF2U0pYX1Z0TEZ5cGt1S2o2QVJJblNQOExQQ2hzX3p6dTdwaGwwakdiVmluZ2NuNnZXcjYtemkyRzRzVVA4VnJhdWhtc1hWd1B0akFvX0szVkJldEFkMzNEZFdGTHdKRGZYaW91OFIwSGxoUUhWZmUzdGFMNmN0RHVSOWFEQURHc2hTNGl0V1M?oc=5)
 - **[Creadores] La Segura muestra cómo lucían ella y su madre antes de las cirugías. Así se veían - El Espectador** — 02/12/2026 04:24 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiygFBVV95cUxOdDF6Mzg0Q18wV2xFLUgwZ1pqaks5ZG1ScTV1T0J4VjltRlhXUmo3eGpETmFCaFVBQ0Q2empwSHRTSXRnS0FtTUd3WXkwVDB1bnc3MVdVZWpyMVFrbDFGMlZ0bFo3NDU3emkzQTFQeGtPaDE3c2FnbmFzU2RENkt6YUlyOF93VW1JeV9ycEd4YXd1UHpjTUVVLVJ4eVh2dVRnV01EMmpLUndpTGtDWnZrSjhoSUhZRUNOOFlsV0JfMDZvLXRSZmJFNGp30gHeAUFVX3lxTE1zTTdxTV9yeUxhY2RIek85UEFlVXk1SzZOamRrMHR1cGE3WHVkOG1WUlJGWDZKOWhsanFQS3JFalpKR1dKcUI1a0hOcjdXY3JUakU1QXh4MUp2RjBXSUozTjloUmlDN0ZBOERjdGVYcEpTNzFQLXhXNzlaNXdHMnY5Z3RFSzBBa1NpOXJpcndhekRZOUlET3h2V1ZTZFdkZEpCOGI3TVZyaHc2ODBIQkJXQ08tWWNIU3ZpYUVTTFdOZTg0SWxheFNjTG83UFZPVEpYNWppMmRvMDhRYkpGdw?oc=5)
 
 ## Creadores principales vigilados
@@ -270,12 +249,16 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
-- **FAIL KISSES a MAN? 🤣🏳️‍🌈** (candidata por revisar) — última detección: 2026-12-04
-  - https://www.youtube.com/watch?v=l8elW0a9ptI
 - **Can I catch at least one fish in Minecraft?** (candidata por revisar) — última detección: 2026-12-04
   - https://www.youtube.com/watch?v=l9oWCVp3L4M
 - **Westcol y la Ganga salen de ruta en motos y la aventura se complica** (candidata por revisar) — última detección: 2026-12-04
   - https://www.youtube.com/watch?v=V_GOgDhBhgc
+- **Can I Turn a Streamers Base into DIRT Before he Notices** (candidata por revisar) — última detección: 2026-12-04
+  - https://www.youtube.com/watch?v=CZ4dHOYomrg
+- **Why I'm awful at fishing in Minecraft** (candidata por revisar) — última detección: 2026-12-04
+  - https://www.youtube.com/watch?v=l9oWCVp3L4M
+- **FAIL KISSES a MAN? 🤣🏳️‍🌈** (candidata por revisar) — última detección: 2026-12-04
+  - https://www.youtube.com/watch?v=l8elW0a9ptI
 - **Trying to find fih in Minecraft** (candidata por revisar) — última detección: 2026-12-03
   - https://www.youtube.com/watch?v=l9oWCVp3L4M
 - **STAR FINDS KIWI 🤧😭 in MINECRAFT SAGA** (candidata por revisar) — última detección: 2026-11-30
@@ -329,10 +312,6 @@ Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferi
 - **minecraft live fun with unfav #livestream #gaming #livestream #shortslive** (candidata por revisar) — última detección: 2026-10-26
   - https://www.youtube.com/watch?v=AUrOF05Zsro
   - https://www.youtube.com/watch?v=0cVdyR7qAZI
-- **Los MÁS graciosos DE TODOS LOS TIEMPOS en Minecraft #200** (candidata por revisar) — última detección: 2026-10-25
-  - https://www.youtube.com/watch?v=baxgRU5X4DY
-- **1 Hour of Hax to Convince You to Vote Him for Streamer Awards** (candidata por revisar) — última detección: 2026-10-25
-  - https://www.youtube.com/watch?v=zP2CgMI2SdY
 
 ## Busquedas de emergentes
 
