@@ -1,15 +1,37 @@
 {
-  "actualizado": "2026-12-03T09:49:12.082341-05:00",
+  "actualizado": "2026-12-04T03:54:23.846902-05:00",
   "series": [
     {
       "nombre": "FAIL KISSES a MAN? 🤣🏳️‍🌈",
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-03T09:49:12.082341-05:00",
-      "ultima_deteccion": "2026-12-03T09:49:12.082341-05:00",
+      "ultima_deteccion": "2026-12-04T03:54:23.846902-05:00",
       "canal_muestra": "Enano Clips",
       "enlaces": [
         "https://www.youtube.com/watch?v=l8elW0a9ptI"
+      ]
+    },
+    {
+      "nombre": "Can I catch at least one fish in Minecraft?",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-04T03:54:23.846902-05:00",
+      "ultima_deteccion": "2026-12-04T03:54:23.846902-05:00",
+      "canal_muestra": "DougDoug Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=l9oWCVp3L4M"
+      ]
+    },
+    {
+      "nombre": "Westcol y la Ganga salen de ruta en motos y la aventura se complica",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-04T03:54:23.846902-05:00",
+      "ultima_deteccion": "2026-12-04T03:54:23.846902-05:00",
+      "canal_muestra": "Clips de Streamers",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=V_GOgDhBhgc"
       ]
     },
     {
