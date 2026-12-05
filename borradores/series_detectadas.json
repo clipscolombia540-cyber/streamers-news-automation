@@ -1,26 +1,15 @@
 {
-  "actualizado": "2026-12-05T08:07:30.366115-05:00",
+  "actualizado": "2026-12-05T16:49:10.107011-05:00",
   "series": [
     {
       "nombre": "Westcol y la Ganga salen de ruta en motos y la aventura se complica",
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-04T03:54:23.846902-05:00",
-      "ultima_deteccion": "2026-12-05T08:07:30.366115-05:00",
+      "ultima_deteccion": "2026-12-05T16:49:10.107011-05:00",
       "canal_muestra": "Clips de Streamers",
       "enlaces": [
         "https://www.youtube.com/watch?v=V_GOgDhBhgc"
-      ]
-    },
-    {
-      "nombre": "Can I Turn a Streamers Base into DIRT Before he Notices",
-      "tipo": "serie_o_tema_candidato",
-      "confirmada": false,
-      "primera_deteccion": "2026-12-04T13:51:06.946044-05:00",
-      "ultima_deteccion": "2026-12-05T08:07:30.366115-05:00",
-      "canal_muestra": "Farex Clips",
-      "enlaces": [
-        "https://www.youtube.com/watch?v=CZ4dHOYomrg"
       ]
     },
     {
@@ -28,6 +17,28 @@
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-04T21:21:18.519259-05:00",
+      "ultima_deteccion": "2026-12-05T16:49:10.107011-05:00",
+      "canal_muestra": "Farex Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=CZ4dHOYomrg"
+      ]
+    },
+    {
+      "nombre": "Secretly Turning a Streamers Base into DIRT",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-05T16:49:10.107011-05:00",
+      "ultima_deteccion": "2026-12-05T16:49:10.107011-05:00",
+      "canal_muestra": "Farex Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=CZ4dHOYomrg"
+      ]
+    },
+    {
+      "nombre": "Can I Turn a Streamers Base into DIRT Before he Notices",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-04T13:51:06.946044-05:00",
       "ultima_deteccion": "2026-12-05T08:07:30.366115-05:00",
       "canal_muestra": "Farex Clips",
       "enlaces": [
