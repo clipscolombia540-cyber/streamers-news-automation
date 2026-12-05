@@ -1,23 +1,12 @@
 {
-  "actualizado": "2026-12-04T13:51:06.946044-05:00",
+  "actualizado": "2026-12-04T21:21:18.519259-05:00",
   "series": [
-    {
-      "nombre": "Can I catch at least one fish in Minecraft?",
-      "tipo": "serie_o_tema_candidato",
-      "confirmada": false,
-      "primera_deteccion": "2026-12-04T03:54:23.846902-05:00",
-      "ultima_deteccion": "2026-12-04T13:51:06.946044-05:00",
-      "canal_muestra": "DougDoug Clips",
-      "enlaces": [
-        "https://www.youtube.com/watch?v=l9oWCVp3L4M"
-      ]
-    },
     {
       "nombre": "Westcol y la Ganga salen de ruta en motos y la aventura se complica",
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-04T03:54:23.846902-05:00",
-      "ultima_deteccion": "2026-12-04T13:51:06.946044-05:00",
+      "ultima_deteccion": "2026-12-04T21:21:18.519259-05:00",
       "canal_muestra": "Clips de Streamers",
       "enlaces": [
         "https://www.youtube.com/watch?v=V_GOgDhBhgc"
@@ -28,10 +17,43 @@
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-04T13:51:06.946044-05:00",
-      "ultima_deteccion": "2026-12-04T13:51:06.946044-05:00",
+      "ultima_deteccion": "2026-12-04T21:21:18.519259-05:00",
       "canal_muestra": "Farex Clips",
       "enlaces": [
         "https://www.youtube.com/watch?v=CZ4dHOYomrg"
+      ]
+    },
+    {
+      "nombre": "Liam's Minecraft big sister",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-04T21:21:18.519259-05:00",
+      "ultima_deteccion": "2026-12-04T21:21:18.519259-05:00",
+      "canal_muestra": "Liam Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=dZs1I1HnTK4"
+      ]
+    },
+    {
+      "nombre": "Slowly Turning a Streamers Base into DIRT Until he Notices",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-04T21:21:18.519259-05:00",
+      "ultima_deteccion": "2026-12-04T21:21:18.519259-05:00",
+      "canal_muestra": "Farex Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=CZ4dHOYomrg"
+      ]
+    },
+    {
+      "nombre": "Can I catch at least one fish in Minecraft?",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-04T03:54:23.846902-05:00",
+      "ultima_deteccion": "2026-12-04T13:51:06.946044-05:00",
+      "canal_muestra": "DougDoug Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=l9oWCVp3L4M"
       ]
     },
     {
