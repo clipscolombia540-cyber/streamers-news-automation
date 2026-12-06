@@ -1,25 +1,15 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 06/12/2026 08:04 AM (hora de Colombia)
+Actualizado: 06/12/2026 04:41 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
 Clips incluidos: 5.
-Noticias recientes: 0.
-Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 1, Emergente por verificar: 1, Influencer de respaldo: 1.
+Noticias recientes: 6.
+Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2, Emergente por verificar: 1, Influencer de respaldo: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
-
-### Westcol y la Ganga salen de ruta en motos y la aventura se complica
-- Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos de streamers
-- Canal que publico: Clips de Streamers
-- Publicado: 04/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
-- Puntaje heurístico de interés: 1
-- Enlace directo: https://www.youtube.com/watch?v=V_GOgDhBhgc
 
 ### REYDELACITY AND ASHLYE FIGHT! 😳💔 REY LEAVES IRL THROUGH COLOMBIA AND REUNITES WITH HIS GIRLFRIEND...
 - Categoria: Clip de terceros
@@ -27,20 +17,31 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 1, Emergente
 - Canal que publico: xVEXARØx_44
 - Publicado: 04/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 834
+- Vistas reportadas por YouTube: 898
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=OIMJMYfONWU
 
-### VOLVI A COLOMBIA‼️ DIA 1 DE LA NAVIGVNG | REYDELACITY
+### ¿QUIÉN TIENE MEJOR PUNTERÍA? LA NAVIGANG DIA 2 | REYDELACITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
 - Publicado: 05/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 109
+- Vistas reportadas por YouTube: 197
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=OCYo9IsHRpM
+- Enlace directo: https://www.youtube.com/watch?v=-i246b57aK4
+
+### YEFERSON COSSIO vs PONCHO DE NIGRIS: The CONTROVERSY exploded and they challenge each other to a ...
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Icono Clips
+- Creador relacionado en el título: Yeferson Cossio
+- Canal que publico: Icono Clips
+- Publicado: 04/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 221
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=5reAdEfbrlw
 
 ### UN DIA EN LA VIDA DE UN CREADOR EMERGENTE #UnDiaEnMiVida #Streamer #YouTubeColombia #Vlog
 - Categoria: Emergente por verificar
@@ -56,25 +57,15 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 1, Emergente
 - Categoria: Influencer de respaldo
 - Creador/canal detectado: Yeferson Cossio
 - Canal que publico: lebriah
-- Publicado: 05/12/2026 01:00 PM
+- Publicado: 05/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 684.331
+- Vistas reportadas por YouTube: 925.759
 - Puntaje heurístico de interés: 8
 - Enlace directo: https://www.youtube.com/watch?v=qfJG-ppgzr4
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
-
-### Westcol y la Ganga salen de ruta en motos y la aventura se complica
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos de streamers? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos de streamers.
-- **Título sugerido:** Westcol y la Ganga salen de ruta en motos y la aventura se complica
-- **Texto en pantalla:** Westcol y la Ganga salen de ruta en motos y la aventura se complica
-- **Descripción:** Fragmento relacionado con Series y eventos de streamers. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=V_GOgDhBhgc
 
 ### REYDELACITY AND ASHLYE FIGHT! 😳💔 REY LEAVES IRL THROUGH COLOMBIA AND REUNITES WITH HIS GIRLFRIEND...
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -86,15 +77,25 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=OIMJMYfONWU
 
-### VOLVI A COLOMBIA‼️ DIA 1 DE LA NAVIGVNG | REYDELACITY
+### ¿QUIÉN TIENE MEJOR PUNTERÍA? LA NAVIGANG DIA 2 | REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** VOLVI A COLOMBIA‼️ DIA 1 DE LA NAVIGVNG | REYDELACITY
-- **Texto en pantalla:** VOLVI A COLOMBIA‼️ DIA 1 DE LA NAVIGVNG | REYDELACITY
+- **Título sugerido:** ¿QUIÉN TIENE MEJOR PUNTERÍA? LA NAVIGANG DIA 2 | REYDELACITY
+- **Texto en pantalla:** ¿QUIÉN TIENE MEJOR PUNTERÍA? LA NAVIGANG DIA 2 | REYDELACITY
 - **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=OCYo9IsHRpM
+- **Fuente original:** https://www.youtube.com/watch?v=-i246b57aK4
+
+### YEFERSON COSSIO vs PONCHO DE NIGRIS: The CONTROVERSY exploded and they challenge each other to a ...
+- **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Yeferson Cossio.
+- **Título sugerido:** YEFERSON COSSIO vs PONCHO DE NIGRIS: The CONTROVERSY exploded and they challenge each other to a ...
+- **Texto en pantalla:** YEFERSON COSSIO vs PONCHO DE NIGRIS: The CONTROVERSY exploded and they
+- **Descripción:** Fragmento relacionado con Yeferson Cossio. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=5reAdEfbrlw
 
 ### UN DIA EN LA VIDA DE UN CREADOR EMERGENTE #UnDiaEnMiVida #Streamer #YouTubeColombia #Vlog
 - **Gancho A:** ¿Ya habías visto este momento de Emergente: G-SAM? 👀
@@ -118,7 +119,12 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 ## Noticias y contexto
 
-No se encontraron noticias recientes en Google News RSS.
+- **[Creadores] Luisa Castro publicó fotos con Westcol y un mensaje que despertó rumores: “No te sales de mi mente” - LOS40** — 06/12/2026 02:16 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR0hpU1FTY2w2RC1xbld2UEw2dW11TmxqSnhhYWNPUmZQbDhnTE1PRkNFOGNTRjVrNDJFOUZwd3NwUHFrSmxtWDFtV253bjBxakcxNGQ1ZU4ybWFsMmNkeEJYX0lkTVlPaUprTV9vR3hyYTZQcG91UFdxcE9Ka1h4cm81NGtiQWpFNzRCMFJSZFFvTFp4S2hkVWlMSE5aZzJJOTRNendCWWQxdVNJcjZqWmxnbDZjM2pWV0wxU0VkTjM0emYxQy0zeNIB3AFBVV95cUxOYm1UbFBkdXB1ZERkSGpvcm5Kbm42S0ZfZ3BoaUptdXRFcDlwZTdvdG1TcVI1T0NrdWRyMXpoTGwtdXhtQ1c3dXQ2bHVCNVN4M0k2M3l4bkdyWnlVUzlFNVRYcDk2djZHMXExTGh3cjN2NUtOZ3JLaU93Y0NxcnQ3Tkc0VklUc3M0Z0poT3lZem9DU1ZSTGdUb3R1bTl0OUNOS1k0LUFTN2EyLUZvNWtkZ3VOTnU1VWtHTVNyNUVRRndUZGNEbmRMamp4cDdVbnVQQTVuaVh0VDYta1Y2?oc=5)
+- **[Creadores] Luisa Castro publicó fotos con Westcol y un mensaje que despertó rumores: “No te sales de mi mente” - LOS40** — 06/12/2026 02:16 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYm1UbFBkdXB1ZERkSGpvcm5Kbm42S0ZfZ3BoaUptdXRFcDlwZTdvdG1TcVI1T0NrdWRyMXpoTGwtdXhtQ1c3dXQ2bHVCNVN4M0k2M3l4bkdyWnlVUzlFNVRYcDk2djZHMXExTGh3cjN2NUtOZ3JLaU93Y0NxcnQ3Tkc0VklUc3M0Z0poT3lZem9DU1ZSTGdUb3R1bTl0OUNOS1k0LUFTN2EyLUZvNWtkZ3VOTnU1VWtHTVNyNUVRRndUZGNEbmRMamp4cDdVbnVQQTVuaVh0VDYta1Y20gHcAUFVX3lxTE5ibVRsUGR1cHVkRGRIam9ybkpubjZLRl9ncGhpSm11dEVwOXBlN290bVNxUjVPQ2t1ZHIxemhMbC11eG1DVzd1dDZsdUI1U3gzSTYzeXhuR3JaeVVTOUU1VFhwOTZ2NkcxcTFMaHdyM3Y1S05ncktpT3djQ3FydDdORzRWSVRzczRnSmhPeVl6b0NTVlJMZ1RvdHVtOXQ5Q05LWTQtQVM3YTItRm81a2RndU5OdTVVa0dNU3I1RVFGd1RkY0RuZExqanhwN1VudVBBNW5pWHRUNi1rVjY?oc=5)
+- **[Creadores] ¿Quiere volver? Yeferson Cossio sorprendió a su expareja con inesperado mensaje - Candela** — 06/12/2026 09:11 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1A5ODNlUVlSYXdhSHZEb2U0WXlDMmFoUy1JWFdISmRQczltLUtINjdoWmRsVFN5YkhTSGRyMXl1eGFocll0RThELUtGOXAxQmcxSHJIcmVlUGRQckNCUEo0eEVGc092REk4REJuSWdSR2gtRFBaNUJHMzk4V2NJaWhVUTVPeVdEaVh4RTJWalZoUQ?oc=5)
+- **[Creadores] ¿Todavía la extraña? Yeferson Cossio sorprendió con inesperado mensaje a su expareja - Vibra** — 06/12/2026 08:57 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLVZHZF9LdnRDRzl4MkdJaWtaNHNFRm5mOER3V3BZUjV3eXB1MUVUT2ZzcHUwdmhKUVRoajZCckVYT0tXOWQtbHVBaXZvX2tMYnRSb1ljM19yNmo2YTdwbFpCOG9FRjdSTjFFR0FCVGVTX1EtT2pqbnVHVl9WeURXRmJEQV83cGlqZ2lB?oc=5)
+- **[Creadores] ¿Qué pasó con Lonche de Huevito en Estados Unidos? El streamer revela por qué lo retuvieron - sdpnoticias** — 05/12/2026 12:23 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTHJxcGZhbGFLVE5vNUdnbmxJV0VDeVlLaU5GRTdaU015RnlrdlU4bGxoLWs3dnFtcXBpeE9WN243VldzWkhJN043Wm9SSTQ2YXpfY19kb2tWbThOTUtwZllWSWdvU2FfSWlkQjJBdVdLQ0poYWVVY0J6UWhzcy1FWVc1RDZZNTd5eE4tTWEzM2o0ak9SQlpvLWd2TkJtNjZwbHl4RTFDeV84R1dzclpwREtRdGhtdGNEc2c1X3hOY0YwYmJXU2FTWGpMSnBoekNVWEVPZURn?oc=5)
+- **[Creadores] Streamer Lonche de Huevito revela incómodo momento que vivió ante agentes fronterizos de EU - El Canal de las Noticias** — 05/12/2026 07:16 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVzZyallwYnNNcklBLS1DMWdUdXlRdlpPWFJEM1Bvb0cwS21CaGNvUHd1cEk5OTZGSmYwMFFmbWF0bmhiX2dlYkdIa29sRlpaSVFCM3RQV09iNmxyWk1BWm5Gb212N3I3VzBvMkR3TkFkbEpFYW9tc1BJMVpYN09ramVwaWxqSWJJb0RNWFY4QQ?oc=5)
 
 ## Creadores principales vigilados
 
