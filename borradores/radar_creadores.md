@@ -1,25 +1,87 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 06/12/2026 10:09 PM (hora de Colombia)
+Actualizado: 07/12/2026 09:55 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 8.
-Noticias recientes: 6.
-Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente por verificar: 3, Influencer de respaldo: 1.
+Clips incluidos: 11.
+Noticias recientes: 5.
+Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 5, Emergente por verificar: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### LA GANGA ACUSA A CHANTY DE TACAÑO 😯 | CLIPS NAVIGANG DÍA 2 🎁
+### Chanty pierde el Petalo y la ganga Reacciona 🤣 *mejores clips* | NAVIGANG #6⛄🎁
 - Categoria: Clip de terceros
 - Creador/canal detectado: Chanty
-- Canal que publico: Colega
-- Publicado: 06/12/2026 12:00 PM
+- Canal que publico: basuquito
+- Publicado: 06/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 17
+- Vistas reportadas por YouTube: 312
+- Puntaje heurístico de interés: 3
+- Enlace directo: https://www.youtube.com/watch?v=k_N1z4guXqM
+
+### MAZZA LE ROBA LA NOVIA A CHANTY🤣 *mejores clips* | NAVIGANG #8 ⛄🎁
+- Categoria: Clip de terceros
+- Creador/canal detectado: Chanty
+- Canal que publico: basuquito
+- Publicado: 06/12/2026 03:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 338
 - Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=GZdGxjFMBhs
+- Enlace directo: https://www.youtube.com/watch?v=zsbtWT1ESW4
+
+### 🥵 MY SQUAD IS TOTAL DOGSH*T GUYS 😂 | Mr Stiven Funny Moments 🤣 #ff #mrstiven
+- Categoria: Clip de terceros
+- Creador/canal detectado: MrStivenTC
+- Canal que publico: INMORTAL FF
+- Publicado: 06/12/2026 11:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 579
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=rSwcchsTRZg
+
+### BUSCANDO LA MEJOR COMIDA MEXICANA EN ESTADOS UNIDOS CON LONCHE | WILLITO
+- Categoria: Clip de terceros
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: Canal no identificado
+- Publicado: 05/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=-avFQ8h73gs
+
+### WESTCOL REACCIONA A LOS MEJORES CLIPS DE DAREN Y LEANDRO 😂 (LLORA DE LA RISA) 😂
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: WestcolClips
+- Creador relacionado en el título: Westcol
+- Canal que publico: WestcolClips
+- Publicado: 06/12/2026 09:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 1.268
+- Puntaje heurístico de interés: 5
+- Enlace directo: https://www.youtube.com/watch?v=3_Our5l98Dc
+
+### ¿QUIÉN TIENE MEJOR PUNTERÍA? LA NAVIGANG DIA 2 | REYDELACITY
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Reydelacityclips
+- Creador relacionado en el título: Rey de la City
+- Canal que publico: Reydelacityclips
+- Publicado: 06/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 261
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=-i246b57aK4
+
+### Westcol: "No le tengo MIEDO a GASTAR" 💸 | Westcol
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: La Ganga Clips TV
+- Creador relacionado en el título: Westcol
+- Canal que publico: La Ganga Clips TV
+- Publicado: 06/12/2026 03:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 1
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=RQHhS6Og9J0
 
 ### STREAM COMPLETO DE MR STIVEN TC "ME ROBARON EN SAN ANDRÉS" 😭
 - Categoria: Cuenta de clips
@@ -28,49 +90,28 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente
 - Canal que publico: Stiv3n clips
 - Publicado: 06/12/2026 12:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 7
+- Vistas reportadas por YouTube: 12
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=ST0mNz_jRQc
 
-### BUSCANDO LA MEJOR COMIDA MEXICANA EN ESTADOS UNIDOS CON LONCHE | WILLITO
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Clips de Willito
-- Creador relacionado en el título: Lonche de Huevito
-- Canal que publico: Clips de Willito
-- Publicado: 05/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 561
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=-avFQ8h73gs
-
-### ¿QUIÉN TIENE MEJOR PUNTERÍA? LA NAVIGANG DIA 2 | REYDELACITY
+### VOLVI A COLOMBIA‼️ DIA 1 DE LA NAVIGVNG | REYDELACITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
 - Publicado: 05/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 218
+- Vistas reportadas por YouTube: 120
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=-i246b57aK4
+- Enlace directo: https://www.youtube.com/watch?v=OCYo9IsHRpM
 
-### Voleyball con pudines 🤣 *mejores clips* | NAVIGANG #9⛄🎁
+### Lo MEJOR del 15 dias con la GANGA *mejores clips* DIA #1-2 NAVIGANG
 - Categoria: Emergente por verificar
 - Creador/canal detectado: Emergente: basuquito
 - Canal que publico: basuquito
 - Publicado: 06/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 65
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=52_tI_AYt7I
-
-### Lo MEJOR de NAVIGANG 🤣 DIA #1-2 *mejores clips* 15 Dias
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: basuquito
-- Canal que publico: basuquito
-- Publicado: 05/12/2026 11:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 422
+- Vistas reportadas por YouTube: 456
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=elBnqb7igUk
 
@@ -78,45 +119,45 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente
 - Categoria: Emergente por verificar
 - Creador/canal detectado: Emergente: G-SAM
 - Canal que publico: G-SAM
-- Publicado: 05/12/2026 07:00 PM
+- Publicado: 06/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 6
+- Vistas reportadas por YouTube: 9
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=MthT7jYNk3s
-
-### YEFERSON COSSIO VS 33 MUJERES 🇨🇴
-- Categoria: Influencer de respaldo
-- Creador/canal detectado: Yeferson Cossio
-- Canal que publico: lebriah
-- Publicado: 05/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.155.157
-- Puntaje heurístico de interés: 8
-- Enlace directo: https://www.youtube.com/watch?v=qfJG-ppgzr4
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### LA GANGA ACUSA A CHANTY DE TACAÑO 😯 | CLIPS NAVIGANG DÍA 2 🎁
+### Chanty pierde el Petalo y la ganga Reacciona 🤣 *mejores clips* | NAVIGANG #6⛄🎁
 - **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Chanty.
-- **Título sugerido:** LA GANGA ACUSA A CHANTY DE TACAÑO 😯 | CLIPS NAVIGANG DÍA 2 🎁
-- **Texto en pantalla:** LA GANGA ACUSA A CHANTY DE TACAÑO 😯 | CLIPS NAVIGANG DÍA 2 🎁
+- **Título sugerido:** Chanty pierde el Petalo y la ganga Reacciona 🤣 *mejores clips* | NAVIGANG #6⛄🎁
+- **Texto en pantalla:** Chanty pierde el Petalo y la ganga Reacciona 🤣 *mejores clips* | NAVIG
 - **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=GZdGxjFMBhs
+- **Fuente original:** https://www.youtube.com/watch?v=k_N1z4guXqM
 
-### STREAM COMPLETO DE MR STIVEN TC "ME ROBARON EN SAN ANDRÉS" 😭
+### MAZZA LE ROBA LA NOVIA A CHANTY🤣 *mejores clips* | NAVIGANG #8 ⛄🎁
+- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Chanty.
+- **Título sugerido:** MAZZA LE ROBA LA NOVIA A CHANTY🤣 *mejores clips* | NAVIGANG #8 ⛄🎁
+- **Texto en pantalla:** MAZZA LE ROBA LA NOVIA A CHANTY🤣 *mejores clips* | NAVIGANG #8 ⛄🎁
+- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=zsbtWT1ESW4
+
+### 🥵 MY SQUAD IS TOTAL DOGSH*T GUYS 😂 | Mr Stiven Funny Moments 🤣 #ff #mrstiven
 - **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** STREAM COMPLETO DE MR STIVEN TC "ME ROBARON EN SAN ANDRÉS" 😭
-- **Texto en pantalla:** STREAM COMPLETO DE MR STIVEN TC "ME ROBARON EN SAN ANDRÉS" 😭
+- **Título sugerido:** 🥵 MY SQUAD IS TOTAL DOGSH*T GUYS 😂 | Mr Stiven Funny Moments 🤣 #ff #mrstiven
+- **Texto en pantalla:** 🥵 MY SQUAD IS TOTAL DOGSH*T GUYS 😂 | Mr Stiven Funny Moments 🤣 #ff #mr
 - **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=ST0mNz_jRQc
+- **Fuente original:** https://www.youtube.com/watch?v=rSwcchsTRZg
 
 ### BUSCANDO LA MEJOR COMIDA MEXICANA EN ESTADOS UNIDOS CON LONCHE | WILLITO
 - **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
@@ -128,6 +169,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=-avFQ8h73gs
 
+### WESTCOL REACCIONA A LOS MEJORES CLIPS DE DAREN Y LEANDRO 😂 (LLORA DE LA RISA) 😂
+- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Westcol.
+- **Título sugerido:** WESTCOL REACCIONA A LOS MEJORES CLIPS DE DAREN Y LEANDRO 😂 (LLORA DE LA RISA) 😂
+- **Texto en pantalla:** WESTCOL REACCIONA A LOS MEJORES CLIPS DE DAREN Y LEANDRO 😂 (LLORA DE L
+- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=3_Our5l98Dc
+
 ### ¿QUIÉN TIENE MEJOR PUNTERÍA? LA NAVIGANG DIA 2 | REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -138,22 +189,42 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=-i246b57aK4
 
-### Voleyball con pudines 🤣 *mejores clips* | NAVIGANG #9⛄🎁
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: basuquito? 👀
+### Westcol: "No le tengo MIEDO a GASTAR" 💸 | Westcol
+- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: basuquito.
-- **Título sugerido:** Voleyball con pudines 🤣 *mejores clips* | NAVIGANG #9⛄🎁
-- **Texto en pantalla:** Voleyball con pudines 🤣 *mejores clips* | NAVIGANG #9⛄🎁
-- **Descripción:** Fragmento relacionado con Emergente: basuquito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=52_tI_AYt7I
+- **Gancho C:** Un momento para revisar del contenido de Westcol.
+- **Título sugerido:** Westcol: "No le tengo MIEDO a GASTAR" 💸 | Westcol
+- **Texto en pantalla:** Westcol: "No le tengo MIEDO a GASTAR" 💸 | Westcol
+- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=RQHhS6Og9J0
 
-### Lo MEJOR de NAVIGANG 🤣 DIA #1-2 *mejores clips* 15 Dias
+### STREAM COMPLETO DE MR STIVEN TC "ME ROBARON EN SAN ANDRÉS" 😭
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** STREAM COMPLETO DE MR STIVEN TC "ME ROBARON EN SAN ANDRÉS" 😭
+- **Texto en pantalla:** STREAM COMPLETO DE MR STIVEN TC "ME ROBARON EN SAN ANDRÉS" 😭
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=ST0mNz_jRQc
+
+### VOLVI A COLOMBIA‼️ DIA 1 DE LA NAVIGVNG | REYDELACITY
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** VOLVI A COLOMBIA‼️ DIA 1 DE LA NAVIGVNG | REYDELACITY
+- **Texto en pantalla:** VOLVI A COLOMBIA‼️ DIA 1 DE LA NAVIGVNG | REYDELACITY
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=OCYo9IsHRpM
+
+### Lo MEJOR del 15 dias con la GANGA *mejores clips* DIA #1-2 NAVIGANG
 - **Gancho A:** ¿Ya habías visto este momento de Emergente: basuquito? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Emergente: basuquito.
-- **Título sugerido:** Lo MEJOR de NAVIGANG 🤣 DIA #1-2 *mejores clips* 15 Dias
-- **Texto en pantalla:** Lo MEJOR de NAVIGANG 🤣 DIA #1-2 *mejores clips* 15 Dias
+- **Título sugerido:** Lo MEJOR del 15 dias con la GANGA *mejores clips* DIA #1-2 NAVIGANG
+- **Texto en pantalla:** Lo MEJOR del 15 dias con la GANGA *mejores clips* DIA #1-2 NAVIGANG
 - **Descripción:** Fragmento relacionado con Emergente: basuquito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
 - **Fuente original:** https://www.youtube.com/watch?v=elBnqb7igUk
@@ -168,16 +239,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
 - **Fuente original:** https://www.youtube.com/watch?v=MthT7jYNk3s
 
-### YEFERSON COSSIO VS 33 MUJERES 🇨🇴
-- **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Yeferson Cossio.
-- **Título sugerido:** YEFERSON COSSIO VS 33 MUJERES 🇨🇴
-- **Texto en pantalla:** YEFERSON COSSIO VS 33 MUJERES 🇨🇴
-- **Descripción:** Fragmento relacionado con Yeferson Cossio. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
-- **Fuente original:** https://www.youtube.com/watch?v=qfJG-ppgzr4
-
 ## Noticias y contexto
 
 - **[Creadores] Luisa Castro publicó fotos con Westcol y un mensaje que despertó rumores: “No te sales de mi mente” - LOS40** — 06/12/2026 02:16 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR0hpU1FTY2w2RC1xbld2UEw2dW11TmxqSnhhYWNPUmZQbDhnTE1PRkNFOGNTRjVrNDJFOUZwd3NwUHFrSmxtWDFtV253bjBxakcxNGQ1ZU4ybWFsMmNkeEJYX0lkTVlPaUprTV9vR3hyYTZQcG91UFdxcE9Ka1h4cm81NGtiQWpFNzRCMFJSZFFvTFp4S2hkVWlMSE5aZzJJOTRNendCWWQxdVNJcjZqWmxnbDZjM2pWV0wxU0VkTjM0emYxQy0zeNIB3AFBVV95cUxOYm1UbFBkdXB1ZERkSGpvcm5Kbm42S0ZfZ3BoaUptdXRFcDlwZTdvdG1TcVI1T0NrdWRyMXpoTGwtdXhtQ1c3dXQ2bHVCNVN4M0k2M3l4bkdyWnlVUzlFNVRYcDk2djZHMXExTGh3cjN2NUtOZ3JLaU93Y0NxcnQ3Tkc0VklUc3M0Z0poT3lZem9DU1ZSTGdUb3R1bTl0OUNOS1k0LUFTN2EyLUZvNWtkZ3VOTnU1VWtHTVNyNUVRRndUZGNEbmRMamp4cDdVbnVQQTVuaVh0VDYta1Y2?oc=5)
@@ -185,7 +246,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **[Creadores] ¿Todavía la extraña? Yeferson Cossio sorprendió con inesperado mensaje a su expareja - Vibra** — 06/12/2026 08:57 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLVZHZF9LdnRDRzl4MkdJaWtaNHNFRm5mOER3V3BZUjV3eXB1MUVUT2ZzcHUwdmhKUVRoajZCckVYT0tXOWQtbHVBaXZvX2tMYnRSb1ljM19yNmo2YTdwbFpCOG9FRjdSTjFFR0FCVGVTX1EtT2pqbnVHVl9WeURXRmJEQV83cGlqZ2lB?oc=5)
 - **[Creadores] ¿Hay reconciliación? El comentario de Yeferson Cossio que sorprendió a Carolina Gómez - La Kalle** — 05/12/2026 11:13 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWkY2UEh2cnBDZ0ZkemVZUE45Mk8zM1RKUWVkZEs3TDJNMDBIbUhvTExXcGxFWGxHcXB3RU1sdFNObWlnY0xfZ09lYjNCWW5DS1c4Zld2R3l4NWZLWDdDTnZ5S2tMRVZkM1M5bml0S1VKRnFTOU1INk4wTHd6RWN1TmszcFhjYUhRN1FoQ093NG5EUE9ZY2J6M0pLSlQxS2ZleDY5aUtaa1oybDM0OGVhblNBWEhLemV2bEJmUlZidWxvSUdfYWlGUkYzTzk0cG8tdUduVmdhbWRzLUHSAegBQVVfeXFMTU02R1BwNnh5SURFX0Ita3daRXRrYUMtcWJ3aWdVanduWmlfUUVsaFYtbnllS0ZqeTlpX3pObUhzcloyYnhGQmloUnRWMnJTY2k3LXVXeUEySjBFUER4OUNwM2lUYU5tWEsyU2pTaUpKZEg1RTBqUmh3VlJUZER5Y0FRbVVqeWVVbWZ5WEYtMDhrTnRDaWZPaC1jSkJ3OEZoQWV0X0NsOU5FcV9vNk1ZSmxhZnEtSHBjUXlGcElHZUc0R3pUMXhNU3RvOFBRczFpZ0V3VVBjbDM3ZnlSSVpXYzlCU1g2UjhDMw?oc=5)
 - **[Creadores] ¿Qué pasó con Lonche de Huevito en Estados Unidos? El streamer revela por qué lo retuvieron - sdpnoticias** — 05/12/2026 12:23 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTHJxcGZhbGFLVE5vNUdnbmxJV0VDeVlLaU5GRTdaU015RnlrdlU4bGxoLWs3dnFtcXBpeE9WN243VldzWkhJN043Wm9SSTQ2YXpfY19kb2tWbThOTUtwZllWSWdvU2FfSWlkQjJBdVdLQ0poYWVVY0J6UWhzcy1FWVc1RDZZNTd5eE4tTWEzM2o0ak9SQlpvLWd2TkJtNjZwbHl4RTFDeV84R1dzclpwREtRdGhtdGNEc2c1X3hOY0YwYmJXU2FTWGpMSnBoekNVWEVPZURn?oc=5)
-- **[Creadores] Streamer Lonche de Huevito revela incómodo momento que vivió ante agentes fronterizos de EU - El Canal de las Noticias** — 05/12/2026 07:16 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVzZyallwYnNNcklBLS1DMWdUdXlRdlpPWFJEM1Bvb0cwS21CaGNvUHd1cEk5OTZGSmYwMFFmbWF0bmhiX2dlYkdIa29sRlpaSVFCM3RQV09iNmxyWk1BWm5Gb212N3I3VzBvMkR3TkFkbEpFYW9tc1BJMVpYN09ramVwaWxqSWJJb0RNWFY4QQ?oc=5)
 
 ## Creadores principales vigilados
 
