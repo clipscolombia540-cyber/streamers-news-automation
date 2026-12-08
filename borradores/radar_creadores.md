@@ -1,251 +1,130 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 07/12/2026 09:55 AM (hora de Colombia)
+Actualizado: 07/12/2026 11:53 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 11.
-Noticias recientes: 5.
-Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 5, Emergente por verificar: 2.
+Clips incluidos: 5.
+Noticias recientes: 4.
+Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 4.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### Chanty pierde el Petalo y la ganga Reacciona 🤣 *mejores clips* | NAVIGANG #6⛄🎁
+### ¡REYDELACITY ROBA UNA BICICLETA Y TERMINA EN EL SUELO! 😭🚲
 - Categoria: Clip de terceros
-- Creador/canal detectado: Chanty
-- Canal que publico: basuquito
-- Publicado: 06/12/2026 07:00 PM
+- Creador/canal detectado: Rey de la City
+- Canal que publico: xVEXARØx_44
+- Publicado: 07/12/2026 10:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 312
-- Puntaje heurístico de interés: 3
-- Enlace directo: https://www.youtube.com/watch?v=k_N1z4guXqM
-
-### MAZZA LE ROBA LA NOVIA A CHANTY🤣 *mejores clips* | NAVIGANG #8 ⛄🎁
-- Categoria: Clip de terceros
-- Creador/canal detectado: Chanty
-- Canal que publico: basuquito
-- Publicado: 06/12/2026 03:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 338
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=zsbtWT1ESW4
-
-### 🥵 MY SQUAD IS TOTAL DOGSH*T GUYS 😂 | Mr Stiven Funny Moments 🤣 #ff #mrstiven
-- Categoria: Clip de terceros
-- Creador/canal detectado: MrStivenTC
-- Canal que publico: INMORTAL FF
-- Publicado: 06/12/2026 11:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 579
+- Vistas reportadas por YouTube: 20
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=rSwcchsTRZg
+- Enlace directo: https://www.youtube.com/watch?v=BFb2HUv8s54
 
-### BUSCANDO LA MEJOR COMIDA MEXICANA EN ESTADOS UNIDOS CON LONCHE | WILLITO
-- Categoria: Clip de terceros
-- Creador/canal detectado: Lonche de Huevito
-- Canal que publico: Canal no identificado
-- Publicado: 05/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=-avFQ8h73gs
-
-### WESTCOL REACCIONA A LOS MEJORES CLIPS DE DAREN Y LEANDRO 😂 (LLORA DE LA RISA) 😂
+### LONCHE Y JELTY CON PAN HACIENDO SNOWBOARD EN ESTADOS UNIDOS | LONCHE CLIPS
 - Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: WestcolClips
-- Creador relacionado en el título: Westcol
-- Canal que publico: WestcolClips
-- Publicado: 06/12/2026 09:00 PM
+- Creador/canal detectado: Cuenta de clips: LONCHE CLIPS
+- Creador relacionado en el título: Lonche de Huevito
+- Canal que publico: LONCHE CLIPS
+- Publicado: 07/12/2026 11:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.268
-- Puntaje heurístico de interés: 5
-- Enlace directo: https://www.youtube.com/watch?v=3_Our5l98Dc
+- Vistas reportadas por YouTube: 35
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=w-DR-1El5VU
 
-### ¿QUIÉN TIENE MEJOR PUNTERÍA? LA NAVIGANG DIA 2 | REYDELACITY
+### ASI SON LAS MAÑANAS DE LONCHE Y JELTY EN ESTADOS UNIDOS | LONCHE CLIPS
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: LONCHE CLIPS
+- Creador relacionado en el título: Lonche de Huevito
+- Canal que publico: LONCHE CLIPS
+- Publicado: 07/12/2026 05:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 292
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=jAUZzlVXKYU
+
+### HISTORIAS DE LOS SEGUIDORES con WESTCOL (¡REGALO INESPERADO!)
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: FlashClip
+- Creador relacionado en el título: Westcol
+- Canal que publico: FlashClip
+- Publicado: 07/12/2026 11:36 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=MgixXuEkwhI
+
+### EN EL BOWLING CON LA GANGA | REY DE LA CITY *NAVIGANG*
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
-- Publicado: 06/12/2026 07:00 PM
+- Publicado: 07/12/2026 11:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 261
+- Vistas reportadas por YouTube: 124
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=-i246b57aK4
-
-### Westcol: "No le tengo MIEDO a GASTAR" 💸 | Westcol
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: La Ganga Clips TV
-- Creador relacionado en el título: Westcol
-- Canal que publico: La Ganga Clips TV
-- Publicado: 06/12/2026 03:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=RQHhS6Og9J0
-
-### STREAM COMPLETO DE MR STIVEN TC "ME ROBARON EN SAN ANDRÉS" 😭
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Stiv3n clips
-- Creador relacionado en el título: MrStivenTC
-- Canal que publico: Stiv3n clips
-- Publicado: 06/12/2026 12:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 12
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=ST0mNz_jRQc
-
-### VOLVI A COLOMBIA‼️ DIA 1 DE LA NAVIGVNG | REYDELACITY
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
-- Publicado: 05/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 120
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=OCYo9IsHRpM
-
-### Lo MEJOR del 15 dias con la GANGA *mejores clips* DIA #1-2 NAVIGANG
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: basuquito
-- Canal que publico: basuquito
-- Publicado: 06/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 456
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=elBnqb7igUk
-
-### UN DIA EN LA VIDA DE UN CREADOR EMERGENTE #UnDiaEnMiVida #Streamer #YouTubeColombia #Vlog
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: G-SAM
-- Canal que publico: G-SAM
-- Publicado: 06/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 9
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=MthT7jYNk3s
+- Enlace directo: https://www.youtube.com/watch?v=v3Cmp3mASxA
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### Chanty pierde el Petalo y la ganga Reacciona 🤣 *mejores clips* | NAVIGANG #6⛄🎁
-- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
+### ¡REYDELACITY ROBA UNA BICICLETA Y TERMINA EN EL SUELO! 😭🚲
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Chanty.
-- **Título sugerido:** Chanty pierde el Petalo y la ganga Reacciona 🤣 *mejores clips* | NAVIGANG #6⛄🎁
-- **Texto en pantalla:** Chanty pierde el Petalo y la ganga Reacciona 🤣 *mejores clips* | NAVIG
-- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** ¡REYDELACITY ROBA UNA BICICLETA Y TERMINA EN EL SUELO! 😭🚲
+- **Texto en pantalla:** ¡REYDELACITY ROBA UNA BICICLETA Y TERMINA EN EL SUELO! 😭🚲
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=k_N1z4guXqM
+- **Fuente original:** https://www.youtube.com/watch?v=BFb2HUv8s54
 
-### MAZZA LE ROBA LA NOVIA A CHANTY🤣 *mejores clips* | NAVIGANG #8 ⛄🎁
-- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Chanty.
-- **Título sugerido:** MAZZA LE ROBA LA NOVIA A CHANTY🤣 *mejores clips* | NAVIGANG #8 ⛄🎁
-- **Texto en pantalla:** MAZZA LE ROBA LA NOVIA A CHANTY🤣 *mejores clips* | NAVIGANG #8 ⛄🎁
-- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=zsbtWT1ESW4
-
-### 🥵 MY SQUAD IS TOTAL DOGSH*T GUYS 😂 | Mr Stiven Funny Moments 🤣 #ff #mrstiven
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** 🥵 MY SQUAD IS TOTAL DOGSH*T GUYS 😂 | Mr Stiven Funny Moments 🤣 #ff #mrstiven
-- **Texto en pantalla:** 🥵 MY SQUAD IS TOTAL DOGSH*T GUYS 😂 | Mr Stiven Funny Moments 🤣 #ff #mr
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=rSwcchsTRZg
-
-### BUSCANDO LA MEJOR COMIDA MEXICANA EN ESTADOS UNIDOS CON LONCHE | WILLITO
+### LONCHE Y JELTY CON PAN HACIENDO SNOWBOARD EN ESTADOS UNIDOS | LONCHE CLIPS
 - **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
-- **Título sugerido:** BUSCANDO LA MEJOR COMIDA MEXICANA EN ESTADOS UNIDOS CON LONCHE | WILLITO
-- **Texto en pantalla:** BUSCANDO LA MEJOR COMIDA MEXICANA EN ESTADOS UNIDOS CON LONCHE | WILLI
+- **Título sugerido:** LONCHE Y JELTY CON PAN HACIENDO SNOWBOARD EN ESTADOS UNIDOS | LONCHE CLIPS
+- **Texto en pantalla:** LONCHE Y JELTY CON PAN HACIENDO SNOWBOARD EN ESTADOS UNIDOS | LONCHE C
 - **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=-avFQ8h73gs
+- **Fuente original:** https://www.youtube.com/watch?v=w-DR-1El5VU
 
-### WESTCOL REACCIONA A LOS MEJORES CLIPS DE DAREN Y LEANDRO 😂 (LLORA DE LA RISA) 😂
+### ASI SON LAS MAÑANAS DE LONCHE Y JELTY EN ESTADOS UNIDOS | LONCHE CLIPS
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** ASI SON LAS MAÑANAS DE LONCHE Y JELTY EN ESTADOS UNIDOS | LONCHE CLIPS
+- **Texto en pantalla:** ASI SON LAS MAÑANAS DE LONCHE Y JELTY EN ESTADOS UNIDOS | LONCHE CLIPS
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=jAUZzlVXKYU
+
+### HISTORIAS DE LOS SEGUIDORES con WESTCOL (¡REGALO INESPERADO!)
 - **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** WESTCOL REACCIONA A LOS MEJORES CLIPS DE DAREN Y LEANDRO 😂 (LLORA DE LA RISA) 😂
-- **Texto en pantalla:** WESTCOL REACCIONA A LOS MEJORES CLIPS DE DAREN Y LEANDRO 😂 (LLORA DE L
+- **Título sugerido:** HISTORIAS DE LOS SEGUIDORES con WESTCOL (¡REGALO INESPERADO!)
+- **Texto en pantalla:** HISTORIAS DE LOS SEGUIDORES con WESTCOL (¡REGALO INESPERADO!)
 - **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=3_Our5l98Dc
+- **Fuente original:** https://www.youtube.com/watch?v=MgixXuEkwhI
 
-### ¿QUIÉN TIENE MEJOR PUNTERÍA? LA NAVIGANG DIA 2 | REYDELACITY
+### EN EL BOWLING CON LA GANGA | REY DE LA CITY *NAVIGANG*
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** ¿QUIÉN TIENE MEJOR PUNTERÍA? LA NAVIGANG DIA 2 | REYDELACITY
-- **Texto en pantalla:** ¿QUIÉN TIENE MEJOR PUNTERÍA? LA NAVIGANG DIA 2 | REYDELACITY
+- **Título sugerido:** EN EL BOWLING CON LA GANGA | REY DE LA CITY *NAVIGANG*
+- **Texto en pantalla:** EN EL BOWLING CON LA GANGA | REY DE LA CITY *NAVIGANG*
 - **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=-i246b57aK4
-
-### Westcol: "No le tengo MIEDO a GASTAR" 💸 | Westcol
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** Westcol: "No le tengo MIEDO a GASTAR" 💸 | Westcol
-- **Texto en pantalla:** Westcol: "No le tengo MIEDO a GASTAR" 💸 | Westcol
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=RQHhS6Og9J0
-
-### STREAM COMPLETO DE MR STIVEN TC "ME ROBARON EN SAN ANDRÉS" 😭
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** STREAM COMPLETO DE MR STIVEN TC "ME ROBARON EN SAN ANDRÉS" 😭
-- **Texto en pantalla:** STREAM COMPLETO DE MR STIVEN TC "ME ROBARON EN SAN ANDRÉS" 😭
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=ST0mNz_jRQc
-
-### VOLVI A COLOMBIA‼️ DIA 1 DE LA NAVIGVNG | REYDELACITY
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** VOLVI A COLOMBIA‼️ DIA 1 DE LA NAVIGVNG | REYDELACITY
-- **Texto en pantalla:** VOLVI A COLOMBIA‼️ DIA 1 DE LA NAVIGVNG | REYDELACITY
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=OCYo9IsHRpM
-
-### Lo MEJOR del 15 dias con la GANGA *mejores clips* DIA #1-2 NAVIGANG
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: basuquito? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: basuquito.
-- **Título sugerido:** Lo MEJOR del 15 dias con la GANGA *mejores clips* DIA #1-2 NAVIGANG
-- **Texto en pantalla:** Lo MEJOR del 15 dias con la GANGA *mejores clips* DIA #1-2 NAVIGANG
-- **Descripción:** Fragmento relacionado con Emergente: basuquito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=elBnqb7igUk
-
-### UN DIA EN LA VIDA DE UN CREADOR EMERGENTE #UnDiaEnMiVida #Streamer #YouTubeColombia #Vlog
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: G-SAM? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: G-SAM.
-- **Título sugerido:** UN DIA EN LA VIDA DE UN CREADOR EMERGENTE #UnDiaEnMiVida #Streamer #YouTubeColombia #Vlog
-- **Texto en pantalla:** UN DIA EN LA VIDA DE UN CREADOR EMERGENTE #UnDiaEnMiVida #Streamer #Yo
-- **Descripción:** Fragmento relacionado con Emergente: G-SAM. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=MthT7jYNk3s
+- **Fuente original:** https://www.youtube.com/watch?v=v3Cmp3mASxA
 
 ## Noticias y contexto
 
-- **[Creadores] Luisa Castro publicó fotos con Westcol y un mensaje que despertó rumores: “No te sales de mi mente” - LOS40** — 06/12/2026 02:16 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR0hpU1FTY2w2RC1xbld2UEw2dW11TmxqSnhhYWNPUmZQbDhnTE1PRkNFOGNTRjVrNDJFOUZwd3NwUHFrSmxtWDFtV253bjBxakcxNGQ1ZU4ybWFsMmNkeEJYX0lkTVlPaUprTV9vR3hyYTZQcG91UFdxcE9Ka1h4cm81NGtiQWpFNzRCMFJSZFFvTFp4S2hkVWlMSE5aZzJJOTRNendCWWQxdVNJcjZqWmxnbDZjM2pWV0wxU0VkTjM0emYxQy0zeNIB3AFBVV95cUxOYm1UbFBkdXB1ZERkSGpvcm5Kbm42S0ZfZ3BoaUptdXRFcDlwZTdvdG1TcVI1T0NrdWRyMXpoTGwtdXhtQ1c3dXQ2bHVCNVN4M0k2M3l4bkdyWnlVUzlFNVRYcDk2djZHMXExTGh3cjN2NUtOZ3JLaU93Y0NxcnQ3Tkc0VklUc3M0Z0poT3lZem9DU1ZSTGdUb3R1bTl0OUNOS1k0LUFTN2EyLUZvNWtkZ3VOTnU1VWtHTVNyNUVRRndUZGNEbmRMamp4cDdVbnVQQTVuaVh0VDYta1Y2?oc=5)
-- **[Creadores] Luisa Castro publicó fotos con Westcol y un mensaje que despertó rumores: “No te sales de mi mente” - LOS40** — 06/12/2026 02:16 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYm1UbFBkdXB1ZERkSGpvcm5Kbm42S0ZfZ3BoaUptdXRFcDlwZTdvdG1TcVI1T0NrdWRyMXpoTGwtdXhtQ1c3dXQ2bHVCNVN4M0k2M3l4bkdyWnlVUzlFNVRYcDk2djZHMXExTGh3cjN2NUtOZ3JLaU93Y0NxcnQ3Tkc0VklUc3M0Z0poT3lZem9DU1ZSTGdUb3R1bTl0OUNOS1k0LUFTN2EyLUZvNWtkZ3VOTnU1VWtHTVNyNUVRRndUZGNEbmRMamp4cDdVbnVQQTVuaVh0VDYta1Y20gHcAUFVX3lxTE5ibVRsUGR1cHVkRGRIam9ybkpubjZLRl9ncGhpSm11dEVwOXBlN290bVNxUjVPQ2t1ZHIxemhMbC11eG1DVzd1dDZsdUI1U3gzSTYzeXhuR3JaeVVTOUU1VFhwOTZ2NkcxcTFMaHdyM3Y1S05ncktpT3djQ3FydDdORzRWSVRzczRnSmhPeVl6b0NTVlJMZ1RvdHVtOXQ5Q05LWTQtQVM3YTItRm81a2RndU5OdTVVa0dNU3I1RVFGd1RkY0RuZExqanhwN1VudVBBNW5pWHRUNi1rVjY?oc=5)
+- **[Creadores] Westcol llegará a Panamá como panelista del Foro CAF 2027 - Panamá América** — 07/12/2026 05:47 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNjhiNDdyNmpFN0kyYTdJVEFyVTZTU0Ryc3lkbzVvblVHYm8yRTRadWw4UTlyNlFaWGYwUk1mYjNEbGxYM0ZhdWRscXdRLWdoN3g2SUY4TFB5LTl6aV9Vd01wWW83VFBQLWQ2VzdGb0xCcE53UElUNlRjQWJMMmxZcFgyei03XzVtSHlpUmEzZXBkX2s1UlJUMHllbjJIdklqcGdhS1RPeVUxdTA?oc=5)
+- **[Creadores] ¿Qué hará Westcol, el influencer colombiano, en un foro internacional sobre América Latina? - Minuto60** — 07/12/2026 03:15 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSWJVS29BUTNibTVSVjhXQnJHZ3JyYXVtVTd0ZE00TlJhUUVVRUlIaWhKU2l6UUtOTGlRQ3A5ekI1SEtLUXdoTUx3Z0dsM3kzUy13RFBpeGNOckoxbmZIVktjdWU0bkcxbUt1U3J4MlZ3Q212TmQtVE8xd2FOQ0lRcVBkVXJpMFI5QlFmRWs2N2NCdER5RG9xWmlVRFZ4YjRwTE5HVmo3U2ItM3hwdVI5bTRB?oc=5)
+- **[Creadores] ¿Volverán? Yeferson Cossio lanzó un mensaje a Carolina Gómez que avivó rumores de regreso - Colombia.com** — 07/12/2026 08:56 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQno1TlJJb0FCSmhlN2FUd0g3MGZ1bGlvZFJaZlgxcktLdlJvOHh6Vk0tT1dQeVlTWWJkbzFJblI1Y1FjVlpUdlB3YjNfMUF4QlIzejFKREw5SmM0RFpkcEdQNXJtS3UtRmNLTUlZa09ka2JUclFONzZVZGNScHplM0JuOWs5TmdhV3RxVGFPRTJtSlZjdzNkeVFUb0VXUWVtZ1h3NV9XOGdXcXBqQTNXOGh0dzktUzlNT3dHWWxVWXQ0Rk93?oc=5)
 - **[Creadores] ¿Todavía la extraña? Yeferson Cossio sorprendió con inesperado mensaje a su expareja - Vibra** — 06/12/2026 08:57 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLVZHZF9LdnRDRzl4MkdJaWtaNHNFRm5mOER3V3BZUjV3eXB1MUVUT2ZzcHUwdmhKUVRoajZCckVYT0tXOWQtbHVBaXZvX2tMYnRSb1ljM19yNmo2YTdwbFpCOG9FRjdSTjFFR0FCVGVTX1EtT2pqbnVHVl9WeURXRmJEQV83cGlqZ2lB?oc=5)
-- **[Creadores] ¿Hay reconciliación? El comentario de Yeferson Cossio que sorprendió a Carolina Gómez - La Kalle** — 05/12/2026 11:13 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWkY2UEh2cnBDZ0ZkemVZUE45Mk8zM1RKUWVkZEs3TDJNMDBIbUhvTExXcGxFWGxHcXB3RU1sdFNObWlnY0xfZ09lYjNCWW5DS1c4Zld2R3l4NWZLWDdDTnZ5S2tMRVZkM1M5bml0S1VKRnFTOU1INk4wTHd6RWN1TmszcFhjYUhRN1FoQ093NG5EUE9ZY2J6M0pLSlQxS2ZleDY5aUtaa1oybDM0OGVhblNBWEhLemV2bEJmUlZidWxvSUdfYWlGUkYzTzk0cG8tdUduVmdhbWRzLUHSAegBQVVfeXFMTU02R1BwNnh5SURFX0Ita3daRXRrYUMtcWJ3aWdVanduWmlfUUVsaFYtbnllS0ZqeTlpX3pObUhzcloyYnhGQmloUnRWMnJTY2k3LXVXeUEySjBFUER4OUNwM2lUYU5tWEsyU2pTaUpKZEg1RTBqUmh3VlJUZER5Y0FRbVVqeWVVbWZ5WEYtMDhrTnRDaWZPaC1jSkJ3OEZoQWV0X0NsOU5FcV9vNk1ZSmxhZnEtSHBjUXlGcElHZUc0R3pUMXhNU3RvOFBRczFpZ0V3VVBjbDM3ZnlSSVpXYzlCU1g2UjhDMw?oc=5)
-- **[Creadores] ¿Qué pasó con Lonche de Huevito en Estados Unidos? El streamer revela por qué lo retuvieron - sdpnoticias** — 05/12/2026 12:23 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTHJxcGZhbGFLVE5vNUdnbmxJV0VDeVlLaU5GRTdaU015RnlrdlU4bGxoLWs3dnFtcXBpeE9WN243VldzWkhJN043Wm9SSTQ2YXpfY19kb2tWbThOTUtwZllWSWdvU2FfSWlkQjJBdVdLQ0poYWVVY0J6UWhzcy1FWVc1RDZZNTd5eE4tTWEzM2o0ak9SQlpvLWd2TkJtNjZwbHl4RTFDeV84R1dzclpwREtRdGhtdGNEc2c1X3hOY0YwYmJXU2FTWGpMSnBoekNVWEVPZURn?oc=5)
 
 ## Creadores principales vigilados
 
