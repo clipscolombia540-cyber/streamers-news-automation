@@ -1,120 +1,112 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 08/12/2026 12:56 PM (hora de Colombia)
+Actualizado: 08/12/2026 10:33 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 8.
+Clips incluidos: 7.
 Noticias recientes: 3.
-Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 1, Emergente por verificar: 2, Influencer de respaldo: 2.
+Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 4.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### Chanty pierde el Petalo y la ganga Reacciona 🤣 *mejores clips* | NAVIGANG #6⛄🎁
+### BUSCANDO LA MEJOR CARNE de ESTADOS UNIDOS con LONCHE y WILLITO | SOYPAN
 - Categoria: Clip de terceros
-- Creador/canal detectado: Chanty
-- Canal que publico: basuquito
-- Publicado: 06/12/2026 07:00 PM
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: Soypan live
+- Publicado: 08/12/2026 09:59 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 377
-- Puntaje heurístico de interés: 3
-- Enlace directo: https://www.youtube.com/watch?v=k_N1z4guXqM
+- Vistas reportadas por YouTube: 3
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=j_37A1Z7AsE
 
-### Chanty da un concierto 🤣 *mejores clips* | NAVIGANG #7 ⛄🎁
+### 24 HORAS SOBREVIVIENDO en LA NIEVE con WILLITO | LONCHE
 - Categoria: Clip de terceros
-- Creador/canal detectado: Chanty
-- Canal que publico: basuquito
-- Publicado: 06/12/2026 07:00 PM
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: Canal no identificado
+- Publicado: 08/12/2026 08:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 688
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=lEkiCbrg5g4
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=GHnnpS4guqo
 
 ### ¡REYDELACITY ROBA UNA BICICLETA Y TERMINA EN EL SUELO! 😭🚲
 - Categoria: Clip de terceros
 - Creador/canal detectado: Rey de la City
 - Canal que publico: xVEXARØx_44
-- Publicado: 07/12/2026 10:00 PM
+- Publicado: 07/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 61
+- Vistas reportadas por YouTube: 83
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=BFb2HUv8s54
 
-### LAS TECNICAS DE LA PIQUIÑA Y REY DE LA CITY
+### WESTCOL DA REGALOS A TODA LA GANGA *ABRIENDO REGALOS* | REY DE LA CITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
+- Creador relacionado en el título: Westcol
 - Canal que publico: Reydelacityclips
-- Publicado: 08/12/2026 02:00 AM
+- Publicado: 08/12/2026 10:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 72
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=3KLcbfp7PGM
-
-### Lo MEJOR del 15 dias con la GANGA *mejores clips* DIA #1-2 NAVIGANG
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: basuquito
-- Canal que publico: basuquito
-- Publicado: 06/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 552
+- Vistas reportadas por YouTube: 4.852
 - Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=elBnqb7igUk
+- Enlace directo: https://www.youtube.com/watch?v=BLuVdxOdx2g
 
-### UN DIA EN LA VIDA DE UN CREADOR EMERGENTE #UnDiaEnMiVida #Streamer #YouTubeColombia #Vlog
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: G-SAM
-- Canal que publico: G-SAM
-- Publicado: 06/12/2026 07:00 PM
+### ¡LA GANGA EXPONE A REY DE LA CITY POR NO BAÑARSE! 😂🔥
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: La Ganga Clips
+- Creador relacionado en el título: Rey de la City
+- Canal que publico: La Ganga Clips
+- Publicado: 08/12/2026 09:52 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 11
+- Vistas reportadas por YouTube: 5
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=MthT7jYNk3s
+- Enlace directo: https://www.youtube.com/watch?v=SgEJchhFMRc
 
-### MI NUEVO CARRO | Me gaste todo mi dinero !😱
-- Categoria: Influencer de respaldo
-- Creador/canal detectado: La Liendra
-- Canal que publico: Soylaliendra and La Liendra
-- Publicado: 06/12/2026 07:00 PM
+### ¡WESTCOL INTENTA LOS TRUCOS PROHIBIDOS DE MEDELLÍN Y TODO SE SALE DE CONTROL! 😂🇨🇴
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: ClipsLAT
+- Creador relacionado en el título: Westcol
+- Canal que publico: ClipsLAT
+- Publicado: 08/12/2026 08:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 265.773
-- Puntaje heurístico de interés: 8
-- Enlace directo: https://www.youtube.com/watch?v=5PErRIw8lPI
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=pjTWQDXZ53U
 
-### Will lawyer Wendy Herrera send Yina Calderon to jail? | La Negra Candela
-- Categoria: Influencer de respaldo
-- Creador/canal detectado: Yina Calderón
-- Canal que publico: La Negra Candela Oficial
-- Publicado: 06/12/2026 07:00 PM
+### La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Clipar Dorado
+- Creador relacionado en el título: La Sapa
+- Canal que publico: Clipar Dorado
+- Publicado: 08/12/2026 08:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 17.683
-- Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=e0PCQp4k3mQ
+- Vistas reportadas por YouTube: 2
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=t0R9kQ6K83w
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### Chanty pierde el Petalo y la ganga Reacciona 🤣 *mejores clips* | NAVIGANG #6⛄🎁
-- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
+### BUSCANDO LA MEJOR CARNE de ESTADOS UNIDOS con LONCHE y WILLITO | SOYPAN
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Chanty.
-- **Título sugerido:** Chanty pierde el Petalo y la ganga Reacciona 🤣 *mejores clips* | NAVIGANG #6⛄🎁
-- **Texto en pantalla:** Chanty pierde el Petalo y la ganga Reacciona 🤣 *mejores clips* | NAVIG
-- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** BUSCANDO LA MEJOR CARNE de ESTADOS UNIDOS con LONCHE y WILLITO | SOYPAN
+- **Texto en pantalla:** BUSCANDO LA MEJOR CARNE de ESTADOS UNIDOS con LONCHE y WILLITO | SOYPA
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=k_N1z4guXqM
+- **Fuente original:** https://www.youtube.com/watch?v=j_37A1Z7AsE
 
-### Chanty da un concierto 🤣 *mejores clips* | NAVIGANG #7 ⛄🎁
-- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
+### 24 HORAS SOBREVIVIENDO en LA NIEVE con WILLITO | LONCHE
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Chanty.
-- **Título sugerido:** Chanty da un concierto 🤣 *mejores clips* | NAVIGANG #7 ⛄🎁
-- **Texto en pantalla:** Chanty da un concierto 🤣 *mejores clips* | NAVIGANG #7 ⛄🎁
-- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** 24 HORAS SOBREVIVIENDO en LA NIEVE con WILLITO | LONCHE
+- **Texto en pantalla:** 24 HORAS SOBREVIVIENDO en LA NIEVE con WILLITO | LONCHE
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=lEkiCbrg5g4
+- **Fuente original:** https://www.youtube.com/watch?v=GHnnpS4guqo
 
 ### ¡REYDELACITY ROBA UNA BICICLETA Y TERMINA EN EL SUELO! 😭🚲
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -126,55 +118,45 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=BFb2HUv8s54
 
-### LAS TECNICAS DE LA PIQUIÑA Y REY DE LA CITY
+### WESTCOL DA REGALOS A TODA LA GANGA *ABRIENDO REGALOS* | REY DE LA CITY
+- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Westcol.
+- **Título sugerido:** WESTCOL DA REGALOS A TODA LA GANGA *ABRIENDO REGALOS* | REY DE LA CITY
+- **Texto en pantalla:** WESTCOL DA REGALOS A TODA LA GANGA *ABRIENDO REGALOS* | REY DE LA CITY
+- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=BLuVdxOdx2g
+
+### ¡LA GANGA EXPONE A REY DE LA CITY POR NO BAÑARSE! 😂🔥
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** LAS TECNICAS DE LA PIQUIÑA Y REY DE LA CITY
-- **Texto en pantalla:** LAS TECNICAS DE LA PIQUIÑA Y REY DE LA CITY
+- **Título sugerido:** ¡LA GANGA EXPONE A REY DE LA CITY POR NO BAÑARSE! 😂🔥
+- **Texto en pantalla:** ¡LA GANGA EXPONE A REY DE LA CITY POR NO BAÑARSE! 😂🔥
 - **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=3KLcbfp7PGM
+- **Fuente original:** https://www.youtube.com/watch?v=SgEJchhFMRc
 
-### Lo MEJOR del 15 dias con la GANGA *mejores clips* DIA #1-2 NAVIGANG
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: basuquito? 👀
+### ¡WESTCOL INTENTA LOS TRUCOS PROHIBIDOS DE MEDELLÍN Y TODO SE SALE DE CONTROL! 😂🇨🇴
+- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: basuquito.
-- **Título sugerido:** Lo MEJOR del 15 dias con la GANGA *mejores clips* DIA #1-2 NAVIGANG
-- **Texto en pantalla:** Lo MEJOR del 15 dias con la GANGA *mejores clips* DIA #1-2 NAVIGANG
-- **Descripción:** Fragmento relacionado con Emergente: basuquito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=elBnqb7igUk
+- **Gancho C:** Un momento para revisar del contenido de Westcol.
+- **Título sugerido:** ¡WESTCOL INTENTA LOS TRUCOS PROHIBIDOS DE MEDELLÍN Y TODO SE SALE DE CONTROL! 😂🇨🇴
+- **Texto en pantalla:** ¡WESTCOL INTENTA LOS TRUCOS PROHIBIDOS DE MEDELLÍN Y TODO SE SALE DE C
+- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=pjTWQDXZ53U
 
-### UN DIA EN LA VIDA DE UN CREADOR EMERGENTE #UnDiaEnMiVida #Streamer #YouTubeColombia #Vlog
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: G-SAM? 👀
+### La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
+- **Gancho A:** ¿Ya habías visto este momento de La Sapa? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: G-SAM.
-- **Título sugerido:** UN DIA EN LA VIDA DE UN CREADOR EMERGENTE #UnDiaEnMiVida #Streamer #YouTubeColombia #Vlog
-- **Texto en pantalla:** UN DIA EN LA VIDA DE UN CREADOR EMERGENTE #UnDiaEnMiVida #Streamer #Yo
-- **Descripción:** Fragmento relacionado con Emergente: G-SAM. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=MthT7jYNk3s
-
-### MI NUEVO CARRO | Me gaste todo mi dinero !😱
-- **Gancho A:** ¿Ya habías visto este momento de La Liendra? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de La Liendra.
-- **Título sugerido:** MI NUEVO CARRO | Me gaste todo mi dinero !😱
-- **Texto en pantalla:** MI NUEVO CARRO | Me gaste todo mi dinero !😱
-- **Descripción:** Fragmento relacionado con La Liendra. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
-- **Fuente original:** https://www.youtube.com/watch?v=5PErRIw8lPI
-
-### Will lawyer Wendy Herrera send Yina Calderon to jail? | La Negra Candela
-- **Gancho A:** ¿Ya habías visto este momento de Yina Calderón? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Yina Calderón.
-- **Título sugerido:** Will lawyer Wendy Herrera send Yina Calderon to jail? | La Negra Candela
-- **Texto en pantalla:** Will lawyer Wendy Herrera send Yina Calderon to jail? | La Negra Cande
-- **Descripción:** Fragmento relacionado con Yina Calderón. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
-- **Fuente original:** https://www.youtube.com/watch?v=e0PCQp4k3mQ
+- **Gancho C:** Un momento para revisar del contenido de La Sapa.
+- **Título sugerido:** La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
+- **Texto en pantalla:** La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
+- **Descripción:** Fragmento relacionado con La Sapa. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=t0R9kQ6K83w
 
 ## Noticias y contexto
 
