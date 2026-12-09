@@ -1,77 +1,58 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 08/12/2026 10:33 PM (hora de Colombia)
+Actualizado: 09/12/2026 12:44 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 7.
-Noticias recientes: 3.
-Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 4.
+Clips incluidos: 6.
+Noticias recientes: 2.
+Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 5.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### BUSCANDO LA MEJOR CARNE de ESTADOS UNIDOS con LONCHE y WILLITO | SOYPAN
+### WESTCOL REACTS TO VIRAL CLIPS OF THE GANG
 - Categoria: Clip de terceros
-- Creador/canal detectado: Lonche de Huevito
-- Canal que publico: Soypan live
-- Publicado: 08/12/2026 09:59 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=j_37A1Z7AsE
-
-### 24 HORAS SOBREVIVIENDO en LA NIEVE con WILLITO | LONCHE
-- Categoria: Clip de terceros
-- Creador/canal detectado: Lonche de Huevito
-- Canal que publico: Canal no identificado
-- Publicado: 08/12/2026 08:00 PM
-- Fuente: YouTube / yt-dlp
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=GHnnpS4guqo
-
-### ¡REYDELACITY ROBA UNA BICICLETA Y TERMINA EN EL SUELO! 😭🚲
-- Categoria: Clip de terceros
-- Creador/canal detectado: Rey de la City
-- Canal que publico: xVEXARØx_44
+- Creador/canal detectado: Westcol
+- Canal que publico: juan diego mm
 - Publicado: 07/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 83
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=BFb2HUv8s54
+- Vistas reportadas por YouTube: 70.671
+- Puntaje heurístico de interés: 11
+- Enlace directo: https://www.youtube.com/watch?v=8cNTB6bM5VM
 
 ### WESTCOL DA REGALOS A TODA LA GANGA *ABRIENDO REGALOS* | REY DE LA CITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Westcol
 - Canal que publico: Reydelacityclips
-- Publicado: 08/12/2026 10:00 AM
+- Publicado: 08/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 4.852
-- Puntaje heurístico de interés: 2
+- Vistas reportadas por YouTube: 12.129
+- Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=BLuVdxOdx2g
+
+### ASI SON LAS MAÑANAS DE LONCHE Y JELTY EN ESTADOS UNIDOS | LONCHE CLIPS
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: LONCHE CLIPS
+- Creador relacionado en el título: Lonche de Huevito
+- Canal que publico: LONCHE CLIPS
+- Publicado: 08/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 555
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=jAUZzlVXKYU
 
 ### ¡LA GANGA EXPONE A REY DE LA CITY POR NO BAÑARSE! 😂🔥
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: La Ganga Clips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: La Ganga Clips
-- Publicado: 08/12/2026 09:52 PM
+- Publicado: 08/12/2026 11:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 5
+- Vistas reportadas por YouTube: 9
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=SgEJchhFMRc
-
-### ¡WESTCOL INTENTA LOS TRUCOS PROHIBIDOS DE MEDELLÍN Y TODO SE SALE DE CONTROL! 😂🇨🇴
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: ClipsLAT
-- Creador relacionado en el título: Westcol
-- Canal que publico: ClipsLAT
-- Publicado: 08/12/2026 08:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=pjTWQDXZ53U
 
 ### La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
 - Categoria: Cuenta de clips
@@ -80,43 +61,34 @@ Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 4.
 - Canal que publico: Clipar Dorado
 - Publicado: 08/12/2026 08:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 2
+- Vistas reportadas por YouTube: 4
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=t0R9kQ6K83w
+
+### EN EL BOWLING CON LA GANGA | REY DE LA CITY *NAVIGANG*
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Reydelacityclips
+- Creador relacionado en el título: Rey de la City
+- Canal que publico: Reydelacityclips
+- Publicado: 07/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 259
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=v3Cmp3mASxA
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### BUSCANDO LA MEJOR CARNE de ESTADOS UNIDOS con LONCHE y WILLITO | SOYPAN
-- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+### WESTCOL REACTS TO VIRAL CLIPS OF THE GANG
+- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
-- **Título sugerido:** BUSCANDO LA MEJOR CARNE de ESTADOS UNIDOS con LONCHE y WILLITO | SOYPAN
-- **Texto en pantalla:** BUSCANDO LA MEJOR CARNE de ESTADOS UNIDOS con LONCHE y WILLITO | SOYPA
-- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Westcol.
+- **Título sugerido:** WESTCOL REACTS TO VIRAL CLIPS OF THE GANG
+- **Texto en pantalla:** WESTCOL REACTS TO VIRAL CLIPS OF THE GANG
+- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=j_37A1Z7AsE
-
-### 24 HORAS SOBREVIVIENDO en LA NIEVE con WILLITO | LONCHE
-- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
-- **Título sugerido:** 24 HORAS SOBREVIVIENDO en LA NIEVE con WILLITO | LONCHE
-- **Texto en pantalla:** 24 HORAS SOBREVIVIENDO en LA NIEVE con WILLITO | LONCHE
-- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=GHnnpS4guqo
-
-### ¡REYDELACITY ROBA UNA BICICLETA Y TERMINA EN EL SUELO! 😭🚲
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** ¡REYDELACITY ROBA UNA BICICLETA Y TERMINA EN EL SUELO! 😭🚲
-- **Texto en pantalla:** ¡REYDELACITY ROBA UNA BICICLETA Y TERMINA EN EL SUELO! 😭🚲
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=BFb2HUv8s54
+- **Fuente original:** https://www.youtube.com/watch?v=8cNTB6bM5VM
 
 ### WESTCOL DA REGALOS A TODA LA GANGA *ABRIENDO REGALOS* | REY DE LA CITY
 - **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
@@ -128,6 +100,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=BLuVdxOdx2g
 
+### ASI SON LAS MAÑANAS DE LONCHE Y JELTY EN ESTADOS UNIDOS | LONCHE CLIPS
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** ASI SON LAS MAÑANAS DE LONCHE Y JELTY EN ESTADOS UNIDOS | LONCHE CLIPS
+- **Texto en pantalla:** ASI SON LAS MAÑANAS DE LONCHE Y JELTY EN ESTADOS UNIDOS | LONCHE CLIPS
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=jAUZzlVXKYU
+
 ### ¡LA GANGA EXPONE A REY DE LA CITY POR NO BAÑARSE! 😂🔥
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -137,16 +119,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=SgEJchhFMRc
-
-### ¡WESTCOL INTENTA LOS TRUCOS PROHIBIDOS DE MEDELLÍN Y TODO SE SALE DE CONTROL! 😂🇨🇴
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** ¡WESTCOL INTENTA LOS TRUCOS PROHIBIDOS DE MEDELLÍN Y TODO SE SALE DE CONTROL! 😂🇨🇴
-- **Texto en pantalla:** ¡WESTCOL INTENTA LOS TRUCOS PROHIBIDOS DE MEDELLÍN Y TODO SE SALE DE C
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=pjTWQDXZ53U
 
 ### La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
 - **Gancho A:** ¿Ya habías visto este momento de La Sapa? 👀
@@ -158,11 +130,20 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=t0R9kQ6K83w
 
+### EN EL BOWLING CON LA GANGA | REY DE LA CITY *NAVIGANG*
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** EN EL BOWLING CON LA GANGA | REY DE LA CITY *NAVIGANG*
+- **Texto en pantalla:** EN EL BOWLING CON LA GANGA | REY DE LA CITY *NAVIGANG*
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=v3Cmp3mASxA
+
 ## Noticias y contexto
 
 - **[Creadores] Westcol será parte del Foro Internacional CAF América Latina y el Caribe 2027 en Panamá - Minuto30** — 08/12/2026 12:06 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlVKUmNnbklkSUphSU1xZm1PRUhNdEhobGhYd3VjSkxYd05XSWdnemI4Q01IUE16WHNuemQ5b0stdnRpVGVBT1N5eGM1bzdfOW51cUFIUy1xMW1jeEZkak9qZl83ZTBpTkZJbVlLNE9zU3NIVVNjNVlYLU1JN1pSb2xKSXN2RlpaekxhNk1HVVptREl6MUFkQm9ieXY4Z1YxV2FVeDdKTlVQRHVDY3d3cWhTaU1DY0U4NzVmTWx3?oc=5)
 - **[Creadores] Westcol llegará a Panamá como panelista del Foro CAF 2027 - Panamá América** — 07/12/2026 05:47 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNjhiNDdyNmpFN0kyYTdJVEFyVTZTU0Ryc3lkbzVvblVHYm8yRTRadWw4UTlyNlFaWGYwUk1mYjNEbGxYM0ZhdWRscXdRLWdoN3g2SUY4TFB5LTl6aV9Vd01wWW83VFBQLWQ2VzdGb0xCcE53UElUNlRjQWJMMmxZcFgyei03XzVtSHlpUmEzZXBkX2s1UlJUMHllbjJIdklqcGdhS1RPeVUxdTA?oc=5)
-- **[Creadores] ¿Volverán? Yeferson Cossio lanzó un mensaje a Carolina Gómez que avivó rumores de regreso - Colombia.com** — 07/12/2026 08:56 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQno1TlJJb0FCSmhlN2FUd0g3MGZ1bGlvZFJaZlgxcktLdlJvOHh6Vk0tT1dQeVlTWWJkbzFJblI1Y1FjVlpUdlB3YjNfMUF4QlIzejFKREw5SmM0RFpkcEdQNXJtS3UtRmNLTUlZa09ka2JUclFONzZVZGNScHplM0JuOWs5TmdhV3RxVGFPRTJtSlZjdzNkeVFUb0VXUWVtZ1h3NV9XOGdXcXBqQTNXOGh0dzktUzlNT3dHWWxVWXQ0Rk93?oc=5)
 
 ## Creadores principales vigilados
 
