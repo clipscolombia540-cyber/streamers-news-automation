@@ -1,72 +1,102 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 10/12/2026 02:27 AM (hora de Colombia)
+Actualizado: 10/12/2026 08:19 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 3.
+Clips incluidos: 5.
 Noticias recientes: 4.
-Distribución por categoría: Cuenta de clips: 3.
+Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 3.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### 50 MINUTOS DE PURA RISA Y CONTROVERSIA CON WESTCOL Y LA GANGA 😂💀 (Navigang Día 5)
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Clips Del Momento
-- Creador relacionado en el título: Westcol
-- Canal que publico: Clips Del Momento
-- Publicado: 09/12/2026 05:00 PM
+### DRIVING WESTCOL'S LIGHTNING MCQUEEN MUSTANG 🔥 | Samulx
+- Categoria: Clip de terceros
+- Creador/canal detectado: Westcol
+- Canal que publico: Samulx
+- Publicado: 10/12/2026 10:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 11
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=okyaCso2Rjs
+- Vistas reportadas por YouTube: 46.020
+- Puntaje heurístico de interés: 6
+- Enlace directo: https://www.youtube.com/watch?v=WmyT2zxAZHU
 
-### La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Clipar Dorado
-- Creador relacionado en el título: La Sapa
-- Canal que publico: Clipar Dorado
-- Publicado: 08/12/2026 07:00 PM
+### El momento en que a Lonche de Huevito le retuvieron 3 teléfonos en frontera | Qué pasó en realidad
+- Categoria: Clip de terceros
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: Momento Viral
+- Publicado: 10/12/2026 04:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 4
+- Vistas reportadas por YouTube: 0
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=t0R9kQ6K83w
+- Enlace directo: https://www.youtube.com/watch?v=_sbQkQRTx1A
+
+### EL PARTIDO MÁS BRUTAL POR 5 MILLONES | MR STIVEN
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Pelusa Clips TC
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: Pelusa Clips TC
+- Publicado: 10/12/2026 02:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 33
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=l5Wn6PO_jck
 
 ### ¡LA GANGA EXPONE A REY DE LA CITY POR NO BAÑARSE! 😂🔥
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: La Ganga Clips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: La Ganga Clips
-- Publicado: 08/12/2026 07:00 PM
+- Publicado: 09/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
 - Vistas reportadas por YouTube: 9
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=SgEJchhFMRc
 
+### 50 MINUTOS DE PURA RISA Y CONTROVERSIA CON WESTCOL Y LA GANGA 😂💀 (Navigang Día 5)
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Clips Del Momento
+- Creador relacionado en el título: Westcol
+- Canal que publico: Clips Del Momento
+- Publicado: 09/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 17
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=okyaCso2Rjs
+
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### 50 MINUTOS DE PURA RISA Y CONTROVERSIA CON WESTCOL Y LA GANGA 😂💀 (Navigang Día 5)
+### DRIVING WESTCOL'S LIGHTNING MCQUEEN MUSTANG 🔥 | Samulx
 - **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** 50 MINUTOS DE PURA RISA Y CONTROVERSIA CON WESTCOL Y LA GANGA 😂💀 (Navigang Día 5)
-- **Texto en pantalla:** 50 MINUTOS DE PURA RISA Y CONTROVERSIA CON WESTCOL Y LA GANGA 😂💀 (Navi
+- **Título sugerido:** DRIVING WESTCOL'S LIGHTNING MCQUEEN MUSTANG 🔥 | Samulx
+- **Texto en pantalla:** DRIVING WESTCOL'S LIGHTNING MCQUEEN MUSTANG 🔥 | Samulx
 - **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=okyaCso2Rjs
+- **Fuente original:** https://www.youtube.com/watch?v=WmyT2zxAZHU
 
-### La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
-- **Gancho A:** ¿Ya habías visto este momento de La Sapa? 👀
+### El momento en que a Lonche de Huevito le retuvieron 3 teléfonos en frontera | Qué pasó en realidad
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de La Sapa.
-- **Título sugerido:** La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
-- **Texto en pantalla:** La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
-- **Descripción:** Fragmento relacionado con La Sapa. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** El momento en que a Lonche de Huevito le retuvieron 3 teléfonos en frontera | Qué pasó en realidad
+- **Texto en pantalla:** El momento en que a Lonche de Huevito le retuvieron 3 teléfonos en fro
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=t0R9kQ6K83w
+- **Fuente original:** https://www.youtube.com/watch?v=_sbQkQRTx1A
+
+### EL PARTIDO MÁS BRUTAL POR 5 MILLONES | MR STIVEN
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** EL PARTIDO MÁS BRUTAL POR 5 MILLONES | MR STIVEN
+- **Texto en pantalla:** EL PARTIDO MÁS BRUTAL POR 5 MILLONES | MR STIVEN
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=l5Wn6PO_jck
 
 ### ¡LA GANGA EXPONE A REY DE LA CITY POR NO BAÑARSE! 😂🔥
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -78,12 +108,22 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=SgEJchhFMRc
 
+### 50 MINUTOS DE PURA RISA Y CONTROVERSIA CON WESTCOL Y LA GANGA 😂💀 (Navigang Día 5)
+- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Westcol.
+- **Título sugerido:** 50 MINUTOS DE PURA RISA Y CONTROVERSIA CON WESTCOL Y LA GANGA 😂💀 (Navigang Día 5)
+- **Texto en pantalla:** 50 MINUTOS DE PURA RISA Y CONTROVERSIA CON WESTCOL Y LA GANGA 😂💀 (Navi
+- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=okyaCso2Rjs
+
 ## Noticias y contexto
 
-- **[Creadores] El video de Yeferson Cossio y su novia que todos quieren ver - Televicentro** — 09/12/2026 07:31 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbE93YTFzYjgxOU9XcWg3SEdzR1FjWmxTNmU2eV9oc2ZWSzc1YjNhUTM3VHRoTU1sdFZQdktZSi1qUnliWFdtZGgyY0xWY1RnbUV2My03MmtuNWRHcVpFdkI1RXB2Q0FlRDE1T0gzSnFiVDlJSC1nWjVZbHFUb0FSam9yM0FHdDlYRVE?oc=5)
-- **[Creadores] “Lonche de Huevito” rompe el silencio y opina sobre operativo de la captura del Chapo Isidro en Guasave - Mercurio Sinaloa** — 09/12/2026 02:00 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRktITnduUGZRcmd1MFEwMG8xajJFdGZTU29RTnA4UF9Pc0tIZ0c1T3RQYndzRkZ0N2ZRblVHRHFsWjd2RkdiRkQ2aklwZXFsM0hSNmpNd3l3U3R4c09qOHI4U0dzZ280TlNKM0xqX3dQZUcyMWd2QnJwZVF3RHBlSnZTSlhUSUpkY184bzVsdDFCb1ZYZ0dOTGp1eUZZN2lnNkNTREV0U2l2YkducjdncGhISGJVWVR3UEdfbUFBMUgtdE5kak5WaUxnMmNYdzFv?oc=5)
-- **[Creadores] Yeferson Cossio reaccionó a la reprochable ‘mechoneada’ de Cintia en ‘La Mansión VIP’ - Publimetro Colombia** — 09/12/2026 01:50 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbFZJdjBNUWdOYW1wVHlYM0gyTlpkMEljTnFfcl9LSUpwbEhfTEtvWUtTYjlPMmItdG9kWDl2dDdXTUpPM3lTdFRldTNwLVZVOEVmWU02VHFEbGpNSjJuLWJxZWcwU1kwOEp2UGNOT2hzRDZDYjJpaDBGcEJVTnZveFlhNkNxWk9GM1lzZ2ZpWWNwb0RZVE5XU2tIcmRmYWxDczB1dXo3eHVoNTkxQUtxbTAteEpoUmROQnJSalhsb3dycll5b0czY3FWSl9rZGxi?oc=5)
-- **[Creadores] Westcol será parte del Foro Internacional CAF América Latina y el Caribe 2027 en Panamá - Minuto30** — 08/12/2026 12:06 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlVKUmNnbklkSUphSU1xZm1PRUhNdEhobGhYd3VjSkxYd05XSWdnemI4Q01IUE16WHNuemQ5b0stdnRpVGVBT1N5eGM1bzdfOW51cUFIUy1xMW1jeEZkak9qZl83ZTBpTkZJbVlLNE9zU3NIVVNjNVlYLU1JN1pSb2xKSXN2RlpaekxhNk1HVVptREl6MUFkQm9ieXY4Z1YxV2FVeDdKTlVQRHVDY3d3cWhTaU1DY0U4NzVmTWx3?oc=5)
+- **[Creadores] Top Creators 2026 | Mauricio Gómez (La Liendra) - Forbes Colombia** — 10/12/2026 07:27 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU1lOcGptUHMzUEo2c081QlI0ZnBQSFJ4WEFZRkVIVTJkQ3YtTDBXenF0c1NweE5Obnp6T0VsbkM4OWNucnNBWnA2TGNJMEdnTVRTRVZXdjBPcmhqTU9NRDZ2RTB5d2tQNWxXNl9qaHc4V2hRcVBCOTFHal84dEMzcXduVWxXeE1GdjZLUk1pM1E?oc=5)
+- **[Creadores] Yeferson Cossio preocupó tras ingresar a urgencias una vez más: “Ya sabemos lo que tengo” - Noticias RCN** — 10/12/2026 05:06 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGV1UTNiT1VnTWVqa3ZqUHBMRTUwT1NIaXhmWU5tZGNNSVpmVzVycXVadVBWMmNaUEF1ekNHYldvMHFrUi1Zd0FQQzFHM19DYnBZekdMdTcyQ3BHeVZsdHdMS181RkNLOU40Q19VaGpPMHo0eDlZZmxmcXY3ZTNWQ1c2VlNyTXctUkY0OTNib1pvMTlkc3I1aHFn0gGaAUFVX3lxTFAzMzVhVGdndkdNclBqN0xhX1Z1dXdhVjZ4Smo3X2E4OEdwWHN3ZWM3enpTNXUyXzVKejRzLXY1TlktMWdVNTZiNFY1U1YwLVRueUZMUkN2UGh0c05FSFdtLUpqU3JNekhEdTBoZ0tIczk0NFRFYW5wOXZDTWVROVl4RDRXdm9RZGxhV2J6RFVpb2ozUDgwMk1FQVE?oc=5)
+- **[Creadores] “Que tenga el coraje de pedir disculpas”: Yeferson Cossio le hizo un fuerte llamado a Cintia - Colombia.com** — 10/12/2026 09:00 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSjB3OFZERGJsQlJYWTk3TmtYMWM5Rnl0R0NWMzRiWFdXa3ZYSkl5ZmhjNXNLd19JX19Kb2pWQTVCUWhjVEV4VElFcl8xSy1RZFUyR2tXbmtFN0J6VWZ1NG5jcUQ4NEdhbGJ3QXkxaFUwMEhLcnJELWNjNHp1eDExbUZhdFZKeDllQXYyTXZldWhRZ3dGVV9hRlFzTmtMQ0swelFLMTFmcktfYmJyUlN1YjJUT2IzV2RyS19xNGlLenQzRmFuLTg0?oc=5)
+- **[Creadores] “Lonche de Huevito” rompe el silencio y opina sobre operativo de la captura del Chapo Isidro en Guasave - Mercurio Sinaloa** — 09/12/2026 02:10 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRktITnduUGZRcmd1MFEwMG8xajJFdGZTU29RTnA4UF9Pc0tIZ0c1T3RQYndzRkZ0N2ZRblVHRHFsWjd2RkdiRkQ2aklwZXFsM0hSNmpNd3l3U3R4c09qOHI4U0dzZ280TlNKM0xqX3dQZUcyMWd2QnJwZVF3RHBlSnZTSlhUSUpkY184bzVsdDFCb1ZYZ0dOTGp1eUZZN2lnNkNTREV0U2l2YkducjdncGhISGJVWVR3UEdfbUFBMUgtdE5kak5WaUxnMmNYdzFv?oc=5)
 
 ## Creadores principales vigilados
 
