@@ -1,82 +1,89 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 10/12/2026 08:19 PM (hora de Colombia)
+Actualizado: 11/12/2026 12:52 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 5.
-Noticias recientes: 4.
-Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 3.
+Clips incluidos: 6.
+Noticias recientes: 8.
+Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 2, Emergente por verificar: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### DRIVING WESTCOL'S LIGHTNING MCQUEEN MUSTANG 🔥 | Samulx
+### ASÍ ES UN DÍA con NATANAEL CANO, TITO DOBLE P, VICTOR MENDIVIL, GABITO BALLESTEROS y OVI | LONCHE
 - Categoria: Clip de terceros
-- Creador/canal detectado: Westcol
-- Canal que publico: Samulx
-- Publicado: 10/12/2026 10:00 AM
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: Canal no identificado
+- Publicado: 11/12/2026 08:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 46.020
-- Puntaje heurístico de interés: 6
-- Enlace directo: https://www.youtube.com/watch?v=WmyT2zxAZHU
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=Q_P7QEOSAHo
 
 ### El momento en que a Lonche de Huevito le retuvieron 3 teléfonos en frontera | Qué pasó en realidad
 - Categoria: Clip de terceros
 - Creador/canal detectado: Lonche de Huevito
-- Canal que publico: Momento Viral
-- Publicado: 10/12/2026 04:00 AM
+- Canal que publico: Canal no identificado
+- Publicado: 10/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=_sbQkQRTx1A
-
-### EL PARTIDO MÁS BRUTAL POR 5 MILLONES | MR STIVEN
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Pelusa Clips TC
-- Creador relacionado en el título: MrStivenTC
-- Canal que publico: Pelusa Clips TC
-- Publicado: 10/12/2026 02:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 33
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=l5Wn6PO_jck
-
-### ¡LA GANGA EXPONE A REY DE LA CITY POR NO BAÑARSE! 😂🔥
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: La Ganga Clips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: La Ganga Clips
-- Publicado: 09/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 9
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=SgEJchhFMRc
 
 ### 50 MINUTOS DE PURA RISA Y CONTROVERSIA CON WESTCOL Y LA GANGA 😂💀 (Navigang Día 5)
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Clips Del Momento
 - Creador relacionado en el título: Westcol
 - Canal que publico: Clips Del Momento
-- Publicado: 09/12/2026 07:00 PM
+- Publicado: 10/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
 - Vistas reportadas por YouTube: 17
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=okyaCso2Rjs
 
+### La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Clipar Dorado
+- Creador relacionado en el título: La Sapa
+- Canal que publico: Clipar Dorado
+- Publicado: 09/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 4
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=t0R9kQ6K83w
+
+### Lo MEJOR de NAVIGANG 🤣 DIA #3-4-5 *mejores clips* 15 Dias
+- Categoria: Emergente por verificar
+- Creador/canal detectado: Emergente: basuquito
+- Canal que publico: basuquito
+- Publicado: 10/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 1.019
+- Puntaje heurístico de interés: 4
+- Enlace directo: https://www.youtube.com/watch?v=6VRK0MmWpW0
+
+### Anécdotas Incomodas en Publico 🤣 DIA #6 *mejores clips* | NAVIGANG pt.17
+- Categoria: Emergente por verificar
+- Creador/canal detectado: Emergente: basuquito
+- Canal que publico: basuquito
+- Publicado: 11/12/2026 09:00 AM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 154
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=UD-6t9RYYe0
+
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### DRIVING WESTCOL'S LIGHTNING MCQUEEN MUSTANG 🔥 | Samulx
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
+### ASÍ ES UN DÍA con NATANAEL CANO, TITO DOBLE P, VICTOR MENDIVIL, GABITO BALLESTEROS y OVI | LONCHE
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** DRIVING WESTCOL'S LIGHTNING MCQUEEN MUSTANG 🔥 | Samulx
-- **Texto en pantalla:** DRIVING WESTCOL'S LIGHTNING MCQUEEN MUSTANG 🔥 | Samulx
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** ASÍ ES UN DÍA con NATANAEL CANO, TITO DOBLE P, VICTOR MENDIVIL, GABITO BALLESTEROS y OVI | LONCHE
+- **Texto en pantalla:** ASÍ ES UN DÍA con NATANAEL CANO, TITO DOBLE P, VICTOR MENDIVIL, GABITO
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=WmyT2zxAZHU
+- **Fuente original:** https://www.youtube.com/watch?v=Q_P7QEOSAHo
 
 ### El momento en que a Lonche de Huevito le retuvieron 3 teléfonos en frontera | Qué pasó en realidad
 - **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
@@ -88,26 +95,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=_sbQkQRTx1A
 
-### EL PARTIDO MÁS BRUTAL POR 5 MILLONES | MR STIVEN
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** EL PARTIDO MÁS BRUTAL POR 5 MILLONES | MR STIVEN
-- **Texto en pantalla:** EL PARTIDO MÁS BRUTAL POR 5 MILLONES | MR STIVEN
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=l5Wn6PO_jck
-
-### ¡LA GANGA EXPONE A REY DE LA CITY POR NO BAÑARSE! 😂🔥
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** ¡LA GANGA EXPONE A REY DE LA CITY POR NO BAÑARSE! 😂🔥
-- **Texto en pantalla:** ¡LA GANGA EXPONE A REY DE LA CITY POR NO BAÑARSE! 😂🔥
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=SgEJchhFMRc
-
 ### 50 MINUTOS DE PURA RISA Y CONTROVERSIA CON WESTCOL Y LA GANGA 😂💀 (Navigang Día 5)
 - **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -118,10 +105,44 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=okyaCso2Rjs
 
+### La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
+- **Gancho A:** ¿Ya habías visto este momento de La Sapa? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de La Sapa.
+- **Título sugerido:** La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
+- **Texto en pantalla:** La Sapa en la NAVIGANG: lo mejor del golden boy (15 días de stream) 🎄
+- **Descripción:** Fragmento relacionado con La Sapa. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=t0R9kQ6K83w
+
+### Lo MEJOR de NAVIGANG 🤣 DIA #3-4-5 *mejores clips* 15 Dias
+- **Gancho A:** ¿Ya habías visto este momento de Emergente: basuquito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Emergente: basuquito.
+- **Título sugerido:** Lo MEJOR de NAVIGANG 🤣 DIA #3-4-5 *mejores clips* 15 Dias
+- **Texto en pantalla:** Lo MEJOR de NAVIGANG 🤣 DIA #3-4-5 *mejores clips* 15 Dias
+- **Descripción:** Fragmento relacionado con Emergente: basuquito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
+- **Fuente original:** https://www.youtube.com/watch?v=6VRK0MmWpW0
+
+### Anécdotas Incomodas en Publico 🤣 DIA #6 *mejores clips* | NAVIGANG pt.17
+- **Gancho A:** ¿Ya habías visto este momento de Emergente: basuquito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Emergente: basuquito.
+- **Título sugerido:** Anécdotas Incomodas en Publico 🤣 DIA #6 *mejores clips* | NAVIGANG pt.17
+- **Texto en pantalla:** Anécdotas Incomodas en Publico 🤣 DIA #6 *mejores clips* | NAVIGANG pt.
+- **Descripción:** Fragmento relacionado con Emergente: basuquito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
+- **Fuente original:** https://www.youtube.com/watch?v=UD-6t9RYYe0
+
 ## Noticias y contexto
 
-- **[Creadores] Top Creators 2026 | Mauricio Gómez (La Liendra) - Forbes Colombia** — 10/12/2026 07:27 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU1lOcGptUHMzUEo2c081QlI0ZnBQSFJ4WEFZRkVIVTJkQ3YtTDBXenF0c1NweE5Obnp6T0VsbkM4OWNucnNBWnA2TGNJMEdnTVRTRVZXdjBPcmhqTU9NRDZ2RTB5d2tQNWxXNl9qaHc4V2hRcVBCOTFHal84dEMzcXduVWxXeE1GdjZLUk1pM1E?oc=5)
+- **[Creadores] Pautips y Julián Pinilla, entre los 30 creadores de contenido más influyentes de Colombia en 2026 - Colombia.com** — 11/12/2026 12:42 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbzR6dnAxa2ZzNElMQk1wUHI2YXY0SE9ONWlnTUVKcklSYms1akxpOTA0YWJUWHRwT0U0YWFsM0dxNkZkUTdBeHJnR08wSTdLdzlBZXp1XzJ4Y0RhMlhMcGxuMTVGMWxqVjJNM3dRMnRFc01VaFg3NmNfTmRpZmR2ZkRKUFlWelR1ZWtjdldLbUpCNjdDRmxUSUltTjFfdGU2S1JNNG5RLWVJd3dYZlpVQ2lVQk5vVTRyMk5XbV9wRjF4U3ZqSm12X3NXN0VuTnc?oc=5)
+- **[Creadores] Westcol habló sobre la muerte de su hermano cuanto tenía apenas 4 meses: “Ese es mi trauma” - Infobae** — 11/12/2026 11:35 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFJhVU0zelFVMTRCdUJrX01mSDI0OEZFY1Z3MFNyV0lYTklJcUFPVlJZMHE5NHlKSWF1T3dFMFFGa3RrNkpDZ0ZvM3NUMmJ4Zm9ZRE5ULTFBU0N1TWFvMG9DZ0UxbWJNNGpwZTNQYkg2QWdGdW0welBsZ294bnRtUnF0dmphQU9HSXRMSThfUDlLdDhaWnNSSHFFTjJkSEF3blB4N3AySnNLdFZpTFE5NWwyYXBacWxiVHlIbExVcGtFNV9nN2N2azdDallXQdIB6AFBVV95cUxPaUhYQjZBdk1RcVhvY25HRlZOQk01V3UwNUZzUTlDYnpxVmtENXFJUkNNOXRCNWJ6d2lGMjFsX0xONmRlaVd3MVNMRlNZSlJ6QURBbUNuVEF1MVlBSWVLN3NLX3UzUTRXYmxlZTZFSVhpcE9xY3IzQlo4NktoYm9Sbndsdkc2ZGdwQzNSdVRPTklwNExkcXBPb0Qxd1JaYU9MRDRlRFplejU0QlkxRzFTMHM2Ymx2b1hIcGgwQmpOVUVfWWZFWm15aG9tbkdBcFVvVmdmTlkzZXQwN0gyakdzUE9sNkJxdGFN?oc=5)
+- **[Creadores] Top Creators 2026 | Mauricio Gómez (La Liendra) - Forbes Colombia** — 11/12/2026 12:04 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU1lOcGptUHMzUEo2c081QlI0ZnBQSFJ4WEFZRkVIVTJkQ3YtTDBXenF0c1NweE5Obnp6T0VsbkM4OWNucnNBWnA2TGNJMEdnTVRTRVZXdjBPcmhqTU9NRDZ2RTB5d2tQNWxXNl9qaHc4V2hRcVBCOTFHal84dEMzcXduVWxXeE1GdjZLUk1pM1E?oc=5)
+- **[Creadores] Pautips, más de una década conquistando los algoritmos - Forbes Colombia** — 10/12/2026 08:23 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMieEFVX3lxTE9kdXFVaFcyU3dudkhKTS16OWxMeUluR0oyTzg2NW5NZjV1VnhFb2tKR0tBVmVoUHNTSmp4elhEdWVqOFJRbE5ZOEIwTjhJa0s1NXBvRVRjYlFxTEJQZXNhc3ZyeUh1Q3dvaG9RbWVUeFRaakhnOGZuTQ?oc=5)
 - **[Creadores] Yeferson Cossio preocupó tras ingresar a urgencias una vez más: “Ya sabemos lo que tengo” - Noticias RCN** — 10/12/2026 05:06 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGV1UTNiT1VnTWVqa3ZqUHBMRTUwT1NIaXhmWU5tZGNNSVpmVzVycXVadVBWMmNaUEF1ekNHYldvMHFrUi1Zd0FQQzFHM19DYnBZekdMdTcyQ3BHeVZsdHdMS181RkNLOU40Q19VaGpPMHo0eDlZZmxmcXY3ZTNWQ1c2VlNyTXctUkY0OTNib1pvMTlkc3I1aHFn0gGaAUFVX3lxTFAzMzVhVGdndkdNclBqN0xhX1Z1dXdhVjZ4Smo3X2E4OEdwWHN3ZWM3enpTNXUyXzVKejRzLXY1TlktMWdVNTZiNFY1U1YwLVRueUZMUkN2UGh0c05FSFdtLUpqU3JNekhEdTBoZ0tIczk0NFRFYW5wOXZDTWVROVl4RDRXdm9RZGxhV2J6RFVpb2ozUDgwMk1FQVE?oc=5)
+- **[Creadores] WestCol se sinceró con sus fans sobre fuerte pérdida familiar: "me quedó un trauma por mucho tiempo" - LOS40** — 10/12/2026 05:05 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiygFBVV95cUxOamhDclpxM2lxWmVhNHVwRjZzSDAzdVA2UVE0MDZzLWI3ZEhjZW11dTROR2RVRThMSkFRb2NFS0dDRGZJTFhHOEN4dGpHZXRTYmdRM09vM2N4LVgwRklkb3RKcGRKMkJMeHRlbkJobW1CaDFIZDVqcHozQXhNLWY5Vncyb3ZRbEdkY21qY29ScTJvbEhzNkZybmFiYWFIcVdHbno3U0Z2S1l0cDRHaDRFcVBVcjgzTldFSHpTTWZuUFZ6REJMQS1SbGxR0gHeAUFVX3lxTE5hc3ZNeENpb3V6TDNUY1hHaEo3MkZMdlhUVWphT0pYSTF0UUNWaGZqQVlpSXBZNS1meUpMekotcnBGaG84eGg5TW0tQlp1eGhwc3dlb0xyanB5WEJXeWlEeHQwUHJUaFVZZzZfS0JaNmtOUnJidi1OWHUzWmRtTFJjU3pJaUNBTU5BcDQ4dWpHTzFqVWdPR1Z2bmM1U0V2S0VsVk4zeUUtVFFnNi04MS1mdGRpZlBBSnU1dHpIRHZsUXNKcG93SHNUaE94VElpV1N0QWVRbHhSeTEyaGM0QQ?oc=5)
 - **[Creadores] “Que tenga el coraje de pedir disculpas”: Yeferson Cossio le hizo un fuerte llamado a Cintia - Colombia.com** — 10/12/2026 09:00 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSjB3OFZERGJsQlJYWTk3TmtYMWM5Rnl0R0NWMzRiWFdXa3ZYSkl5ZmhjNXNLd19JX19Kb2pWQTVCUWhjVEV4VElFcl8xSy1RZFUyR2tXbmtFN0J6VWZ1NG5jcUQ4NEdhbGJ3QXkxaFUwMEhLcnJELWNjNHp1eDExbUZhdFZKeDllQXYyTXZldWhRZ3dGVV9hRlFzTmtMQ0swelFLMTFmcktfYmJyUlN1YjJUT2IzV2RyS19xNGlLenQzRmFuLTg0?oc=5)
 - **[Creadores] “Lonche de Huevito” rompe el silencio y opina sobre operativo de la captura del Chapo Isidro en Guasave - Mercurio Sinaloa** — 09/12/2026 02:10 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRktITnduUGZRcmd1MFEwMG8xajJFdGZTU29RTnA4UF9Pc0tIZ0c1T3RQYndzRkZ0N2ZRblVHRHFsWjd2RkdiRkQ2aklwZXFsM0hSNmpNd3l3U3R4c09qOHI4U0dzZ280TlNKM0xqX3dQZUcyMWd2QnJwZVF3RHBlSnZTSlhUSUpkY184bzVsdDFCb1ZYZ0dOTGp1eUZZN2lnNkNTREV0U2l2YkducjdncGhISGJVWVR3UEdfbUFBMUgtdE5kak5WaUxnMmNYdzFv?oc=5)
 
