@@ -1,6 +1,17 @@
 {
-  "actualizado": "2026-12-14T01:13:48.749424-05:00",
+  "actualizado": "2026-12-14T23:44:45.036164-05:00",
   "series": [
+    {
+      "nombre": "The Best Moments of the Idiots in Minecraft Murder Mystery",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-14T23:44:45.036164-05:00",
+      "ultima_deteccion": "2026-12-14T23:44:45.036164-05:00",
+      "canal_muestra": "Aquiso Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=ihDhc8axamc"
+      ]
+    },
     {
       "nombre": "Westcol y la Ganga salen de ruta en motos y la aventura se complica",
       "tipo": "serie_o_tema_candidato",

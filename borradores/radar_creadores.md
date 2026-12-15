@@ -1,68 +1,108 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 14/12/2026 01:13 AM (hora de Colombia)
+Actualizado: 14/12/2026 11:44 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 2.
-Noticias recientes: 4.
-Distribución por categoría: Cuenta de clips: 2.
+Clips incluidos: 4.
+Noticias recientes: 5.
+Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2, Influencer de respaldo: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### ¿REY DE LA CITY Y HADES66 SE LLEVAN MAL? PARCHANDO CON HADES EN NAVIGANG DÍA #9
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: La Ganga Clips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: La Ganga Clips
-- Publicado: 12/12/2026 07:00 PM
+### The Best Moments of the Idiots in Minecraft Murder Mystery
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos Minecraft
+- Canal que publico: Aquiso Clips
+- Publicado: 14/12/2026 05:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 7.260
-- Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=R_PslXk9qzM
+- Vistas reportadas por YouTube: 4.825
+- Puntaje heurístico de interés: 3
+- Enlace directo: https://www.youtube.com/watch?v=ihDhc8axamc
 
-### PRIMER CONCURSO DE LA NAVIGANGA *LOS TIGUERE SON UNOS TRAMPOSOS*| REY DE LA CITY
+### MrStivenTC vs Dron Fallido - El público clipea la peor traición 🤦‍♂️
 - Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
-- Publicado: 12/12/2026 07:00 PM
+- Creador/canal detectado: Cuenta de clips: El Parcero Clips 🔥
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: El Parcero Clips 🔥
+- Publicado: 14/12/2026 08:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 24
+- Vistas reportadas por YouTube: 4
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=Y1kKcGtMrys
+
+### 8:30 PM H01
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Fans de Mr Stiven Clips
+- Canal que publico: Fans de Mr Stiven Clips
+- Publicado: 14/12/2026 09:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 139
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=ISv5brIhkU0
+- Enlace directo: https://www.youtube.com/watch?v=B7jXhkUh4nQ
+
+### LES TOCO BAÑO FZ2.0/RM85 | ¡PRIMER VIDEO!™
+- Categoria: Influencer de respaldo
+- Creador/canal detectado: JuanDa
+- Canal que publico: Juanda Martínez
+- Publicado: 13/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 115
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=d9pPlYlwyNg
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### ¿REY DE LA CITY Y HADES66 SE LLEVAN MAL? PARCHANDO CON HADES EN NAVIGANG DÍA #9
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+### The Best Moments of the Idiots in Minecraft Murder Mystery
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** ¿REY DE LA CITY Y HADES66 SE LLEVAN MAL? PARCHANDO CON HADES EN NAVIGANG DÍA #9
-- **Texto en pantalla:** ¿REY DE LA CITY Y HADES66 SE LLEVAN MAL? PARCHANDO CON HADES EN NAVIGA
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
+- **Título sugerido:** The Best Moments of the Idiots in Minecraft Murder Mystery
+- **Texto en pantalla:** The Best Moments of the Idiots in Minecraft Murder Mystery
+- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=R_PslXk9qzM
+- **Fuente original:** https://www.youtube.com/watch?v=ihDhc8axamc
 
-### PRIMER CONCURSO DE LA NAVIGANGA *LOS TIGUERE SON UNOS TRAMPOSOS*| REY DE LA CITY
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+### MrStivenTC vs Dron Fallido - El público clipea la peor traición 🤦‍♂️
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** PRIMER CONCURSO DE LA NAVIGANGA *LOS TIGUERE SON UNOS TRAMPOSOS*| REY DE LA CITY
-- **Texto en pantalla:** PRIMER CONCURSO DE LA NAVIGANGA *LOS TIGUERE SON UNOS TRAMPOSOS*| REY 
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** MrStivenTC vs Dron Fallido - El público clipea la peor traición 🤦‍♂️
+- **Texto en pantalla:** MrStivenTC vs Dron Fallido - El público clipea la peor traición 🤦‍♂️
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=ISv5brIhkU0
+- **Fuente original:** https://www.youtube.com/watch?v=Y1kKcGtMrys
+
+### 8:30 PM H01
+- **Gancho A:** ¿Ya habías visto este momento de Cuenta de clips: Fans de Mr Stiven Clips? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Cuenta de clips: Fans de Mr Stiven Clips.
+- **Título sugerido:** 8:30 PM H01
+- **Texto en pantalla:** 8:30 PM H01
+- **Descripción:** Fragmento relacionado con Cuenta de clips: Fans de Mr Stiven Clips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=B7jXhkUh4nQ
+
+### LES TOCO BAÑO FZ2.0/RM85 | ¡PRIMER VIDEO!™
+- **Gancho A:** ¿Ya habías visto este momento de JuanDa? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de JuanDa.
+- **Título sugerido:** LES TOCO BAÑO FZ2.0/RM85 | ¡PRIMER VIDEO!™
+- **Texto en pantalla:** LES TOCO BAÑO FZ2.0/RM85 | ¡PRIMER VIDEO!™
+- **Descripción:** Fragmento relacionado con JuanDa. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
+- **Fuente original:** https://www.youtube.com/watch?v=d9pPlYlwyNg
 
 ## Noticias y contexto
 
-- **[Creadores] Westcol se suma a la celebración de Navidad con una iniciativa para niños en Medellín - Noticias RCN** — 13/12/2026 07:20 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXFxaDBZUGpmN2NxTEk3ZmZsdEtERERsd1Y0NjZseVdIQUM4R2thMEIzM09COHFYdlhDNzZLS3EzSzg1RWNQSXJqQ0NxanE0MEJxWWFwV3pCOVFWNmk4YURycFVnVi10TVpESVpXNU1qaVhPOGZqRlVEYWhYTlpMUUJ0bGx5eHpsekdvTXJZUXfSAZABQVVfeXFMTmtYWXRmeFNES2JoaC1SNFMwYU5NajM2bVNiUnZkOUhqUkZleGJBTW1hWkZJWjZ6SkdTUVlzLXFHRGpRMnJzYUVZazV4RFd4SU11NnVzNXZCSkFoTjU2VWhUZUNLanVmYko0aWo4dkhOWkRPZWl4Rm90aHFHZm9neUl5Vzhndjg2ajJvS2VCSG1S?oc=5)
-- **[Creadores] Yeferson Cossio sorprende al revelar que será papá en 2027 - La Kalle** — 13/12/2026 03:14 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGVpdkhhOEc4all2cldmS2ZQb2EzbGloUE9OMFJ0R2RMVjJTTERDdXdZNXAwNmt5aUp6UnEwd0lydGdORFBfaEQ1czRsM29Iclo5MHVvYXlOLTA0czdEMHJWZlVFMXZMRVhVZFVmT2JPQUtqYkIxLXEzSndCQWk5T0UyOXo2alowU1FGS19fMUN5a2RZaXFnQTdyaExNa1NLWDhTUm12cFF1ODJTQnBwTlhob043TWFYemxYOFpZck1kclRHVzQ40gHHAUFVX3lxTE1EZWl2SGE4RzhqWXZyV2ZLZlBvYTNsaWhQT04wUnRHZExWMlNMREN1d1k1cDA2a3lpSnpScTB3SXJ0Z05EUF9oRDVzNGwzb0hyWjkwdW9heU4tMDRzN0QwclZmVUUxdkxFWFVkVWZPYk9BS2piQjEtcTNKd0JBaTlPRTI5ejZqWjBTUUZLX18xQ3lrZFlpcWdBN3JoTE1rU0tYOFNSbXZwUXU4MlNCcHBOWGhvTjdNYVh6bFg4WllyTWRyVEdXNDg?oc=5)
-- **[Creadores] Westcol recordó la tragedia familiar que lo marcó: "Ese fue mi trauma, no estuve con él" - Noticias RCN** — 12/12/2026 09:48 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiywFBVV95cUxNMDdVOEVrWHlIOV9VWEhZbEZxRm9XR3Q4N3FQcnZqRE1UZnphQmZqSEd5dDNRLVpPMmlIVjR3RmxOZXAtbVAxVnVlT2E5cXdvZ3NSNzBLbDRhR2daSnEyTnpTZFBmZWJsby1DNV9DSU02eFhDRlFVcDl4Y3FWc0VrWTZXRGJoQzE0SXFWcE8zZmhRaEpxN1BZN2RJQVE4RGtxV2lac2drTHVWUnI1OHVLUzVvendJZUItUDhqclRKMENQYXlmVl9kdUVOd9IBywFBVV95cUxNMDdVOEVrWHlIOV9VWEhZbEZxRm9XR3Q4N3FQcnZqRE1UZnphQmZqSEd5dDNRLVpPMmlIVjR3RmxOZXAtbVAxVnVlT2E5cXdvZ3NSNzBLbDRhR2daSnEyTnpTZFBmZWJsby1DNV9DSU02eFhDRlFVcDl4Y3FWc0VrWTZXRGJoQzE0SXFWcE8zZmhRaEpxN1BZN2RJQVE4RGtxV2lac2drTHVWUnI1OHVLUzVvendJZUItUDhqclRKMENQYXlmVl9kdUVOdw?oc=5)
-- **[Creadores] Yeferson Cossio sorprendió al revelar que quiere convertirse en padre en 2027 - HSB Noticias** — 12/12/2026 12:48 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDNyYW1rM3dwcTc1QlVlSUhJd2Vod1hpcG0tdmhPOE1ZXzV5aEhwckJGUFZkT2RNUHV3YjJYQ2Rzd2lLbG5wV2s5aW1EaFlaT3lCMXl1dGF3bUdIUWJ1anNUeGo2TWszak0tYk9QYnQ3ODJwUno5anEtRE1vVFBsaWptSWxXQ2FleFZuTWRQQnV3QmZfY20zaXBQSVdUek9QdWV0MDBYUWxSTl9oUnVr?oc=5)
+- **[Creadores] Westcol paralizó el centro comercial Santafé de Medellín con la entrega de regalos navideños a niños | El Colombiano - El Colombiano** — 14/12/2026 06:01 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMimAFBVV95cUxNd2UyWlJwYTJNMHJaejc3cFBKeDNrS3B1N25BS3ZPTmZmb0xUNUdLYThwbU9oUG9wNzZpdUtGZnJVcmhick5kQ3JOMmNyamVzNV9SV0F3QjBkYnliT21KTURDd1BGSVY0NEJqbWRaSG0tbG03NkpNX0dYRFczZ1Yydl9IcG9ldnZoX3dhd1M4QXRiTGZVM3d5WdIBngFBVV95cUxNaFNxQnZwMC1hNTQ3ZkFYd0xCQnRZYlZheG9UVUlCNGNHQW9lUE0xZlNOemFiSkZjaDFxYXZpWFhLVGVaRTZaVmFvYnFYTDVDSmxGV1hXUk81bHF5ZHlEcFNpZnNLUzktSkx3UTVRbUhNWHNnMnBiMG9mcG1GUk1CMWxyQWU3YWRvZFk3NG5jUkM5MlloT3ZhaUNvVklCdw?oc=5)
+- **[Creadores] ¡Se estrelló con un vidrio! Yeferson Cossio contó cómo quedó su rostro tras el accidente - Minuto30** — 14/12/2026 04:04 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbXJIVVdSMkpaY3ZwZDUxME1lUExVX2xfUXVRWVI2S0lUT0NQSUR1OXpuRXp6ZldMc25xYWk2a0VFaU1aUHJlTElhVVo5Y3VVc2h3alNsRG1iaXQtbEdRVHlKdy01empWeE4wLUlPT0w2d3AxVHg5QTI3NnFkR2dzOWQ5b2s4T3pvd0pVQi1PdGtKajNGTmtBVzVsTllBS09ZTU9WSGhwVDlYZ1A5djNxQ0NHOHBaenNKb0tF?oc=5)
+- **[Creadores] Westcol recuerda la muerte de su hermano de cuatro meses y confiesa el trauma que le dejó: “No estuve con él” - AS Colombia** — 14/12/2026 03:49 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMFVQY2toUkotOU1uNWJPTFlGR1JzVmlfaTdGMUFhWmtHcWlJci1oRm5Ra1VETG9iNmo4djMxRFF5c3RwNUl3LUFuT2RybkdPWGEydm5DU1gzcjFXT3hpclRoM3VqcVVLVE05dkdsSDF6UkpzSlplZFNwZHhmN1RjNnBHdU9tc01fVDB2Q2ttYmhZSy1zY1MyVHF3TE5PZ0hLMlNyUkN4MTl1MWlOSzVPT0w5SzFBTXdTWVpNcFNobVZueWZJRnRZZkZDYXNMTDA2aTBRY1N5Nmx0MUVFNFVGMDJmNEYxQdIB-gFBVV95cUxPdVc5SlkwNTg3YW83a2FXd2t5R0tIZzBOQ3BGd1hCUEhwcFlFbVlnektpcjBNU2xKZmlPRjdTNi1jOS03NG9SSGszejFfY0M1cERVMnNnaDFHcVRnZnNPT3RtNmtXOGQzVThXSjFGV1pqMTcxZnN6ZzdIQ3JPYmVrRFR6S3FybWF0N0JtNEE5MmxtcVZxRk9NdEhsYjFmV0RfMzdVcWZyaG1uTzNjZEQ2bUJkVzFWQzdwRnlRNDNXS2ZEOW1MQmE4akNTRjlMLVhnY0ZRcFBWYVJ1R2Y0TTUwQ3dvUWRJYzhPYTBFNUh0NGtGNGl5eW02bGZR?oc=5)
+- **[Creadores] ⁠¿Yeferson Cossio quiere ser papá? El influencer anunció que alquilaría un vientre en 2027 - Candela** — 14/12/2026 12:10 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmtoMERUNHlxY0d4ZVB4NnNTVUU0UERRcUlZbVpFUk5ycHg2RURSRThpdlJZSHZZalUwVGJvTWRHb2VQcEpvX3JIRXdNenhObXQ2MzBPREhWSWNkbTNvdWtxWjZsR0JsZVVLVzlFWDJpZEtTZXBqcFQ1LV9rX0xtSEpjMlBjQQ?oc=5)
+- **[Creadores] Yina Calderón nos presenta al creador de sus excéntricos vestuarios - Telemundo** — 14/12/2026 02:06 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ2VCUWZKVDc0Q2ZPWGtvdEdJNmNubFZ6bEd5RjFzX3ppYXlPeXNwamg3ekg0MHZraTB5ZmNyQ20tNTlmMVZEU0s4ak02Qm12eVFOdmxMenNZOWhmRWEyTVk0dU9EN29hMEEwVzdRUEJEeS1JVS1iZkx4cDZ1MGw4cHBNeGtKVWxUMEVkYkRTNlhkNVlKblJVR3ZnalVsRkwwaTFtWFJXUU9iWmk5WUpnR3F5SFhLXzFLQ1B5S0tqZFVMSXo5WkxVM1BaZVNSSVE?oc=5)
 
 ## Creadores principales vigilados
 
@@ -84,6 +124,8 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
+- **The Best Moments of the Idiots in Minecraft Murder Mystery** (candidata por revisar) — última detección: 2026-12-14
+  - https://www.youtube.com/watch?v=ihDhc8axamc
 - **Westcol y la Ganga salen de ruta en motos y la aventura se complica** (candidata por revisar) — última detección: 2026-12-06
   - https://www.youtube.com/watch?v=V_GOgDhBhgc
 - **Slowly Turning a Streamers Base into DIRT Until he Notices** (candidata por revisar) — última detección: 2026-12-05
@@ -144,8 +186,6 @@ Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferi
 - **DEDsafio Minecraft** (confirmada) — última detección: 2026-11-06
   - https://www.youtube.com/watch?v=IvoLyxkvmnI
   - https://www.youtube.com/watch?v=2sENM6P_JDE
-- **TheBurntPeanut Hosted a Minecraft Event for 20 Streamers The Peanut Games** (candidata por revisar) — última detección: 2026-11-04
-  - https://www.youtube.com/watch?v=vGZAtR3R8QQ
 
 ## Busquedas de emergentes
 
