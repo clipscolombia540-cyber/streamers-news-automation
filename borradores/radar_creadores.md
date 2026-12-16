@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 16/12/2026 10:12 AM (hora de Colombia)
+Actualizado: 16/12/2026 05:57 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 2.
-Noticias recientes: 8.
-Distribución por categoría: Clip de terceros: 2.
+Clips incluidos: 4.
+Noticias recientes: 7.
+Distribución por categoría: Clip de terceros: 4.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -15,17 +15,37 @@ Distribución por categoría: Clip de terceros: 2.
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos Minecraft
 - Canal que publico: Aquiso Clips
-- Publicado: 15/12/2026 07:00 PM
+- Publicado: 14/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 17.200
+- Vistas reportadas por YouTube: 19.504
 - Puntaje heurístico de interés: 5
 - Enlace directo: https://www.youtube.com/watch?v=ihDhc8axamc
+
+### ¡Dale, Chanty, enséñale! 😂 El reto de la fruta en la granja del Borrego | NAVIGANG Día 12
+- Categoria: Clip de terceros
+- Creador/canal detectado: Chanty
+- Canal que publico: La Ganga Fans
+- Publicado: 16/12/2026 05:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 1
+- Puntaje heurístico de interés: 1
+- Enlace directo: https://www.youtube.com/watch?v=TJ1spB4C4-Y
+
+### FUIMOS HACER SNOWBOARD POR PRIMERA VEZ Y NO CREERAS LO QUE PASO CON JELTY Y SOYPAN | Lonche
+- Categoria: Clip de terceros
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: La Lonchiza
+- Publicado: 16/12/2026 05:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 66
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=DtL1HEibDxQ
 
 ### «¡Falto yo!» 😂 Leandro La Sapa se casa con dos novias | NAVIGANG Día 11
 - Categoria: Clip de terceros
 - Creador/canal detectado: La Sapa
 - Canal que publico: La Ganga Fans
-- Publicado: 15/12/2026 07:00 PM
+- Publicado: 14/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
 - Vistas reportadas por YouTube: 6
 - Puntaje heurístico de interés: 0
@@ -45,6 +65,26 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=ihDhc8axamc
 
+### ¡Dale, Chanty, enséñale! 😂 El reto de la fruta en la granja del Borrego | NAVIGANG Día 12
+- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Chanty.
+- **Título sugerido:** ¡Dale, Chanty, enséñale! 😂 El reto de la fruta en la granja del Borrego | NAVIGANG Día 12
+- **Texto en pantalla:** ¡Dale, Chanty, enséñale! 😂 El reto de la fruta en la granja del Borreg
+- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=TJ1spB4C4-Y
+
+### FUIMOS HACER SNOWBOARD POR PRIMERA VEZ Y NO CREERAS LO QUE PASO CON JELTY Y SOYPAN | Lonche
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** FUIMOS HACER SNOWBOARD POR PRIMERA VEZ Y NO CREERAS LO QUE PASO CON JELTY Y SOYPAN | Lonche
+- **Texto en pantalla:** FUIMOS HACER SNOWBOARD POR PRIMERA VEZ Y NO CREERAS LO QUE PASO CON JE
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=DtL1HEibDxQ
+
 ### «¡Falto yo!» 😂 Leandro La Sapa se casa con dos novias | NAVIGANG Día 11
 - **Gancho A:** ¿Ya habías visto este momento de La Sapa? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -57,14 +97,13 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 ## Noticias y contexto
 
+- **[Creadores] Westcol y KOAJ sorprenden en Medellín con entregas de regalos navideños - portalgeek.co** — 16/12/2026 02:55 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtamhuT2JJNy1VVlhudDZ2QlBGb3RKNGlZQUlFOFpjdERoUHFFdm5WWUU4M3hjMk9YWHZFQTVsUkN2dWNNYW05a1VFQi1PTkppV19ORWV3NGE?oc=5)
+- **[Creadores] ¿Sebastián Villalobos y Pautips vivieron juntos? Esto dijo la influencer - Minuto60** — 16/12/2026 11:42 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUTVrdUZXNGR2YjgxYjdXTWgtMjQyRlg4YTQyUTlvYkx5LThpMUhZUzVUelVhYjRRMGpWS0RTSUxKVHlweWlybExxMVZMRzJOU21oNlYzOG94bm9SZDAzOGVVeEk4WmJ6czNPVUcyWDRGNDNCR3MwbjdRdXgzUVRMcXFmSkl5VEdYS3BHN1B4V0NYZWJBZjlyNkZSWlVRSEtjRi1UbGhVekVKaUVwWDEwVFJaZEdKcEV1NzBWSw?oc=5)
+- **[Creadores] ¿Quién es Felipe Zuluaga, el exnovio de Pautips? Esto se sabe sobre su vida actual - Besame.fm** — 16/12/2026 10:01 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiugFBVV95cUxOUjN5MGFJOHFwemQtQmk3NVNCRi1BV2M1azF4OVlPQ21WVEJlQk90M3JHS21IdER0QW1GcjlvcXozc1VzNzMyQWhHTVU3VXJlVlI5OXFzQ3E2REZkMXk3YnNTUVk0eTZCNENNUGkyb3dudTBIcHUzamdndDNmVi1SQmExRUwyeE9hUllGMUppSEhuMXVUV3kwbVROQTRGeUE3NkRSQWtQWno3LXk4dUxBcVVUM3otXzVyNkHSAb8BQVVfeXFMT3pLS1lMeXE4Um95YlpBSEV5N29XYWRsLUJoVG9qR21VUWlEMXJQZUN5TzVqWW9HVjJBZkNzdjJ2N2JsbWxfeWxRUzE1MklZdzVjaW1SNllIZGNIaHRQdTc2UGhuNFRDTmxBYjR3bG1BaGF6Z3R1aU12TXVVSFJvTkx5TGZFVmgwbTlnaW1USlpNX3BYRUx6TUpQS1ZyNkQtVWx0NDVxYThCcHdxNGphWi1hWlp2S3VFYmdqTGxGVDQ?oc=5)
 - **[Creadores] Aida Victoria Merlano reveló qué es lo que más la enamora de Escro en su faceta junto a su hijo: “Él es espectacular” - Infobae** — 16/12/2026 09:52 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZWZMdXJXREJUUlM2SFltTWpUc3BnZnJQSnJ4SnVva05rM2h0b3g1dFItTlpDdEcyaU44X0ZxUDNxb0MyTXNjQnpOWUVSWXhDcWxDMzhiUm83aFQzM3V6cjdMb3U3WElmT2xoWVR4NWhBekVPSWwyQ3VKT3lRSHJsQ0FzQzloZUZ6REc1YmVvd3B0MC01SXN6cERaeUVIQjZ4Rm1nU0V5TzMxZjZfMlplU3I1bTQ5OGpLcWd5WUNMQUFub005OFdQUXBPLWlSVVRPdm9CbF9uOENzRkVQQ3hETEFNN2o5TEtNTVZwWlcxaUHSAYsCQVVfeXFMUDR3S3VvR2pnYXB5UkVKQUNzcmluQnlyellxamJDUVdSMXFRNFdVNHdTYTAtWHRNUDBvcVdlb05TNXNiWlJxV2FFRVFiQktmZ19jVlNxNEZUQ09ZWmI1Q2tQU21KLWpIQnY0U21vQldFZDBWTDZkbDZYYk5IaVNfMVhMeHd0OG9yamVLc1NsVHhqb2xVVjRWS1ktTnNSVGVwaUhncUpwcUNhcjJWWDhMZ3NkbWExdmRZZGJPcXAyNVZhcTd4RFdhUzdyTzQzenR6N0Z0dklVTUdnaDR0MzFwUXRDOEVnMUdFMmsxcXZYU2Nrei1tWGlYLTUxekxJZFpQZFhkcld1aFloQmE0?oc=5)
-- **[Creadores] Emiro Navarro, Robert Farah y Pautips dedicaron unas emotivas palabras en sus redes sociales al creador de contenido, donde recordaron los aprendizajes, las recetas y el vínculo que construyeron durante la competencia - Facebook** — 16/12/2026 08:50 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQmtvalk5RFRDWHloalVwT1ctVUI2T0RHMzIxdEF3dV9rOVF3VEVXVWRjYnVualZBeUxFT1FJVTdRdGUyRWdXZmZDTldxd0k1RDQyNG1uWWZqM0E4SGFRMVhYYXRlR3dXQXB2dGNfXzhXZTVpWE1yNWVsLXlLUTcyZGt6NmoyQUFOc1VXeU85cUl5NmNsdm9aUlpuQkFxUTRfNEFheGFHTjhmX3FCY2MtcEEzcTVXLVgzVlhIeTJzYnhaSHhzdUo2Q3lFZnctQklNMVBQRmJ4NWVta1ZXYUhF?oc=5)
-- **[Creadores] El esposo de Pautips contó el secreto detrás de la polémica reacción de la famosa al verlo en ‘MasterChef Celebrity’: “Estábamos nerviosos” - Infobae** — 15/12/2026 09:34 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTDlPdzFpNVRVR2xuZWJ6UXJnam5YeEdJeTR1N2RJUXBBZFhPNVFhUkpid0t2Q1JzMnJGUmIwU1BJZldQNm1rQ3Z2MDN5U09IYU9MQ1JsWFpVRFd6ODFaX0xkOG9zdlc3Y0NiYS1rVlVmRXFCb2RPazFJbjFGWGo3WFNJNlNmUHhEeTFxLTFhcTZERm16ZmVnSERoc0FTd1RfV3ZOeGRTSDFJZGtIRkdiSmtveC0tYjFEaHZDajdvRWtOWG16TFRVdGtWOFE1QmVGeldKUEg4YUVTRlB1bXgxV1pHR2ZwZ2FsTFQ2SDB4aUxBRjNtMDMyRi1uOWk0Um8xdzlfbUcwWkE2ZU3SAaYCQVVfeXFMT1NiZEdOa09JbUFXSFYwbEZUb2l1ZUJnMVVnejI1R3FUSnJmeHRyU2h6cWdVVHBOTjRKY1ZPa19xcXUwa0NUd2NsdWEycWlNcGFSZGlZb2xWbGxfYVdiRE9FLTQ1eVlqWkxEcnJNczdYOTdwZzBJbTI1b1hiUDZqTjNXeGliR1ZHQ0FPWGVPQlhLVkVhaF9WWjN5Mi1vNUNxMVJwbTJOM0hsRTBwMGs1OFdya1p1aU40UlV0eFhRaEQ4dzRONVFFWDRMTmZJLVBqTFo4WTVYckRUY1ZEa044VU1JcjRpNnd4RnVjM2dVUjM0QlRsdGpqYjRjQTEwdVBOYS1IeGQwSWJQdGtBLTJTSEpZM28wMlNiR1JhcTBpWm9tMno5ZHpn?oc=5)
 - **[Creadores] ¿Yeferson Cossio será papá?: estas fueron las sorprendentes declaraciones del famoso - Noticias RCN** — 15/12/2026 07:05 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQTdKa3p0T19walBNa2ItTUdVSTdhNWlUeGFMc19aVjBXVFU2WHpqMktwX0wwU3hYMC1PX1g0RXREazdKZG9MUlVlNGc4OWpVYlJnVlV2MlNySG1KV1IteF9zQ3RBTnducklrREt5eUlXLUdtQlhqSVE3LUhieUNRYVNaTlNuMTh3S3RqdWNDYmYxZUYtQWhwV3RXYVNHZXBJUHlyYmNySG3SAagBQVVfeXFMT2d6R3RoUkF1ZXpzd0w0dmIyV0Q1dnZZZDJlQ0FQU3V3cjJFUnRyanp3WmFjNm11NFh2ejhZMzlJMTBRd3RrNWFtLUFGNzVHM0hLY0JMQUJOUzl1akNqZWpMazRoNm1IWk5pUzdqOG4tZVJTZ0tFSGJqU3dfamFwVGliM2d4bm51cmFWOEkwZUljd1FJbVFDdkhvUXFad1MwSndZdFNFbEVN?oc=5)
+- **[Creadores] Westcol se suma a la celebración de Navidad con una iniciativa para niños en Medellín - Noticias RCN** — 15/12/2026 06:59 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXFxaDBZUGpmN2NxTEk3ZmZsdEtERERsd1Y0NjZseVdIQUM4R2thMEIzM09COHFYdlhDNzZLS3EzSzg1RWNQSXJqQ0NxanE0MEJxWWFwV3pCOVFWNmk4YURycFVnVi10TVpESVpXNU1qaVhPOGZqRlVEYWhYTlpMUUJ0bGx5eHpsekdvTXJZUXfSAZABQVVfeXFMTmtYWXRmeFNES2JoaC1SNFMwYU5NajM2bVNiUnZkOUhqUkZleGJBTW1hWkZJWjZ6SkdTUVlzLXFHRGpRMnJzYUVZazV4RFd4SU11NnVzNXZCSkFoTjU2VWhUZUNLanVmYko0aWo4dkhOWkRPZWl4Rm90aHFHZm9neUl5Vzhndjg2ajJvS2VCSG1S?oc=5)
 - **[Creadores] Yeferson Cossio se rompió la nariz tras chocar con un vidrio - Eluniversal.com.co** — 15/12/2026 11:34 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMnphWFNFMVE0eVRXRUpZWnMtX2hpT1lrYjktZFI5aGZtdEhnb29SdnYxR1J1WjRDZy1kQWJrSFMzUWh3UmFOMUtvTm1nS3FHWnJJWGpOUE1GcGRjU3VuenR3V0lLd0JTcndTdFNXeVNLekpoUmVoNDBMZEZCT3NpNlZEbmJPcmtSbnhIY0owTWcwYm9teEpoeFZYcWVYT3MyN3EzSjllTEZuUGtxWnVqRFU3MA?oc=5)
-- **[Creadores] Westcol se suma a la celebración de Navidad con una iniciativa para niños en Medellín - Diario del Cauca** — 15/12/2026 10:23 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMixwFBVV95cUxQYmN5Y254MTVCSUJ4YkRsRjBpcml0M2FMZk5vak53SVFBdlJsOEdoV1h2WTl1dU92RncxOVZSVDUxam5yRWI1NHdEck5adVRGdjNobXFtNXhiZGtDcFhaOGRteDJlbkRLbmV1bkdjSnE0cEdGenZNMWtnem1PMGJlRmZiWlFidV9PemJuWWxJd2w0TVRyMm0zbTl2VmhmVXE0SUV3N3FNY3dlcU5kVkg1VkxNZU9CRVhEZUhWdllUNjU3aHo3LTBr?oc=5)
-- **[Creadores] Westcol paralizó el centro comercial Santafé de Medellín con la entrega de regalos navideños a niños | El Colombiano - El Colombiano** — 14/12/2026 06:34 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMimAFBVV95cUxNd2UyWlJwYTJNMHJaejc3cFBKeDNrS3B1N25BS3ZPTmZmb0xUNUdLYThwbU9oUG9wNzZpdUtGZnJVcmhick5kQ3JOMmNyamVzNV9SV0F3QjBkYnliT21KTURDd1BGSVY0NEJqbWRaSG0tbG03NkpNX0dYRFczZ1Yydl9IcG9ldnZoX3dhd1M4QXRiTGZVM3d5WdIBngFBVV95cUxNaFNxQnZwMC1hNTQ3ZkFYd0xCQnRZYlZheG9UVUlCNGNHQW9lUE0xZlNOemFiSkZjaDFxYXZpWFhLVGVaRTZaVmFvYnFYTDVDSmxGV1hXUk81bHF5ZHlEcFNpZnNLUzktSkx3UTVRbUhNWHNnMnBiMG9mcG1GUk1CMWxyQWU3YWRvZFk3NG5jUkM5MlloT3ZhaUNvVklCdw?oc=5)
-- **[Creadores] Yina Calderón nos presenta al creador de sus excéntricos vestuarios - Yahoo en Español Vida y Estilo** — 14/12/2026 11:20 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVcxUTBneDRTN19yVkJwNlNER0o2SXExQ3FWYmFTZUZualpPRkF0bXkwbDhqcDF1eTE1WllzaUdNU2V5LWExdktXbXVSTmgzM3dwTzJ3YjU5d3p1TUtCUVFfaHJqeHU2aGEwdUs4dGJZa0hHMm90dm5MNVhjdkVoNW5xZmRxNUNKd29rT1hZX0dmN3djUEkwUWxZNURaemw1dURqOENR?oc=5)
 
 ## Creadores principales vigilados
 
