@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 15/12/2026 09:05 PM (hora de Colombia)
+Actualizado: 16/12/2026 10:12 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 7.
-Noticias recientes: 6.
-Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 3.
+Clips incluidos: 2.
+Noticias recientes: 8.
+Distribución por categoría: Clip de terceros: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -15,72 +15,21 @@ Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 3.
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos Minecraft
 - Canal que publico: Aquiso Clips
-- Publicado: 14/12/2026 07:00 PM
+- Publicado: 15/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 14.251
+- Vistas reportadas por YouTube: 17.200
 - Puntaje heurístico de interés: 5
 - Enlace directo: https://www.youtube.com/watch?v=ihDhc8axamc
-
-### 😡I PAID 5 THOUSAND DIAMONDS FOR THIS DAMN SKIN😂 AND IT'S USELESS #ff #freefire #funny #mrstiven
-- Categoria: Clip de terceros
-- Creador/canal detectado: MrStivenTC
-- Canal que publico: INMORTAL FF
-- Publicado: 15/12/2026 12:00 AM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 13.691
-- Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=WzhwAJNi9VI
-
-### #westcol #westcolclips #kick #ganga #laganga
-- Categoria: Clip de terceros
-- Creador/canal detectado: Westcol
-- Canal que publico: Ganga Shorts
-- Publicado: 15/12/2026 08:44 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=jBld-Vgs5eM
 
 ### «¡Falto yo!» 😂 Leandro La Sapa se casa con dos novias | NAVIGANG Día 11
 - Categoria: Clip de terceros
 - Creador/canal detectado: La Sapa
 - Canal que publico: La Ganga Fans
-- Publicado: 14/12/2026 07:00 PM
+- Publicado: 15/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
 - Vistas reportadas por YouTube: 6
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=HFD55JK6erM
-
-### 11:30 am H02
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Fans de Mr Stiven Clips
-- Canal que publico: Fans de Mr Stiven Clips
-- Publicado: 15/12/2026 12:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 2.809
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=vS0mnwTWMX4
-
-### Un Día Siendo Granjeros | Westcol Navigang
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: LuClips
-- Creador relacionado en el título: Westcol
-- Canal que publico: LuClips
-- Publicado: 15/12/2026 08:55 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=NWmPfR1CEWk
-
-### 8:30 PM H05
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Fans de Mr Stiven Clips
-- Canal que publico: Fans de Mr Stiven Clips
-- Publicado: 15/12/2026 08:31 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 25
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=V2x5YkEVli4
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
@@ -96,26 +45,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=ihDhc8axamc
 
-### 😡I PAID 5 THOUSAND DIAMONDS FOR THIS DAMN SKIN😂 AND IT'S USELESS #ff #freefire #funny #mrstiven
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** 😡I PAID 5 THOUSAND DIAMONDS FOR THIS DAMN SKIN😂 AND IT'S USELESS #ff #freefire #funny #mrstiven
-- **Texto en pantalla:** 😡I PAID 5 THOUSAND DIAMONDS FOR THIS DAMN SKIN😂 AND IT'S USELESS #ff #
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=WzhwAJNi9VI
-
-### #westcol #westcolclips #kick #ganga #laganga
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** #westcol #westcolclips #kick #ganga #laganga
-- **Texto en pantalla:** #westcol #westcolclips #kick #ganga #laganga
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=jBld-Vgs5eM
-
 ### «¡Falto yo!» 😂 Leandro La Sapa se casa con dos novias | NAVIGANG Día 11
 - **Gancho A:** ¿Ya habías visto este momento de La Sapa? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -126,44 +55,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=HFD55JK6erM
 
-### 11:30 am H02
-- **Gancho A:** ¿Ya habías visto este momento de Cuenta de clips: Fans de Mr Stiven Clips? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Cuenta de clips: Fans de Mr Stiven Clips.
-- **Título sugerido:** 11:30 am H02
-- **Texto en pantalla:** 11:30 am H02
-- **Descripción:** Fragmento relacionado con Cuenta de clips: Fans de Mr Stiven Clips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=vS0mnwTWMX4
-
-### Un Día Siendo Granjeros | Westcol Navigang
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** Un Día Siendo Granjeros | Westcol Navigang
-- **Texto en pantalla:** Un Día Siendo Granjeros | Westcol Navigang
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=NWmPfR1CEWk
-
-### 8:30 PM H05
-- **Gancho A:** ¿Ya habías visto este momento de Cuenta de clips: Fans de Mr Stiven Clips? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Cuenta de clips: Fans de Mr Stiven Clips.
-- **Título sugerido:** 8:30 PM H05
-- **Texto en pantalla:** 8:30 PM H05
-- **Descripción:** Fragmento relacionado con Cuenta de clips: Fans de Mr Stiven Clips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=V2x5YkEVli4
-
 ## Noticias y contexto
 
+- **[Creadores] Aida Victoria Merlano reveló qué es lo que más la enamora de Escro en su faceta junto a su hijo: “Él es espectacular” - Infobae** — 16/12/2026 09:52 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZWZMdXJXREJUUlM2SFltTWpUc3BnZnJQSnJ4SnVva05rM2h0b3g1dFItTlpDdEcyaU44X0ZxUDNxb0MyTXNjQnpOWUVSWXhDcWxDMzhiUm83aFQzM3V6cjdMb3U3WElmT2xoWVR4NWhBekVPSWwyQ3VKT3lRSHJsQ0FzQzloZUZ6REc1YmVvd3B0MC01SXN6cERaeUVIQjZ4Rm1nU0V5TzMxZjZfMlplU3I1bTQ5OGpLcWd5WUNMQUFub005OFdQUXBPLWlSVVRPdm9CbF9uOENzRkVQQ3hETEFNN2o5TEtNTVZwWlcxaUHSAYsCQVVfeXFMUDR3S3VvR2pnYXB5UkVKQUNzcmluQnlyellxamJDUVdSMXFRNFdVNHdTYTAtWHRNUDBvcVdlb05TNXNiWlJxV2FFRVFiQktmZ19jVlNxNEZUQ09ZWmI1Q2tQU21KLWpIQnY0U21vQldFZDBWTDZkbDZYYk5IaVNfMVhMeHd0OG9yamVLc1NsVHhqb2xVVjRWS1ktTnNSVGVwaUhncUpwcUNhcjJWWDhMZ3NkbWExdmRZZGJPcXAyNVZhcTd4RFdhUzdyTzQzenR6N0Z0dklVTUdnaDR0MzFwUXRDOEVnMUdFMmsxcXZYU2Nrei1tWGlYLTUxekxJZFpQZFhkcld1aFloQmE0?oc=5)
+- **[Creadores] Emiro Navarro, Robert Farah y Pautips dedicaron unas emotivas palabras en sus redes sociales al creador de contenido, donde recordaron los aprendizajes, las recetas y el vínculo que construyeron durante la competencia - Facebook** — 16/12/2026 08:50 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQmtvalk5RFRDWHloalVwT1ctVUI2T0RHMzIxdEF3dV9rOVF3VEVXVWRjYnVualZBeUxFT1FJVTdRdGUyRWdXZmZDTldxd0k1RDQyNG1uWWZqM0E4SGFRMVhYYXRlR3dXQXB2dGNfXzhXZTVpWE1yNWVsLXlLUTcyZGt6NmoyQUFOc1VXeU85cUl5NmNsdm9aUlpuQkFxUTRfNEFheGFHTjhmX3FCY2MtcEEzcTVXLVgzVlhIeTJzYnhaSHhzdUo2Q3lFZnctQklNMVBQRmJ4NWVta1ZXYUhF?oc=5)
+- **[Creadores] El esposo de Pautips contó el secreto detrás de la polémica reacción de la famosa al verlo en ‘MasterChef Celebrity’: “Estábamos nerviosos” - Infobae** — 15/12/2026 09:34 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTDlPdzFpNVRVR2xuZWJ6UXJnam5YeEdJeTR1N2RJUXBBZFhPNVFhUkpid0t2Q1JzMnJGUmIwU1BJZldQNm1rQ3Z2MDN5U09IYU9MQ1JsWFpVRFd6ODFaX0xkOG9zdlc3Y0NiYS1rVlVmRXFCb2RPazFJbjFGWGo3WFNJNlNmUHhEeTFxLTFhcTZERm16ZmVnSERoc0FTd1RfV3ZOeGRTSDFJZGtIRkdiSmtveC0tYjFEaHZDajdvRWtOWG16TFRVdGtWOFE1QmVGeldKUEg4YUVTRlB1bXgxV1pHR2ZwZ2FsTFQ2SDB4aUxBRjNtMDMyRi1uOWk0Um8xdzlfbUcwWkE2ZU3SAaYCQVVfeXFMT1NiZEdOa09JbUFXSFYwbEZUb2l1ZUJnMVVnejI1R3FUSnJmeHRyU2h6cWdVVHBOTjRKY1ZPa19xcXUwa0NUd2NsdWEycWlNcGFSZGlZb2xWbGxfYVdiRE9FLTQ1eVlqWkxEcnJNczdYOTdwZzBJbTI1b1hiUDZqTjNXeGliR1ZHQ0FPWGVPQlhLVkVhaF9WWjN5Mi1vNUNxMVJwbTJOM0hsRTBwMGs1OFdya1p1aU40UlV0eFhRaEQ4dzRONVFFWDRMTmZJLVBqTFo4WTVYckRUY1ZEa044VU1JcjRpNnd4RnVjM2dVUjM0QlRsdGpqYjRjQTEwdVBOYS1IeGQwSWJQdGtBLTJTSEpZM28wMlNiR1JhcTBpWm9tMno5ZHpn?oc=5)
 - **[Creadores] ¿Yeferson Cossio será papá?: estas fueron las sorprendentes declaraciones del famoso - Noticias RCN** — 15/12/2026 07:05 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQTdKa3p0T19walBNa2ItTUdVSTdhNWlUeGFMc19aVjBXVFU2WHpqMktwX0wwU3hYMC1PX1g0RXREazdKZG9MUlVlNGc4OWpVYlJnVlV2MlNySG1KV1IteF9zQ3RBTnducklrREt5eUlXLUdtQlhqSVE3LUhieUNRYVNaTlNuMTh3S3RqdWNDYmYxZUYtQWhwV3RXYVNHZXBJUHlyYmNySG3SAagBQVVfeXFMT2d6R3RoUkF1ZXpzd0w0dmIyV0Q1dnZZZDJlQ0FQU3V3cjJFUnRyanp3WmFjNm11NFh2ejhZMzlJMTBRd3RrNWFtLUFGNzVHM0hLY0JMQUJOUzl1akNqZWpMazRoNm1IWk5pUzdqOG4tZVJTZ0tFSGJqU3dfamFwVGliM2d4bm51cmFWOEkwZUljd1FJbVFDdkhvUXFad1MwSndZdFNFbEVN?oc=5)
 - **[Creadores] Yeferson Cossio se rompió la nariz tras chocar con un vidrio - Eluniversal.com.co** — 15/12/2026 11:34 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMnphWFNFMVE0eVRXRUpZWnMtX2hpT1lrYjktZFI5aGZtdEhnb29SdnYxR1J1WjRDZy1kQWJrSFMzUWh3UmFOMUtvTm1nS3FHWnJJWGpOUE1GcGRjU3VuenR3V0lLd0JTcndTdFNXeVNLekpoUmVoNDBMZEZCT3NpNlZEbmJPcmtSbnhIY0owTWcwYm9teEpoeFZYcWVYT3MyN3EzSjllTEZuUGtxWnVqRFU3MA?oc=5)
-- **[Creadores] Westcol se suma a la celebración de Navidad con una iniciativa para niños en Medellín - Diario del Cauca** — 15/12/2026 10:23 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa2drbUNJYVgzUnY0ZGoxVENjYnl3cWFTRldILWk3ejQ5aGV5aTZjWU0wQUxJcVdGbzE4TjRZU05yOGI4cE54S2FYbURvejJhRklXR3FpTllVZXdvU2FlbUgzQmJPRXVIS0RCUzRTcDlrbGtDSzFnYWNiMktYTFBjUWl3Z3FIRkNSMFdQeUZDd2x5eFpBV0M1c2FGT2NSSHdVS0MyRjF2UHhTc3BwZXp4N3kySGFUcVlvTnNQNnNpWGxldw?oc=5)
+- **[Creadores] Westcol se suma a la celebración de Navidad con una iniciativa para niños en Medellín - Diario del Cauca** — 15/12/2026 10:23 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMixwFBVV95cUxQYmN5Y254MTVCSUJ4YkRsRjBpcml0M2FMZk5vak53SVFBdlJsOEdoV1h2WTl1dU92RncxOVZSVDUxam5yRWI1NHdEck5adVRGdjNobXFtNXhiZGtDcFhaOGRteDJlbkRLbmV1bkdjSnE0cEdGenZNMWtnem1PMGJlRmZiWlFidV9PemJuWWxJd2w0TVRyMm0zbTl2VmhmVXE0SUV3N3FNY3dlcU5kVkg1VkxNZU9CRVhEZUhWdllUNjU3aHo3LTBr?oc=5)
 - **[Creadores] Westcol paralizó el centro comercial Santafé de Medellín con la entrega de regalos navideños a niños | El Colombiano - El Colombiano** — 14/12/2026 06:34 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMimAFBVV95cUxNd2UyWlJwYTJNMHJaejc3cFBKeDNrS3B1N25BS3ZPTmZmb0xUNUdLYThwbU9oUG9wNzZpdUtGZnJVcmhick5kQ3JOMmNyamVzNV9SV0F3QjBkYnliT21KTURDd1BGSVY0NEJqbWRaSG0tbG03NkpNX0dYRFczZ1Yydl9IcG9ldnZoX3dhd1M4QXRiTGZVM3d5WdIBngFBVV95cUxNaFNxQnZwMC1hNTQ3ZkFYd0xCQnRZYlZheG9UVUlCNGNHQW9lUE0xZlNOemFiSkZjaDFxYXZpWFhLVGVaRTZaVmFvYnFYTDVDSmxGV1hXUk81bHF5ZHlEcFNpZnNLUzktSkx3UTVRbUhNWHNnMnBiMG9mcG1GUk1CMWxyQWU3YWRvZFk3NG5jUkM5MlloT3ZhaUNvVklCdw?oc=5)
-- **[Creadores] Luisa Fernanda W mostró un video inédito de su nariz antes de la rinoplastia ante dudas sobre su belleza: “Me dan risa esas preguntas” - Infobae** — 14/12/2026 01:52 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMihwJBVV95cUxPdDdfRUExQnR0NGJCVVdLaXpzTEc0dWtHUzN4OFFIbjloTFN5cGNIbVhnRVphdzZFRDRldFZJMU9PTkVMZTZYdG9OV214dVdrX3haYkUwbVVURm9CSS14YVB2MzdWSzRBMmgwRExQcUdPZG1sYy0zcWFTQVE3cDA2YWZvZ3k3WmhJc2lYRkQ5V01DOUlLTUdjYlBaWlFkRHZvN0FHMzVhNE1Za19sRDhaNEdCZVBlWS1jaHJQMDl5c1NGRnFzTW9ZS2V0ZDJGMy1KTkNNQzhtNXoxX3R4YlE0OGhiM2ZCUUhCenAxU3lCM1UzT2pPdzQ1MHpTZGwtSEV2TnBiOF9SVdIBogJBVV95cUxQMkZhdkpNNFRGU0paY3lWN25CVFZxVTlCbGl2MUVYUjJSaTVWUlNDRzRNcW9LMURmekpvdGpYWDRoZC1vX2JOZWtQRENwdGNkZzRyXzYtRDl1cHdsNG5kRHdKWF9QR2Z3YnpXcWlIMXVhU1J0bWNVRkRJem5TeHNpMTl2ZTNVa0JxbVN5bWJXN0RuRlpseTVHamN1UmRhemQtNzJLRV9VVXp6cDEwclpiNllNd195R3lNTU4yT0lfSzhwQkwyaXpiMlFNY3hhTl9QZW0tSHhjQnVPWG5kbS1pZXVjMVd2WHJMZFQyZXI3MXhPbEtkUGZnem9aZVp3WUpnUjBfOTBfWHZfazJoYVpaZVNTREwwZGYxV1NHNERoSUYydw?oc=5)
-- **[Creadores] Yina Calderón nos presenta al creador de sus excéntricos vestuarios - Telemundo** — 14/12/2026 02:06 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ2VCUWZKVDc0Q2ZPWGtvdEdJNmNubFZ6bEd5RjFzX3ppYXlPeXNwamg3ekg0MHZraTB5ZmNyQ20tNTlmMVZEU0s4ak02Qm12eVFOdmxMenNZOWhmRWEyTVk0dU9EN29hMEEwVzdRUEJEeS1JVS1iZkx4cDZ1MGw4cHBNeGtKVWxUMEVkYkRTNlhkNVlKblJVR3ZnalVsRkwwaTFtWFJXUU9iWmk5WUpnR3F5SFhLXzFLQ1B5S0tqZFVMSXo5WkxVM1BaZVNSSVE?oc=5)
+- **[Creadores] Yina Calderón nos presenta al creador de sus excéntricos vestuarios - Yahoo en Español Vida y Estilo** — 14/12/2026 11:20 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVcxUTBneDRTN19yVkJwNlNER0o2SXExQ3FWYmFTZUZualpPRkF0bXkwbDhqcDF1eTE1WllzaUdNU2V5LWExdktXbXVSTmgzM3dwTzJ3YjU5d3p1TUtCUVFfaHJqeHU2aGEwdUs4dGJZa0hHMm90dm5MNVhjdkVoNW5xZmRxNUNKd29rT1hZX0dmN3djUEkwUWxZNURaemw1dURqOENR?oc=5)
 
 ## Creadores principales vigilados
 
@@ -185,7 +86,7 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
-- **The Best Moments of the Idiots in Minecraft Murder Mystery** (candidata por revisar) — última detección: 2026-12-15
+- **The Best Moments of the Idiots in Minecraft Murder Mystery** (candidata por revisar) — última detección: 2026-12-16
   - https://www.youtube.com/watch?v=ihDhc8axamc
 - **Westcol y la Ganga salen de ruta en motos y la aventura se complica** (candidata por revisar) — última detección: 2026-12-06
   - https://www.youtube.com/watch?v=V_GOgDhBhgc
