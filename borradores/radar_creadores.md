@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 17/12/2026 07:41 AM (hora de Colombia)
+Actualizado: 17/12/2026 01:53 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 8.
+Clips incluidos: 5.
 Noticias recientes: 7.
-Distribución por categoría: Clip de terceros: 6, Cuenta de clips: 2.
+Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -17,19 +17,19 @@ Distribución por categoría: Clip de terceros: 6, Cuenta de clips: 2.
 - Canal que publico: Aquiso Clips
 - Publicado: 15/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 21.030
+- Vistas reportadas por YouTube: 21.479
 - Puntaje heurístico de interés: 5
 - Enlace directo: https://www.youtube.com/watch?v=ihDhc8axamc
 
-### WESTCOL’S INFLUENCE is a PROBLEM | Shur Reacts
+### ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos EliteCraft 4
 - Categoria: Clip de terceros
-- Creador/canal detectado: Westcol
-- Canal que publico: Shur Reacciona
-- Publicado: 15/12/2026 07:00 PM
+- Creador/canal detectado: Series y eventos Minecraft
+- Canal que publico: RecopilacionesTYK
+- Publicado: 17/12/2026 12:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 12.294
+- Vistas reportadas por YouTube: 754
 - Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=mzQlRH_okaw
+- Enlace directo: https://www.youtube.com/watch?v=-Ux8RevGwK0
 
 ### 😡CAREHUEVO ES MUY FOMI PARCE 😂 Corre como Perr* 🤣 - Momentos Divertidos de Mr Stiven #ff #freefire
 - Categoria: Clip de terceros
@@ -37,29 +37,9 @@ Distribución por categoría: Clip de terceros: 6, Cuenta de clips: 2.
 - Canal que publico: INMORTAL FF
 - Publicado: 17/12/2026 01:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.090
+- Vistas reportadas por YouTube: 2.548
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=vvRSQCF8tf4
-
-### ¡Dale, Chanty, enséñale! 😂 El reto de la fruta en la granja del Borrego | NAVIGANG Día 12
-- Categoria: Clip de terceros
-- Creador/canal detectado: Chanty
-- Canal que publico: La Ganga Fans
-- Publicado: 16/12/2026 05:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1
-- Puntaje heurístico de interés: 1
-- Enlace directo: https://www.youtube.com/watch?v=TJ1spB4C4-Y
-
-### ¡REYDELACITY VISITA LA GRANJA DEL BORREGO Y TODO SE SALE DE CONTROL!
-- Categoria: Clip de terceros
-- Creador/canal detectado: Rey de la City
-- Canal que publico: xVEXARØx_44
-- Publicado: 16/12/2026 09:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 23
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=FyUdsvFq-Lo
 
 ### «¡Mi técnica siempre ha sido de zurdo!» 😂 Leandro La Sapa en la granja | NAVIGANG Día 12
 - Categoria: Clip de terceros
@@ -67,7 +47,7 @@ Distribución por categoría: Clip de terceros: 6, Cuenta de clips: 2.
 - Canal que publico: La Ganga Fans
 - Publicado: 16/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1
+- Vistas reportadas por YouTube: 2
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=pdzdqsJImw0
 
@@ -76,22 +56,11 @@ Distribución por categoría: Clip de terceros: 6, Cuenta de clips: 2.
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
-- Publicado: 17/12/2026 07:26 AM
+- Publicado: 17/12/2026 08:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3
+- Vistas reportadas por YouTube: 84
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=_7M4slx79B8
-
-### De Rose por LA GRANJA DEL BORREGO | Westcol Navigang
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: LuClips
-- Creador relacionado en el título: Westcol
-- Canal que publico: LuClips
-- Publicado: 16/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 13
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=ByEcWX_zy-M
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
@@ -107,15 +76,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=ihDhc8axamc
 
-### WESTCOL’S INFLUENCE is a PROBLEM | Shur Reacts
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
+### ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos EliteCraft 4
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** WESTCOL’S INFLUENCE is a PROBLEM | Shur Reacts
-- **Texto en pantalla:** WESTCOL’S INFLUENCE is a PROBLEM | Shur Reacts
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
+- **Título sugerido:** ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos EliteCraft 4
+- **Texto en pantalla:** ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos Elite
+- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=mzQlRH_okaw
+- **Fuente original:** https://www.youtube.com/watch?v=-Ux8RevGwK0
 
 ### 😡CAREHUEVO ES MUY FOMI PARCE 😂 Corre como Perr* 🤣 - Momentos Divertidos de Mr Stiven #ff #freefire
 - **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
@@ -126,26 +95,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=vvRSQCF8tf4
-
-### ¡Dale, Chanty, enséñale! 😂 El reto de la fruta en la granja del Borrego | NAVIGANG Día 12
-- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Chanty.
-- **Título sugerido:** ¡Dale, Chanty, enséñale! 😂 El reto de la fruta en la granja del Borrego | NAVIGANG Día 12
-- **Texto en pantalla:** ¡Dale, Chanty, enséñale! 😂 El reto de la fruta en la granja del Borreg
-- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=TJ1spB4C4-Y
-
-### ¡REYDELACITY VISITA LA GRANJA DEL BORREGO Y TODO SE SALE DE CONTROL!
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** ¡REYDELACITY VISITA LA GRANJA DEL BORREGO Y TODO SE SALE DE CONTROL!
-- **Texto en pantalla:** ¡REYDELACITY VISITA LA GRANJA DEL BORREGO Y TODO SE SALE DE CONTROL!
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=FyUdsvFq-Lo
 
 ### «¡Mi técnica siempre ha sido de zurdo!» 😂 Leandro La Sapa en la granja | NAVIGANG Día 12
 - **Gancho A:** ¿Ya habías visto este momento de La Sapa? 👀
@@ -167,21 +116,11 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=_7M4slx79B8
 
-### De Rose por LA GRANJA DEL BORREGO | Westcol Navigang
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** De Rose por LA GRANJA DEL BORREGO | Westcol Navigang
-- **Texto en pantalla:** De Rose por LA GRANJA DEL BORREGO | Westcol Navigang
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=ByEcWX_zy-M
-
 ## Noticias y contexto
 
+- **[Creadores] Yeferson Cossio reveló por qué terminó con Carolina Gómez: “Fue por mi estilo de vida” - Eluniversal.com.co** — 17/12/2026 10:21 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX3I1RGxoaEwyR0IxWmZCS2RKVHo5VlRNeFRzMEtoQXUzVHV4dHNKYWplWW9ZN0wxNm9iSjE0LV8tVGhVSzJyOXhuNWRlR2JyeXY2S3hQQnZKRmk3X3hTTEd1WFB6ZHl0SjFrOUY3X3A4VFczcEdnU1c3emhmVXVKdHA4Tml0QkRHQVNUaGpiQXlGeVBZbmpCVWtuRlBiclRIb3VZajFjUXhjc3ZiQVdMZG9yNFdoSWJkbWhJV3ZIRXNfNjdZaUVDak1pRXVHWVlLY3c?oc=5)
+- **[Creadores] Yeferson Cossio presentó en redes a la que sería su nueva novia; es una influencer méxicana - LOS40** — 17/12/2026 09:51 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSjJhUkVfUFp4ckRwQ2l6blNia2JObWFfcEFsX21yZEJERFh6TWkyVXVROGE0Y2VaVVBDdFpUTFdQZVdIdkQ4ZmN0M2ZmeXBYVEJEWFBnM1JuWmdyWlJvS1o2V3VMNll5ZmhxODkxYVJ3ajJ3Y19nbVozMDhpdmRGaFBPaVgwOHh6aXlNQjNlUUUzTUJObkR2UldmSVpYQWhJaGJScGJHc01QcWpkTW0wdlBqek9Rb3p2eTdqaGtsb1PSAdQBQVVfeXFMUGluUkJ2M2U3ZnpqX05OdDdRY2Q3MXpUTThoMFBrdDJKLTg3a1dsWEdIbkVpU0JadTNZTmtqWWwyendRWVVIQmNISlB0dFBJaDhib2dSVVA2MEVTTjFVWXJySFo3OWFQQ1NRVjJxSmlLSm45OVIxbmg4cUNHM1JiUkxHRjkyNjd0X183bTJyR1VmVlVOdmFPeF9QTWpPd0IwTUtNem5Ddi1NZ3ltYV9uVVFiVDk3ckNFRGpXQWhEVXVRbm90b0dyWkpiV2wxaHk3ZUhKOFU?oc=5)
 - **[Creadores] Westcol se suma a la celebración de Navidad con una iniciativa para niños en Medellín - Noticias RCN** — 17/12/2026 06:04 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXFxaDBZUGpmN2NxTEk3ZmZsdEtERERsd1Y0NjZseVdIQUM4R2thMEIzM09COHFYdlhDNzZLS3EzSzg1RWNQSXJqQ0NxanE0MEJxWWFwV3pCOVFWNmk4YURycFVnVi10TVpESVpXNU1qaVhPOGZqRlVEYWhYTlpMUUJ0bGx5eHpsekdvTXJZUXfSAZABQVVfeXFMTmtYWXRmeFNES2JoaC1SNFMwYU5NajM2bVNiUnZkOUhqUkZleGJBTW1hWkZJWjZ6SkdTUVlzLXFHRGpRMnJzYUVZazV4RFd4SU11NnVzNXZCSkFoTjU2VWhUZUNLanVmYko0aWo4dkhOWkRPZWl4Rm90aHFHZm9neUl5Vzhndjg2ajJvS2VCSG1S?oc=5)
-- **[Creadores] Yeferson Cossio reveló por qué terminó su relación con Carolina Gómez: “Ya no hay novia” - Infobae** — 16/12/2026 09:07 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiygFBVV95cUxPa1Z3MjNDQ3o5R3BkTGxrbDIyN0dTN0Y5X3hIY2M3WFg5TDFfa1dwcDgwM0JHMkJvXzE3Z1doRWFLdjRBQXc4S0lVS19MOG42dzNmcHFiQXY3RTlVckJJMVpOOFVBc0dnRTQteUNqNFRPdklqMzFpVGRrQzZHbnpkMC1McGY5ZTFSMlJuNEROWmxkWmhnalVSOTJoX0FkOExMazhJZzZaQkM4Qnp3aUNDQmFORUJaYmdPanBmM2VzZTZPUjJPNUNPVWxB0gHkAUFVX3lxTE0yWHpRMkcwUEN3UkU5aXR5M3czTHBYWXRUNFVnRS1YUkl6akdSemFZejEtZkY5LUdkeHJ6Sko3b0ZFMGJlNUJsaFhYX1ZVT0I2Q3JScjF2OUtnQWhSM2xwVl8zQUhvT0xFTFBCamd2SE5JWWNDQmVTeG43Mk1VMWtNRm5HcEtTNVh3NEw0OXZLMV9xcVNOUEEtdjNZaDFkM0Nwb1hPcGJOWmh2ZFNEMzdMRUdxT0F4VFNzemtmTjk4VzNGSUxFWFJwekFTbDJOSjRiUXZCNEtLeFE3SmNuSnpfeHQyWQ?oc=5)
-- **[Creadores] Yeferson Cossio rompió el silencio y reveló la razón por la que terminó con Carolina Gómez: "Fue mi culpa" - LOS40** — 16/12/2026 06:50 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb19mREVNQzlZV0V0TXR0SGI0eEt2VHM2am1pcW5YeGc3Qk5PV3ZRSXlfcEdramh4VmNBWnpoTEFnT2U2XzNmdXk2RDFzMWVlVHZXZzhsRUVzN2xFUGtCTTFHekdodkFvZUkwVXVncTJsTFFTU0pEVXhPZ2Q2T3BvZE5Ya0h2UDlBYkZ3TUtDdFdXN3FEX1FmN25fRTBGVktzcnZCUTNaaDVrV0hlTTBzT05ydHZoenB4OFVOT2EtWlpOZ0ZqOVZpZmZKdTVtdzgweWfSAeYBQVVfeXFMTlNuU2gyclh4dER0UE9vOGI5YUgydFU4MGE2d2RyX2xaT1ZQVEJNLTM3VmVYc183UEtHNUI0eURFY2tMN0h3N1RHaEtmR3R0TXQ5RWYxZTZqZmpCQ09kNnJwVklVMzNoS0VBM1owX3ZrYW1UREtXOTVYbVlDdjlfLTNmVFo1OUVIOHVPai1DNzNXczhJUGRwMmFzNVplSFJHb3Fid2ZzTlZZV3RxMVF6LVF1WVFtM2tqSzJoLUNIZ1Y1QTRTQnM2eUxNc1p4MjdTLW1LblJKVVpPUzlJWnVXVUlyYXl3NVE?oc=5)
 - **[Creadores] ¡De las pantallas a los barrios! Así sorprendió Westcol a su gente en Medellín esta Navidad - Teleantioquia** — 16/12/2026 05:05 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUkdMeFM0YVBfQXh5bjNJekxQd3A1V1lhcmpMdmh6dkZnbUxfVk5FTWxsWDhFSHBSTHhLUVhDQ0t2Z1pSbDNiR2lGTXBqWTdvSHJGaEVMc0VSVTdiRVc2anBPSHM3UWZMZWdJYXN6eG8wRXM0bGxFamQtS0NVSWE1VVREQmlJVlhDYndQS2FRMHhEZUd6SkxHbUpmQVJPMXE2bmkydE1zOUtqeWFpNV9iVFVTSk5aNjkzMHhLNWpPYjAzdVF5ZFY5aTJOb3hzei1VZWdFOU9yOVTSAeQBQVVfeXFMUF90MUVzZDYzWmtEX3JLbXlRaHdzRTdKUWZvTmNVbjl6YzBUUFJkbkpILS1ta0VOUE5WOUZSNWNhN2k3b2xRd1oyVFExMWM1T0RpRFZleW9fTDdXOHhPeWdCMy1XSDVxbTlNa1hLV25ZVVhtcFEydFNSQW0xY2xqTmVsdmhYenJVUHlWUV92dElmMzFsZ25UMGlRcFI1TTktVnFTUFRzQ1ZPaFA3cDRaUmFHTXJULUVJYS1URENkeS1pdmpWRGE0cGJrTTN5NTlENnEyRjRWaDluc3NSeG9tMzdmYzFw?oc=5)
 - **[Creadores] ¿Sebastián Villalobos y Pautips vivieron juntos? Esto dijo la influencer - Minuto60** — 16/12/2026 11:42 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUTVrdUZXNGR2YjgxYjdXTWgtMjQyRlg4YTQyUTlvYkx5LThpMUhZUzVUelVhYjRRMGpWS0RTSUxKVHlweWlybExxMVZMRzJOU21oNlYzOG94bm9SZDAzOGVVeEk4WmJ6czNPVUcyWDRGNDNCR3MwbjdRdXgzUVRMcXFmSkl5VEdYS3BHN1B4V0NYZWJBZjlyNkZSWlVRSEtjRi1UbGhVekVKaUVwWDEwVFJaZEdKcEV1NzBWSw?oc=5)
 - **[Creadores] ¿Quién es Felipe Zuluaga, el exnovio de Pautips? Esto se sabe sobre su vida actual - Besame.fm** — 16/12/2026 10:01 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiugFBVV95cUxOUjN5MGFJOHFwemQtQmk3NVNCRi1BV2M1azF4OVlPQ21WVEJlQk90M3JHS21IdER0QW1GcjlvcXozc1VzNzMyQWhHTVU3VXJlVlI5OXFzQ3E2REZkMXk3YnNTUVk0eTZCNENNUGkyb3dudTBIcHUzamdndDNmVi1SQmExRUwyeE9hUllGMUppSEhuMXVUV3kwbVROQTRGeUE3NkRSQWtQWno3LXk4dUxBcVVUM3otXzVyNkHSAb8BQVVfeXFMT3pLS1lMeXE4Um95YlpBSEV5N29XYWRsLUJoVG9qR21VUWlEMXJQZUN5TzVqWW9HVjJBZkNzdjJ2N2JsbWxfeWxRUzE1MklZdzVjaW1SNllIZGNIaHRQdTc2UGhuNFRDTmxBYjR3bG1BaGF6Z3R1aU12TXVVSFJvTkx5TGZFVmgwbTlnaW1USlpNX3BYRUx6TUpQS1ZyNkQtVWx0NDVxYThCcHdxNGphWi1hWlp2S3VFYmdqTGxGVDQ?oc=5)
@@ -209,6 +148,8 @@ Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferi
 
 - **The Best Moments of the Idiots in Minecraft Murder Mystery** (candidata por revisar) — última detección: 2026-12-17
   - https://www.youtube.com/watch?v=ihDhc8axamc
+- **¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita EliteCraft 4** (candidata por revisar) — última detección: 2026-12-17
+  - https://www.youtube.com/watch?v=-Ux8RevGwK0
 - **Westcol y la Ganga salen de ruta en motos y la aventura se complica** (candidata por revisar) — última detección: 2026-12-06
   - https://www.youtube.com/watch?v=V_GOgDhBhgc
 - **Slowly Turning a Streamers Base into DIRT Until he Notices** (candidata por revisar) — última detección: 2026-12-05
@@ -266,9 +207,6 @@ Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferi
   - https://www.youtube.com/watch?v=EdG8FENpOqM
 - **Grian votes for the Streamer Awards** (candidata por revisar) — última detección: 2026-11-08
   - https://www.youtube.com/watch?v=gugMvywMbBk
-- **DEDsafio Minecraft** (confirmada) — última detección: 2026-11-06
-  - https://www.youtube.com/watch?v=IvoLyxkvmnI
-  - https://www.youtube.com/watch?v=2sENM6P_JDE
 
 ## Busquedas de emergentes
 

@@ -1,15 +1,26 @@
 {
-  "actualizado": "2026-12-17T07:41:41.650263-05:00",
+  "actualizado": "2026-12-17T13:53:09.034958-05:00",
   "series": [
     {
       "nombre": "The Best Moments of the Idiots in Minecraft Murder Mystery",
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-14T23:44:45.036164-05:00",
-      "ultima_deteccion": "2026-12-17T07:41:41.650263-05:00",
+      "ultima_deteccion": "2026-12-17T13:53:09.034958-05:00",
       "canal_muestra": "Aquiso Clips",
       "enlaces": [
         "https://www.youtube.com/watch?v=ihDhc8axamc"
+      ]
+    },
+    {
+      "nombre": "¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita EliteCraft 4",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-17T13:53:09.034958-05:00",
+      "ultima_deteccion": "2026-12-17T13:53:09.034958-05:00",
+      "canal_muestra": "RecopilacionesTYK",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=-Ux8RevGwK0"
       ]
     },
     {
