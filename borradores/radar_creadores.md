@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 17/12/2026 06:27 PM (hora de Colombia)
+Actualizado: 17/12/2026 11:44 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 5.
+Clips incluidos: 7.
 Noticias recientes: 8.
-Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 1.
+Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 2, Emergente por verificar: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -15,9 +15,9 @@ Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 1.
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos Minecraft
 - Canal que publico: RecopilacionesTYK
-- Publicado: 17/12/2026 11:00 AM
+- Publicado: 17/12/2026 12:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 2.329
+- Vistas reportadas por YouTube: 3.617
 - Puntaje heurístico de interés: 6
 - Enlace directo: https://www.youtube.com/watch?v=-Ux8RevGwK0
 
@@ -25,11 +25,21 @@ Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 1.
 - Categoria: Clip de terceros
 - Creador/canal detectado: MrStivenTC
 - Canal que publico: INMORTAL FF
-- Publicado: 17/12/2026 12:00 AM
+- Publicado: 17/12/2026 01:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 4.331
-- Puntaje heurístico de interés: 2
+- Vistas reportadas por YouTube: 5.844
+- Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=vvRSQCF8tf4
+
+### ASI SACAMOS A WILLITO DE LA DEPRESION PERO VOLVIO A JUGAR EN LOS CASINOS CON JELTY Y SOYPAN | LONCHE
+- Categoria: Clip de terceros
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: La Lonchiza
+- Publicado: 17/12/2026 11:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 277
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=8DP2WXUVGYQ
 
 ### «¡Mi técnica siempre ha sido de zurdo!» 😂 Leandro La Sapa en la granja | NAVIGANG Día 12
 - Categoria: Clip de terceros
@@ -41,26 +51,37 @@ Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 1.
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=pdzdqsJImw0
 
-### Fuimos a la NIEVE con LONCHE y WILLITO… y la montaña nos HUMILLÓ 😂 | SOYPAN mx
-- Categoria: Clip de terceros
-- Creador/canal detectado: Lonche de Huevito
-- Canal que publico: SoyPan Live
-- Publicado: 16/12/2026 07:00 PM
+### Follow me on GOSH @MrStivenTc for more clips! GOSH-GZURkl bio in link #MrStivenTc #GOSHLive #BCGame
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Cartel Clips
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: Cartel Clips
+- Publicado: 17/12/2026 08:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=xxKn83g0dFA
+- Vistas reportadas por YouTube: 7
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=_VNfOnfrqbo
 
 ### MI CUMPLEAÑOS EN UNA GRANJA CON LA GANGA | REYDELACITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
-- Publicado: 17/12/2026 07:00 AM
+- Publicado: 17/12/2026 08:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 256
+- Vistas reportadas por YouTube: 344
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=_7M4slx79B8
+
+### 😱 ¡DAYANA CONOCE A JEFFERSON COSSIO! 🔥 ¡Así fue su encuentro!
+- Categoria: Emergente por verificar
+- Creador/canal detectado: Emergente: Dayana Kick
+- Canal que publico: Dayana Kick
+- Publicado: 17/12/2026 10:00 AM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 334
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=vNh2rY1sLYY
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
@@ -86,6 +107,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=vvRSQCF8tf4
 
+### ASI SACAMOS A WILLITO DE LA DEPRESION PERO VOLVIO A JUGAR EN LOS CASINOS CON JELTY Y SOYPAN | LONCHE
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** ASI SACAMOS A WILLITO DE LA DEPRESION PERO VOLVIO A JUGAR EN LOS CASINOS CON JELTY Y SOYPAN | LONCHE
+- **Texto en pantalla:** ASI SACAMOS A WILLITO DE LA DEPRESION PERO VOLVIO A JUGAR EN LOS CASIN
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=8DP2WXUVGYQ
+
 ### «¡Mi técnica siempre ha sido de zurdo!» 😂 Leandro La Sapa en la granja | NAVIGANG Día 12
 - **Gancho A:** ¿Ya habías visto este momento de La Sapa? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -96,15 +127,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=pdzdqsJImw0
 
-### Fuimos a la NIEVE con LONCHE y WILLITO… y la montaña nos HUMILLÓ 😂 | SOYPAN mx
-- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+### Follow me on GOSH @MrStivenTc for more clips! GOSH-GZURkl bio in link #MrStivenTc #GOSHLive #BCGame
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
-- **Título sugerido:** Fuimos a la NIEVE con LONCHE y WILLITO… y la montaña nos HUMILLÓ 😂 | SOYPAN mx
-- **Texto en pantalla:** Fuimos a la NIEVE con LONCHE y WILLITO… y la montaña nos HUMILLÓ 😂 | S
-- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** Follow me on GOSH @MrStivenTc for more clips! GOSH-GZURkl bio in link #MrStivenTc #GOSHLive #BCGame
+- **Texto en pantalla:** Follow me on GOSH @MrStivenTc for more clips! GOSH-GZURkl bio in link 
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=xxKn83g0dFA
+- **Fuente original:** https://www.youtube.com/watch?v=_VNfOnfrqbo
 
 ### MI CUMPLEAÑOS EN UNA GRANJA CON LA GANGA | REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -116,11 +147,21 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=_7M4slx79B8
 
+### 😱 ¡DAYANA CONOCE A JEFFERSON COSSIO! 🔥 ¡Así fue su encuentro!
+- **Gancho A:** ¿Ya habías visto este momento de Emergente: Dayana Kick? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Emergente: Dayana Kick.
+- **Título sugerido:** 😱 ¡DAYANA CONOCE A JEFFERSON COSSIO! 🔥 ¡Así fue su encuentro!
+- **Texto en pantalla:** 😱 ¡DAYANA CONOCE A JEFFERSON COSSIO! 🔥 ¡Así fue su encuentro!
+- **Descripción:** Fragmento relacionado con Emergente: Dayana Kick. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
+- **Fuente original:** https://www.youtube.com/watch?v=vNh2rY1sLYY
+
 ## Noticias y contexto
 
-- **[Creadores] “Fue mi culpa”: Yeferson Cossio contó la razón de su ruptura con Carolina Gómez - Minuto30** — 17/12/2026 02:26 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMirwFBVV95cUxQYTBOSEh4dzVVQWVEbGw1OXdEc1dtVDZiVmYwbTRZdEktbkRHaHpUNkdZMUFXaVFUN1RQYWxmWXZrMzljUHVIY2lCYzRHbC1Vc2c2VGp2elpnWl9PY3BnbXdwNWxPMHk0eEFkWTNRV2lfUm95X2JhM2gwSm1jTFRXQkFZTzFSaS1SLXM1WXlpRHpHWXdVc1pENUw2bGZXS1AzemhGN2UwRE5tbkN0eE1F?oc=5)
+- **[Creadores] ¿Volverán? Yeferson Cossio llamó a Carolina Gómez en pleno stream y habló de su ruptura - Eluniversal.com.co** — 17/12/2026 08:15 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUXNRQjRaMlc3c0F2Q0gxbmUyWFdzVklKbDRFaW9Qc1paT2FxYnVDQ2hVZVB1OHFsNVg5WTRIN3Jsb1hlYjB1dl9GWE5PVjZyQzdpdl9GWUpWUUNDTE13cW51VTZKbkxPMmxvNzdiM2gxTE9zeHotczlMdTZKWjJLMnlfRGs2LV9JVXR5Y1hobHQzeTdpclF0SkpTNXU0QnViTkhINU1wVS1meklxMTc0VC1ONEkyNzdXUUpUX1VSZFdXQW5LN2RfbUVuZW01R2l0RXVocA?oc=5)
+- **[Creadores] El video viral de Yeferson Cossio y Bellakath que todos están buscando en internet - Televicentro** — 17/12/2026 07:58 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0RGWWxrb0JwdnVnVzdlaVVCWmdMWEpidWdnNmlLWEdUanBveDdXUm5EQkRMZ0tlbjQ0dmtSNndZTC01ZXdzMGVpSjMtY0F2MXRpSXc1SXRFcEE0V1Y3UnI1ZW94cXpxV1lpTC1rUHhUaXRKR1lFd0gzcDhTNTd0WmkySQ?oc=5)
 - **[Creadores] Aida Victoria Merlano habló de la posibilidad de tener otra hija y confesó sus temores: “Estoy traumatizadita” - Infobae** — 17/12/2026 01:52 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeVNsa0dWVU9wUTZ1TjMzcG5DZE9rZTZ1bExoQTRGNWtrdVY3QzRadDhwODRGUmxnZ2p1Z3VBby1kQUw3V0NnOXZQSG9hb3JQSG1Fd0R4dlZnSC1EMmxUV29OU3hfVUVJSlgxVEdOME5oU2RHNFpoMWhSOHZjTnhLc0M5dDF6UmVyUW1Nc1VlSHBjUDlBRVZjYWh1VjFoZkRGZEF4OHRhTFRvYTVNNUxLRkhINUMtOFVYVC1KY0d6aFh1dFBVdTNBTWtTY2tqQ2RrTkM5bk5fZ3NRUzZaV2lUbkc0TnJNcDjSAYICQVVfeXFMUHJiRlI1TTl6eFBXWVJ1VzluN1R0TE1XMzgxOW5mYUJ3cVVQZkZKTk5GOTRTeGpiQXBISHRyZXlYUmZSVXE5R1hEWktpNmhpX0NvdlNfb0wyN0ZyaE1xVnVZa29sNTQ1RmptYjBRZVV3eGFnQ2RfSUZMSXVLWkItMGNNRk10M0pkSk9leFFreE9QUnBTck1LN1k3a0VtTTAwdEpYNm1xRmVIa0J6eFhmQ2o0VVVxMEhGcnJXM3RxaThoUksyNkRnZ2xpWWRicjM2M3RHbGRCWDEzaDU0SlhJcTRicVVPMlhLc2ZfVzcydElXeGUzOHFsQTlLUjdXTVJWaUFn?oc=5)
-- **[Creadores] Yeferson Cossio reveló por qué terminó con Carolina Gómez: “Fue por mi estilo de vida” - Eluniversal.com.co** — 17/12/2026 10:21 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX3I1RGxoaEwyR0IxWmZCS2RKVHo5VlRNeFRzMEtoQXUzVHV4dHNKYWplWW9ZN0wxNm9iSjE0LV8tVGhVSzJyOXhuNWRlR2JyeXY2S3hQQnZKRmk3X3hTTEd1WFB6ZHl0SjFrOUY3X3A4VFczcEdnU1c3emhmVXVKdHA4Tml0QkRHQVNUaGpiQXlGeVBZbmpCVWtuRlBiclRIb3VZajFjUXhjc3ZiQVdMZG9yNFdoSWJkbWhJV3ZIRXNfNjdZaUVDak1pRXVHWVlLY3c?oc=5)
 - **[Creadores] Westcol se suma a la celebración de Navidad con una iniciativa para niños en Medellín - Noticias RCN** — 17/12/2026 06:04 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXFxaDBZUGpmN2NxTEk3ZmZsdEtERERsd1Y0NjZseVdIQUM4R2thMEIzM09COHFYdlhDNzZLS3EzSzg1RWNQSXJqQ0NxanE0MEJxWWFwV3pCOVFWNmk4YURycFVnVi10TVpESVpXNU1qaVhPOGZqRlVEYWhYTlpMUUJ0bGx5eHpsekdvTXJZUXfSAZABQVVfeXFMTmtYWXRmeFNES2JoaC1SNFMwYU5NajM2bVNiUnZkOUhqUkZleGJBTW1hWkZJWjZ6SkdTUVlzLXFHRGpRMnJzYUVZazV4RFd4SU11NnVzNXZCSkFoTjU2VWhUZUNLanVmYko0aWo4dkhOWkRPZWl4Rm90aHFHZm9neUl5Vzhndjg2ajJvS2VCSG1S?oc=5)
 - **[Creadores] ¡De las pantallas a los barrios! Así sorprendió Westcol a su gente en Medellín esta Navidad - Teleantioquia** — 16/12/2026 05:05 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUkdMeFM0YVBfQXh5bjNJekxQd3A1V1lhcmpMdmh6dkZnbUxfVk5FTWxsWDhFSHBSTHhLUVhDQ0t2Z1pSbDNiR2lGTXBqWTdvSHJGaEVMc0VSVTdiRVc2anBPSHM3UWZMZWdJYXN6eG8wRXM0bGxFamQtS0NVSWE1VVREQmlJVlhDYndQS2FRMHhEZUd6SkxHbUpmQVJPMXE2bmkydE1zOUtqeWFpNV9iVFVTSk5aNjkzMHhLNWpPYjAzdVF5ZFY5aTJOb3hzei1VZWdFOU9yOVTSAeQBQVVfeXFMUF90MUVzZDYzWmtEX3JLbXlRaHdzRTdKUWZvTmNVbjl6YzBUUFJkbkpILS1ta0VOUE5WOUZSNWNhN2k3b2xRd1oyVFExMWM1T0RpRFZleW9fTDdXOHhPeWdCMy1XSDVxbTlNa1hLV25ZVVhtcFEydFNSQW0xY2xqTmVsdmhYenJVUHlWUV92dElmMzFsZ25UMGlRcFI1TTktVnFTUFRzQ1ZPaFA3cDRaUmFHTXJULUVJYS1URENkeS1pdmpWRGE0cGJrTTN5NTlENnEyRjRWaDluc3NSeG9tMzdmYzFw?oc=5)
 - **[Creadores] ¿Sebastián Villalobos y Pautips vivieron juntos? Esto dijo la influencer - Minuto60** — 16/12/2026 11:42 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUTVrdUZXNGR2YjgxYjdXTWgtMjQyRlg4YTQyUTlvYkx5LThpMUhZUzVUelVhYjRRMGpWS0RTSUxKVHlweWlybExxMVZMRzJOU21oNlYzOG94bm9SZDAzOGVVeEk4WmJ6czNPVUcyWDRGNDNCR3MwbjdRdXgzUVRMcXFmSkl5VEdYS3BHN1B4V0NYZWJBZjlyNkZSWlVRSEtjRi1UbGhVekVKaUVwWDEwVFJaZEdKcEV1NzBWSw?oc=5)
