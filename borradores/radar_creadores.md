@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 18/12/2026 01:42 PM (hora de Colombia)
+Actualizado: 18/12/2026 06:27 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 5.
-Noticias recientes: 5.
-Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente por verificar: 1.
+Clips incluidos: 8.
+Noticias recientes: 4.
+Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 4, Emergente por verificar: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -17,29 +17,60 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente
 - Canal que publico: RecopilacionesTYK
 - Publicado: 17/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 4.888
-- Puntaje heurístico de interés: 6
+- Vistas reportadas por YouTube: 5.187
+- Puntaje heurístico de interés: 8
 - Enlace directo: https://www.youtube.com/watch?v=-Ux8RevGwK0
+
+### WILLITO SALIO DE LA DEPRESION PERO REGRESO A LOS CASINOS CON JELTY Y SOYPAN | Lonche de huevito
+- Categoria: Clip de terceros
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: La Lonchiza
+- Publicado: 17/12/2026 11:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 13.264
+- Puntaje heurístico de interés: 4
+- Enlace directo: https://www.youtube.com/watch?v=8DP2WXUVGYQ
+
+### FUE MALA IDEA METERME A OME TV BORRACHO CON JELTY NO CREERAS LO QUE PASO... | Lonche de huevito
+- Categoria: Clip de terceros
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: La Lonchiza
+- Publicado: 16/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 4.079
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=lBBOJoBfC_0
 
 ### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Yeferson Cossio Clips
 - Creador relacionado en el título: Yeferson Cossio
 - Canal que publico: Yeferson Cossio Clips
-- Publicado: 18/12/2026 01:00 PM
+- Publicado: 18/12/2026 12:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 773
-- Puntaje heurístico de interés: 0
+- Vistas reportadas por YouTube: 6.654
+- Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=qlWNySfPuy0
+
+### WESTCOL arranca el DÍA 8 del NAVIGANG y el CHAT | Mejores Clips en Español de Just Chatting
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: CLIPAZOS
+- Creador relacionado en el título: Westcol
+- Canal que publico: CLIPAZOS
+- Publicado: 17/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=cWPlvOSgFLw
 
 ### DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
-- Publicado: 18/12/2026 10:00 AM
+- Publicado: 18/12/2026 09:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 8
+- Vistas reportadas por YouTube: 128
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=re1JJ-DTNYg
 
@@ -50,7 +81,7 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente
 - Canal que publico: Reydelacityclips
 - Publicado: 17/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 401
+- Vistas reportadas por YouTube: 425
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=_7M4slx79B8
 
@@ -60,7 +91,7 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente
 - Canal que publico: Chimbonauta
 - Publicado: 18/12/2026 12:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 218
+- Vistas reportadas por YouTube: 933
 - Puntaje heurístico de interés: 3
 - Enlace directo: https://www.youtube.com/watch?v=shI2_64oDug
 
@@ -78,6 +109,26 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=-Ux8RevGwK0
 
+### WILLITO SALIO DE LA DEPRESION PERO REGRESO A LOS CASINOS CON JELTY Y SOYPAN | Lonche de huevito
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** WILLITO SALIO DE LA DEPRESION PERO REGRESO A LOS CASINOS CON JELTY Y SOYPAN | Lonche de huevito
+- **Texto en pantalla:** WILLITO SALIO DE LA DEPRESION PERO REGRESO A LOS CASINOS CON JELTY Y S
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=8DP2WXUVGYQ
+
+### FUE MALA IDEA METERME A OME TV BORRACHO CON JELTY NO CREERAS LO QUE PASO... | Lonche de huevito
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** FUE MALA IDEA METERME A OME TV BORRACHO CON JELTY NO CREERAS LO QUE PASO... | Lonche de huevito
+- **Texto en pantalla:** FUE MALA IDEA METERME A OME TV BORRACHO CON JELTY NO CREERAS LO QUE PA
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=lBBOJoBfC_0
+
 ### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
 - **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -87,6 +138,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Yeferson Cossio. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=qlWNySfPuy0
+
+### WESTCOL arranca el DÍA 8 del NAVIGANG y el CHAT | Mejores Clips en Español de Just Chatting
+- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Westcol.
+- **Título sugerido:** WESTCOL arranca el DÍA 8 del NAVIGANG y el CHAT | Mejores Clips en Español de Just Chatting
+- **Texto en pantalla:** WESTCOL arranca el DÍA 8 del NAVIGANG y el CHAT | Mejores Clips en Esp
+- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=cWPlvOSgFLw
 
 ### DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -120,11 +181,10 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 ## Noticias y contexto
 
-- **[Creadores] Doña Alegría lanza contundente respuesta a Yeferson Cossio: "No me faltes al respeto" - La Mejor FM** — 18/12/2026 10:20 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1g4MEpJWXFlNGVzb21oWFBPQW9xRkV5Nlc2c2puejBFSXB4OHFOWUItWldQN1QyQURlMm9EWGo5YzgzY0UtNVE1UWdRSS1HdjkySzNlUkhBS3A5NUgtMk9CTnVUSEUtLUpkQUJrTTdkS3dCcHdJZHAwdlBnWjh3emFqVjNJclc2RVU0RWFJVVpGS0dVQTJhOVBMUEdIaEc0Sl9BcW9oOXJOcEY0THFTUEx3cFBmQllOUGRiZkw5QWVDRXhXM0FDN0tNNE4?oc=5)
-- **[Creadores] Yeferson Cossio confirmó su ruptura con Carolina Gómez y la llamó en plena transmisión - www.diariodelsur.com.co** — 18/12/2026 04:35 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMixgFBVV95cUxQem81ZVFmNVY4Rno3NUlSeEhJVnE0NklKNnRKNkh4SG1NYUY3MHhXQ0lzbnlfUUVmNzdfZ015TTJqZktwWUdkMEdRaDM1NVh6eUEzSkNBS01OcV9hX1RpelJ2Z3p0aU5rNlZSV0FPWW1uZjFtTS1nUkZpcWtmUVFaYThrUlRpYVNtaW9rOUlTVjJ1NXFfcnhHNS14QU1WeC1FbVZYOWZGQUd5Zl9rOUJyY0kzWS05OElac0xvNVFHbEFlcGhBc3c?oc=5)
+- **[Creadores] Doña Alegría arremete contra Yeferson Cossio tras polémica con Poncho de Nigris - EXA FM** — 18/12/2026 03:45 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmx5OWdwZnRIQURHZ2pKdG5QekNaZ29MRFVlajNZeGR1SmUxZk1pT05fTzFzSTlQZmF3Z0xJOW5pR0stbnVWTlFPVW1GYmgwMkJwek9oQlowQmprUGVoa1lVRnNKTHYxU2gtakZEb3pJSFRoNEdOMVZndkdHLWlMTVNUanpRWUNZUE8ySjlBUlVnV0M4NXFkSVhla0h4WDBSaXcxSWJMQW8xOHNDbzlucmJSVTFaYmlia0l3VnZOVE5ndw?oc=5)
+- **[Creadores] ¿La extraña? Yeferson Cossio reveló detalles de su ruptura de Carolina Gómez - LOS40** — 18/12/2026 02:27 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXZVbnFoNWo3QnBINlVTMkp6QWRpVFpuQmhKcWRJcVF2Wjhqc0VQMmUxRlBqUi14ZGFjelV6SW9qUzdZYmgtMlZfamg5clU4ZUlkUGU0aWRPMTB0VWFXYTJTVXNFdElyTTJLZGcxWFRlbjNoYXRiMExzcEotWnkzQW1qa0lUd2Z1cEtQVlBUNlVYeFBWdThNTVFSTkZMZXdCWHVuLUxzblo3MTjSAb8BQVVfeXFMTkRQQjBhNi1uc0hvdm5NX3hjdGJsT05SUU5qSEkySWFoVTdIUnptOUhFaHZkU2JhLWtBeEdkdi05bXBEa0o3SmltTHd5SUJuMHVNb0pidnQzTFp0bXhIekhJOURQUVRleWhIREJ2VnpubjJWemdWNTB0X3VaRk5PWFNPTDhEMWNGUFBYRm13LVhWWHpsMTAxSTZXQ2NxRlpBa3NzNW9FOWNVQ3FoUkhPaktDMGVxMldJb2JZdi0xRE0?oc=5)
 - **[Creadores] Westcol se suma a la celebración de Navidad con una iniciativa para niños en Medellín - Noticias RCN** — 17/12/2026 04:01 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXFxaDBZUGpmN2NxTEk3ZmZsdEtERERsd1Y0NjZseVdIQUM4R2thMEIzM09COHFYdlhDNzZLS3EzSzg1RWNQSXJqQ0NxanE0MEJxWWFwV3pCOVFWNmk4YURycFVnVi10TVpESVpXNU1qaVhPOGZqRlVEYWhYTlpMUUJ0bGx5eHpsekdvTXJZUXfSAZABQVVfeXFMTmtYWXRmeFNES2JoaC1SNFMwYU5NajM2bVNiUnZkOUhqUkZleGJBTW1hWkZJWjZ6SkdTUVlzLXFHRGpRMnJzYUVZazV4RFd4SU11NnVzNXZCSkFoTjU2VWhUZUNLanVmYko0aWo4dkhOWkRPZWl4Rm90aHFHZm9neUl5Vzhndjg2ajJvS2VCSG1S?oc=5)
 - **[Creadores] Aida Victoria Merlano habló de la posibilidad de tener otra hija y confesó sus temores: “Estoy traumatizadita” - Infobae** — 17/12/2026 01:52 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeVNsa0dWVU9wUTZ1TjMzcG5DZE9rZTZ1bExoQTRGNWtrdVY3QzRadDhwODRGUmxnZ2p1Z3VBby1kQUw3V0NnOXZQSG9hb3JQSG1Fd0R4dlZnSC1EMmxUV29OU3hfVUVJSlgxVEdOME5oU2RHNFpoMWhSOHZjTnhLc0M5dDF6UmVyUW1Nc1VlSHBjUDlBRVZjYWh1VjFoZkRGZEF4OHRhTFRvYTVNNUxLRkhINUMtOFVYVC1KY0d6aFh1dFBVdTNBTWtTY2tqQ2RrTkM5bk5fZ3NRUzZaV2lUbkc0TnJNcDjSAYICQVVfeXFMUHJiRlI1TTl6eFBXWVJ1VzluN1R0TE1XMzgxOW5mYUJ3cVVQZkZKTk5GOTRTeGpiQXBISHRyZXlYUmZSVXE5R1hEWktpNmhpX0NvdlNfb0wyN0ZyaE1xVnVZa29sNTQ1RmptYjBRZVV3eGFnQ2RfSUZMSXVLWkItMGNNRk10M0pkSk9leFFreE9QUnBTck1LN1k3a0VtTTAwdEpYNm1xRmVIa0J6eFhmQ2o0VVVxMEhGcnJXM3RxaThoUksyNkRnZ2xpWWRicjM2M3RHbGRCWDEzaDU0SlhJcTRicVVPMlhLc2ZfVzcydElXeGUzOHFsQTlLUjdXTVJWaUFn?oc=5)
-- **[Creadores] ¡De las pantallas a los barrios! Así sorprendió Westcol a su gente en Medellín esta Navidad - Teleantioquia** — 16/12/2026 05:05 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUkdMeFM0YVBfQXh5bjNJekxQd3A1V1lhcmpMdmh6dkZnbUxfVk5FTWxsWDhFSHBSTHhLUVhDQ0t2Z1pSbDNiR2lGTXBqWTdvSHJGaEVMc0VSVTdiRVc2anBPSHM3UWZMZWdJYXN6eG8wRXM0bGxFamQtS0NVSWE1VVREQmlJVlhDYndQS2FRMHhEZUd6SkxHbUpmQVJPMXE2bmkydE1zOUtqeWFpNV9iVFVTSk5aNjkzMHhLNWpPYjAzdVF5ZFY5aTJOb3hzei1VZWdFOU9yOVTSAeQBQVVfeXFMUF90MUVzZDYzWmtEX3JLbXlRaHdzRTdKUWZvTmNVbjl6YzBUUFJkbkpILS1ta0VOUE5WOUZSNWNhN2k3b2xRd1oyVFExMWM1T0RpRFZleW9fTDdXOHhPeWdCMy1XSDVxbTlNa1hLV25ZVVhtcFEydFNSQW0xY2xqTmVsdmhYenJVUHlWUV92dElmMzFsZ25UMGlRcFI1TTktVnFTUFRzQ1ZPaFA3cDRaUmFHTXJULUVJYS1URENkeS1pdmpWRGE0cGJrTTN5NTlENnEyRjRWaDluc3NSeG9tMzdmYzFw?oc=5)
 
 ## Creadores principales vigilados
 
