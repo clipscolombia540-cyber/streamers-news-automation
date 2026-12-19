@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 19/12/2026 11:47 AM (hora de Colombia)
+Actualizado: 19/12/2026 04:01 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 5.
-Noticias recientes: 4.
-Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 4.
+Clips incluidos: 6.
+Noticias recientes: 2.
+Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -17,9 +17,19 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 4.
 - Canal que publico: RecopilacionesTYK
 - Publicado: 17/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 5.893
+- Vistas reportadas por YouTube: 5.983
 - Puntaje heurístico de interés: 8
 - Enlace directo: https://www.youtube.com/watch?v=-Ux8RevGwK0
+
+### 😡CAREHUEVO ES MUY FOMI PARCE 😂 Corre como Perr* 🤣 - Momentos Divertidos de Mr Stiven #ff #freefire
+- Categoria: Clip de terceros
+- Creador/canal detectado: MrStivenTC
+- Canal que publico: INMORTAL FF
+- Publicado: 17/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 7.302
+- Puntaje heurístico de interés: 4
+- Enlace directo: https://www.youtube.com/watch?v=vvRSQCF8tf4
 
 ### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
 - Categoria: Cuenta de clips
@@ -28,7 +38,7 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 4.
 - Canal que publico: Yeferson Cossio Clips
 - Publicado: 18/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 18.176
+- Vistas reportadas por YouTube: 20.614
 - Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=qlWNySfPuy0
 
@@ -50,7 +60,7 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 4.
 - Canal que publico: Reydelacityclips
 - Publicado: 18/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 278
+- Vistas reportadas por YouTube: 292
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=re1JJ-DTNYg
 
@@ -61,7 +71,7 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 4.
 - Canal que publico: Reydelacityclips
 - Publicado: 17/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 562
+- Vistas reportadas por YouTube: 584
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=_7M4slx79B8
 
@@ -78,6 +88,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=-Ux8RevGwK0
+
+### 😡CAREHUEVO ES MUY FOMI PARCE 😂 Corre como Perr* 🤣 - Momentos Divertidos de Mr Stiven #ff #freefire
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** 😡CAREHUEVO ES MUY FOMI PARCE 😂 Corre como Perr* 🤣 - Momentos Divertidos de Mr Stiven #ff #freefire
+- **Texto en pantalla:** 😡CAREHUEVO ES MUY FOMI PARCE 😂 Corre como Perr* 🤣 - Momentos Divertido
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=vvRSQCF8tf4
 
 ### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
 - **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
@@ -123,8 +143,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 - **[Creadores] Doña Alegría arremete contra Yeferson Cossio tras polémica con Poncho de Nigris - EXA FM** — 18/12/2026 03:45 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmx5OWdwZnRIQURHZ2pKdG5QekNaZ29MRFVlajNZeGR1SmUxZk1pT05fTzFzSTlQZmF3Z0xJOW5pR0stbnVWTlFPVW1GYmgwMkJwek9oQlowQmprUGVoa1lVRnNKTHYxU2gtakZEb3pJSFRoNEdOMVZndkdHLWlMTVNUanpRWUNZUE8ySjlBUlVnV0M4NXFkSVhla0h4WDBSaXcxSWJMQW8xOHNDbzlucmJSVTFaYmlia0l3VnZOVE5ndw?oc=5)
 - **[Creadores] ¿La extraña? Yeferson Cossio reveló detalles de su ruptura de Carolina Gómez - LOS40** — 18/12/2026 02:27 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXZVbnFoNWo3QnBINlVTMkp6QWRpVFpuQmhKcWRJcVF2Wjhqc0VQMmUxRlBqUi14ZGFjelV6SW9qUzdZYmgtMlZfamg5clU4ZUlkUGU0aWRPMTB0VWFXYTJTVXNFdElyTTJLZGcxWFRlbjNoYXRiMExzcEotWnkzQW1qa0lUd2Z1cEtQVlBUNlVYeFBWdThNTVFSTkZMZXdCWHVuLUxzblo3MTjSAb8BQVVfeXFMTkRQQjBhNi1uc0hvdm5NX3hjdGJsT05SUU5qSEkySWFoVTdIUnptOUhFaHZkU2JhLWtBeEdkdi05bXBEa0o3SmltTHd5SUJuMHVNb0pidnQzTFp0bXhIekhJOURQUVRleWhIREJ2VnpubjJWemdWNTB0X3VaRk5PWFNPTDhEMWNGUFBYRm13LVhWWHpsMTAxSTZXQ2NxRlpBa3NzNW9FOWNVQ3FoUkhPaktDMGVxMldJb2JZdi0xRE0?oc=5)
-- **[Creadores] Westcol se suma a la celebración de Navidad con una iniciativa para niños en Medellín - Noticias RCN** — 17/12/2026 04:01 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXFxaDBZUGpmN2NxTEk3ZmZsdEtERERsd1Y0NjZseVdIQUM4R2thMEIzM09COHFYdlhDNzZLS3EzSzg1RWNQSXJqQ0NxanE0MEJxWWFwV3pCOVFWNmk4YURycFVnVi10TVpESVpXNU1qaVhPOGZqRlVEYWhYTlpMUUJ0bGx5eHpsekdvTXJZUXfSAZABQVVfeXFMTmtYWXRmeFNES2JoaC1SNFMwYU5NajM2bVNiUnZkOUhqUkZleGJBTW1hWkZJWjZ6SkdTUVlzLXFHRGpRMnJzYUVZazV4RFd4SU11NnVzNXZCSkFoTjU2VWhUZUNLanVmYko0aWo4dkhOWkRPZWl4Rm90aHFHZm9neUl5Vzhndjg2ajJvS2VCSG1S?oc=5)
-- **[Creadores] Aida Victoria Merlano habló de la posibilidad de tener otra hija y confesó sus temores: “Estoy traumatizadita” - Infobae** — 17/12/2026 01:52 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeVNsa0dWVU9wUTZ1TjMzcG5DZE9rZTZ1bExoQTRGNWtrdVY3QzRadDhwODRGUmxnZ2p1Z3VBby1kQUw3V0NnOXZQSG9hb3JQSG1Fd0R4dlZnSC1EMmxUV29OU3hfVUVJSlgxVEdOME5oU2RHNFpoMWhSOHZjTnhLc0M5dDF6UmVyUW1Nc1VlSHBjUDlBRVZjYWh1VjFoZkRGZEF4OHRhTFRvYTVNNUxLRkhINUMtOFVYVC1KY0d6aFh1dFBVdTNBTWtTY2tqQ2RrTkM5bk5fZ3NRUzZaV2lUbkc0TnJNcDjSAYICQVVfeXFMUHJiRlI1TTl6eFBXWVJ1VzluN1R0TE1XMzgxOW5mYUJ3cVVQZkZKTk5GOTRTeGpiQXBISHRyZXlYUmZSVXE5R1hEWktpNmhpX0NvdlNfb0wyN0ZyaE1xVnVZa29sNTQ1RmptYjBRZVV3eGFnQ2RfSUZMSXVLWkItMGNNRk10M0pkSk9leFFreE9QUnBTck1LN1k3a0VtTTAwdEpYNm1xRmVIa0J6eFhmQ2o0VVVxMEhGcnJXM3RxaThoUksyNkRnZ2xpWWRicjM2M3RHbGRCWDEzaDU0SlhJcTRicVVPMlhLc2ZfVzcydElXeGUzOHFsQTlLUjdXTVJWaUFn?oc=5)
 
 ## Creadores principales vigilados
 
