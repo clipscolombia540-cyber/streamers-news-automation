@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 18/12/2026 06:27 PM (hora de Colombia)
+Actualizado: 18/12/2026 11:37 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 8.
+Clips incluidos: 5.
 Noticias recientes: 4.
-Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 4, Emergente por verificar: 1.
+Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente por verificar: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -17,60 +17,29 @@ Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 4, Emergente
 - Canal que publico: RecopilacionesTYK
 - Publicado: 17/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 5.187
+- Vistas reportadas por YouTube: 5.456
 - Puntaje heurístico de interés: 8
 - Enlace directo: https://www.youtube.com/watch?v=-Ux8RevGwK0
-
-### WILLITO SALIO DE LA DEPRESION PERO REGRESO A LOS CASINOS CON JELTY Y SOYPAN | Lonche de huevito
-- Categoria: Clip de terceros
-- Creador/canal detectado: Lonche de Huevito
-- Canal que publico: La Lonchiza
-- Publicado: 17/12/2026 11:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 13.264
-- Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=8DP2WXUVGYQ
-
-### FUE MALA IDEA METERME A OME TV BORRACHO CON JELTY NO CREERAS LO QUE PASO... | Lonche de huevito
-- Categoria: Clip de terceros
-- Creador/canal detectado: Lonche de Huevito
-- Canal que publico: La Lonchiza
-- Publicado: 16/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 4.079
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=lBBOJoBfC_0
 
 ### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Yeferson Cossio Clips
 - Creador relacionado en el título: Yeferson Cossio
 - Canal que publico: Yeferson Cossio Clips
-- Publicado: 18/12/2026 12:00 PM
+- Publicado: 18/12/2026 01:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 6.654
+- Vistas reportadas por YouTube: 12.892
 - Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=qlWNySfPuy0
-
-### WESTCOL arranca el DÍA 8 del NAVIGANG y el CHAT | Mejores Clips en Español de Just Chatting
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: CLIPAZOS
-- Creador relacionado en el título: Westcol
-- Canal que publico: CLIPAZOS
-- Publicado: 17/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=cWPlvOSgFLw
 
 ### DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
-- Publicado: 18/12/2026 09:00 AM
+- Publicado: 18/12/2026 10:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 128
+- Vistas reportadas por YouTube: 254
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=re1JJ-DTNYg
 
@@ -81,7 +50,7 @@ Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 4, Emergente
 - Canal que publico: Reydelacityclips
 - Publicado: 17/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 425
+- Vistas reportadas por YouTube: 486
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=_7M4slx79B8
 
@@ -91,8 +60,8 @@ Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 4, Emergente
 - Canal que publico: Chimbonauta
 - Publicado: 18/12/2026 12:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 933
-- Puntaje heurístico de interés: 3
+- Vistas reportadas por YouTube: 1.306
+- Puntaje heurístico de interés: 5
 - Enlace directo: https://www.youtube.com/watch?v=shI2_64oDug
 
 ## Borradores de copy para clips (revisar antes de publicar)
@@ -109,26 +78,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=-Ux8RevGwK0
 
-### WILLITO SALIO DE LA DEPRESION PERO REGRESO A LOS CASINOS CON JELTY Y SOYPAN | Lonche de huevito
-- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
-- **Título sugerido:** WILLITO SALIO DE LA DEPRESION PERO REGRESO A LOS CASINOS CON JELTY Y SOYPAN | Lonche de huevito
-- **Texto en pantalla:** WILLITO SALIO DE LA DEPRESION PERO REGRESO A LOS CASINOS CON JELTY Y S
-- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=8DP2WXUVGYQ
-
-### FUE MALA IDEA METERME A OME TV BORRACHO CON JELTY NO CREERAS LO QUE PASO... | Lonche de huevito
-- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
-- **Título sugerido:** FUE MALA IDEA METERME A OME TV BORRACHO CON JELTY NO CREERAS LO QUE PASO... | Lonche de huevito
-- **Texto en pantalla:** FUE MALA IDEA METERME A OME TV BORRACHO CON JELTY NO CREERAS LO QUE PA
-- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=lBBOJoBfC_0
-
 ### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
 - **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -138,16 +87,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Yeferson Cossio. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=qlWNySfPuy0
-
-### WESTCOL arranca el DÍA 8 del NAVIGANG y el CHAT | Mejores Clips en Español de Just Chatting
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** WESTCOL arranca el DÍA 8 del NAVIGANG y el CHAT | Mejores Clips en Español de Just Chatting
-- **Texto en pantalla:** WESTCOL arranca el DÍA 8 del NAVIGANG y el CHAT | Mejores Clips en Esp
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=cWPlvOSgFLw
 
 ### DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
