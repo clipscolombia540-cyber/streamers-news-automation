@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 18/12/2026 11:37 PM (hora de Colombia)
+Actualizado: 19/12/2026 06:43 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 5.
+Clips incluidos: 7.
 Noticias recientes: 4.
-Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente por verificar: 1.
+Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 3, Emergente por verificar: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -17,18 +17,49 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente
 - Canal que publico: RecopilacionesTYK
 - Publicado: 17/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 5.456
+- Vistas reportadas por YouTube: 5.683
 - Puntaje heurístico de interés: 8
 - Enlace directo: https://www.youtube.com/watch?v=-Ux8RevGwK0
+
+### WILLITO VUELVE HACER FELIZ DEJO LA DEPRESION PERO REGRESO A LOS CASINOS CON SOYPAN Y JELTY | Lonche
+- Categoria: Clip de terceros
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: La Lonchiza
+- Publicado: 17/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 29.658
+- Puntaje heurístico de interés: 6
+- Enlace directo: https://www.youtube.com/watch?v=8DP2WXUVGYQ
+
+### FUIMOS A ESQUIAR CON WILLITO Y SOYPAN PERO NO CREERAS LO QUE PASO AL BAJAR LA GRAN MONTAÑA | Lonche
+- Categoria: Clip de terceros
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: La Lonchiza
+- Publicado: 18/12/2026 06:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 2.865
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=iHOOu3NSMXQ
+
+### CONOCIENDO LA BOMBONERA EN ARGENTINA POR PRIMERA VEZ CON TOMAS MAZZA Y REY DE LA CITY
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: La Ganga Clips
+- Creador relacionado en el título: Rey de la City
+- Canal que publico: La Ganga Clips
+- Publicado: 17/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 27.671
+- Puntaje heurístico de interés: 6
+- Enlace directo: https://www.youtube.com/watch?v=vtbG_OLwdKM
 
 ### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Yeferson Cossio Clips
 - Creador relacionado en el título: Yeferson Cossio
 - Canal que publico: Yeferson Cossio Clips
-- Publicado: 18/12/2026 01:00 PM
+- Publicado: 18/12/2026 12:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 12.892
+- Vistas reportadas por YouTube: 16.999
 - Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=qlWNySfPuy0
 
@@ -39,20 +70,9 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente
 - Canal que publico: Reydelacityclips
 - Publicado: 18/12/2026 10:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 254
+- Vistas reportadas por YouTube: 276
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=re1JJ-DTNYg
-
-### MI CUMPLEAÑOS EN UNA GRANJA CON LA GANGA | REYDELACITY
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
-- Publicado: 17/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 486
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=_7M4slx79B8
 
 ### MEJORES MOMENTOS DE KICK COLOMBIA | NOVIEMBRE 2026
 - Categoria: Emergente por verificar
@@ -60,7 +80,7 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente
 - Canal que publico: Chimbonauta
 - Publicado: 18/12/2026 12:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.306
+- Vistas reportadas por YouTube: 1.544
 - Puntaje heurístico de interés: 5
 - Enlace directo: https://www.youtube.com/watch?v=shI2_64oDug
 
@@ -77,6 +97,36 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=-Ux8RevGwK0
+
+### WILLITO VUELVE HACER FELIZ DEJO LA DEPRESION PERO REGRESO A LOS CASINOS CON SOYPAN Y JELTY | Lonche
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** WILLITO VUELVE HACER FELIZ DEJO LA DEPRESION PERO REGRESO A LOS CASINOS CON SOYPAN Y JELTY | Lonche
+- **Texto en pantalla:** WILLITO VUELVE HACER FELIZ DEJO LA DEPRESION PERO REGRESO A LOS CASINO
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=8DP2WXUVGYQ
+
+### FUIMOS A ESQUIAR CON WILLITO Y SOYPAN PERO NO CREERAS LO QUE PASO AL BAJAR LA GRAN MONTAÑA | Lonche
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** FUIMOS A ESQUIAR CON WILLITO Y SOYPAN PERO NO CREERAS LO QUE PASO AL BAJAR LA GRAN MONTAÑA | Lonche
+- **Texto en pantalla:** FUIMOS A ESQUIAR CON WILLITO Y SOYPAN PERO NO CREERAS LO QUE PASO AL B
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=iHOOu3NSMXQ
+
+### CONOCIENDO LA BOMBONERA EN ARGENTINA POR PRIMERA VEZ CON TOMAS MAZZA Y REY DE LA CITY
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** CONOCIENDO LA BOMBONERA EN ARGENTINA POR PRIMERA VEZ CON TOMAS MAZZA Y REY DE LA CITY
+- **Texto en pantalla:** CONOCIENDO LA BOMBONERA EN ARGENTINA POR PRIMERA VEZ CON TOMAS MAZZA Y
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=vtbG_OLwdKM
 
 ### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
 - **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
@@ -97,16 +147,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=re1JJ-DTNYg
-
-### MI CUMPLEAÑOS EN UNA GRANJA CON LA GANGA | REYDELACITY
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** MI CUMPLEAÑOS EN UNA GRANJA CON LA GANGA | REYDELACITY
-- **Texto en pantalla:** MI CUMPLEAÑOS EN UNA GRANJA CON LA GANGA | REYDELACITY
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=_7M4slx79B8
 
 ### MEJORES MOMENTOS DE KICK COLOMBIA | NOVIEMBRE 2026
 - **Gancho A:** ¿Ya habías visto este momento de Emergente: Chimbonauta? 👀
@@ -145,7 +185,7 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
-- **¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita EliteCraft 4** (candidata por revisar) — última detección: 2026-12-18
+- **¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita EliteCraft 4** (candidata por revisar) — última detección: 2026-12-19
   - https://www.youtube.com/watch?v=-Ux8RevGwK0
 - **The Best Moments of the Idiots in Minecraft Murder Mystery** (candidata por revisar) — última detección: 2026-12-17
   - https://www.youtube.com/watch?v=ihDhc8axamc
