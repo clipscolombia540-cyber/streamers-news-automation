@@ -1,35 +1,15 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 19/12/2026 04:01 PM (hora de Colombia)
+Actualizado: 19/12/2026 07:36 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 6.
-Noticias recientes: 2.
-Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4.
+Clips incluidos: 2.
+Noticias recientes: 3.
+Distribución por categoría: Cuenta de clips: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
-
-### ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos EliteCraft 4
-- Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos Minecraft
-- Canal que publico: RecopilacionesTYK
-- Publicado: 17/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 5.983
-- Puntaje heurístico de interés: 8
-- Enlace directo: https://www.youtube.com/watch?v=-Ux8RevGwK0
-
-### 😡CAREHUEVO ES MUY FOMI PARCE 😂 Corre como Perr* 🤣 - Momentos Divertidos de Mr Stiven #ff #freefire
-- Categoria: Clip de terceros
-- Creador/canal detectado: MrStivenTC
-- Canal que publico: INMORTAL FF
-- Publicado: 17/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 7.302
-- Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=vvRSQCF8tf4
 
 ### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
 - Categoria: Cuenta de clips
@@ -38,20 +18,9 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4.
 - Canal que publico: Yeferson Cossio Clips
 - Publicado: 18/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 20.614
+- Vistas reportadas por YouTube: 22.289
 - Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=qlWNySfPuy0
-
-### WESTCOL arranca el DÍA 8 del NAVIGANG y el CHAT | Mejores Clips en Español de Just Chatting
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: CLIPAZOS
-- Creador relacionado en el título: Westcol
-- Canal que publico: CLIPAZOS
-- Publicado: 17/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=cWPlvOSgFLw
 
 ### DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
 - Categoria: Cuenta de clips
@@ -60,44 +29,13 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4.
 - Canal que publico: Reydelacityclips
 - Publicado: 18/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 292
+- Vistas reportadas por YouTube: 316
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=re1JJ-DTNYg
-
-### MI CUMPLEAÑOS EN UNA GRANJA CON LA GANGA | REYDELACITY
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
-- Publicado: 17/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 584
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=_7M4slx79B8
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
-
-### ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos EliteCraft 4
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos EliteCraft 4
-- **Texto en pantalla:** ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos Elite
-- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=-Ux8RevGwK0
-
-### 😡CAREHUEVO ES MUY FOMI PARCE 😂 Corre como Perr* 🤣 - Momentos Divertidos de Mr Stiven #ff #freefire
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** 😡CAREHUEVO ES MUY FOMI PARCE 😂 Corre como Perr* 🤣 - Momentos Divertidos de Mr Stiven #ff #freefire
-- **Texto en pantalla:** 😡CAREHUEVO ES MUY FOMI PARCE 😂 Corre como Perr* 🤣 - Momentos Divertido
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=vvRSQCF8tf4
 
 ### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
 - **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
@@ -109,16 +47,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=qlWNySfPuy0
 
-### WESTCOL arranca el DÍA 8 del NAVIGANG y el CHAT | Mejores Clips en Español de Just Chatting
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** WESTCOL arranca el DÍA 8 del NAVIGANG y el CHAT | Mejores Clips en Español de Just Chatting
-- **Texto en pantalla:** WESTCOL arranca el DÍA 8 del NAVIGANG y el CHAT | Mejores Clips en Esp
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=cWPlvOSgFLw
-
 ### DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -129,20 +57,11 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=re1JJ-DTNYg
 
-### MI CUMPLEAÑOS EN UNA GRANJA CON LA GANGA | REYDELACITY
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** MI CUMPLEAÑOS EN UNA GRANJA CON LA GANGA | REYDELACITY
-- **Texto en pantalla:** MI CUMPLEAÑOS EN UNA GRANJA CON LA GANGA | REYDELACITY
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=_7M4slx79B8
-
 ## Noticias y contexto
 
+- **[Creadores] ¡Se destapó! Yeferson Cossio contó por qué terminó con Carolina Gómez tras cuatro años - Minuto30** — 19/12/2026 07:23 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJzdl8yb0c2cTdZMnFwZWhVVjhEVmRUdlB1M19wbW5QRWRnNFRSdG9VUE5RTF9vXzc4RGRPc1hmbVdjNUdOMXZTdGIxY0VjOWNLTnk4SmVRUVdoeXVPaVNNYklWUU01U0xLWUxuek53ekdZYUo3MmZBVERHY0djazNiaTAxc0wyb1l2YmV1M3F5eXhKSUt5MW1jOWRaTEk1ZFdnR1dKd0dDbEVsODFVdklMTVFFODMxS1E?oc=5)
+- **[Creadores] Robert Farah propuso a Pautips, Julieta y Emmanuel partir los $ 200 millones de MasterChef - Minuto60** — 19/12/2026 05:12 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSDIxeUgyb08wUmtJaUFtQW1tSGF5NGV0NXVfRDY4T2EyQzB2SUc5aGozVUhGSGRoU0VEQlR3Snhlcm5XeVNFSDR1TWtFYmFtUDdfYzNHZkMtUDNJT3JndmxyamNSV0wwZUpmWTBFbm5MbTJOZVd1NVdJVW13YnZ1Y3B6QkF4b0lOUzFva2RwNkRPVHZHdnpIOE1ZUjI0UVFmSTB5OHhzS05PNzFIWnRvdE5YMkR1UQ?oc=5)
 - **[Creadores] Doña Alegría arremete contra Yeferson Cossio tras polémica con Poncho de Nigris - EXA FM** — 18/12/2026 03:45 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmx5OWdwZnRIQURHZ2pKdG5QekNaZ29MRFVlajNZeGR1SmUxZk1pT05fTzFzSTlQZmF3Z0xJOW5pR0stbnVWTlFPVW1GYmgwMkJwek9oQlowQmprUGVoa1lVRnNKTHYxU2gtakZEb3pJSFRoNEdOMVZndkdHLWlMTVNUanpRWUNZUE8ySjlBUlVnV0M4NXFkSVhla0h4WDBSaXcxSWJMQW8xOHNDbzlucmJSVTFaYmlia0l3VnZOVE5ndw?oc=5)
-- **[Creadores] ¿La extraña? Yeferson Cossio reveló detalles de su ruptura de Carolina Gómez - LOS40** — 18/12/2026 02:27 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXZVbnFoNWo3QnBINlVTMkp6QWRpVFpuQmhKcWRJcVF2Wjhqc0VQMmUxRlBqUi14ZGFjelV6SW9qUzdZYmgtMlZfamg5clU4ZUlkUGU0aWRPMTB0VWFXYTJTVXNFdElyTTJLZGcxWFRlbjNoYXRiMExzcEotWnkzQW1qa0lUd2Z1cEtQVlBUNlVYeFBWdThNTVFSTkZMZXdCWHVuLUxzblo3MTjSAb8BQVVfeXFMTkRQQjBhNi1uc0hvdm5NX3hjdGJsT05SUU5qSEkySWFoVTdIUnptOUhFaHZkU2JhLWtBeEdkdi05bXBEa0o3SmltTHd5SUJuMHVNb0pidnQzTFp0bXhIekhJOURQUVRleWhIREJ2VnpubjJWemdWNTB0X3VaRk5PWFNPTDhEMWNGUFBYRm13LVhWWHpsMTAxSTZXQ2NxRlpBa3NzNW9FOWNVQ3FoUkhPaktDMGVxMldJb2JZdi0xRE0?oc=5)
 
 ## Creadores principales vigilados
 
