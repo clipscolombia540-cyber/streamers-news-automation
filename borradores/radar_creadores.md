@@ -1,26 +1,15 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 19/12/2026 07:36 PM (hora de Colombia)
+Actualizado: 20/12/2026 02:47 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 2.
-Noticias recientes: 3.
-Distribución por categoría: Cuenta de clips: 2.
+Clips incluidos: 1.
+Noticias recientes: 4.
+Distribución por categoría: Cuenta de clips: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
-
-### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Yeferson Cossio Clips
-- Creador relacionado en el título: Yeferson Cossio
-- Canal que publico: Yeferson Cossio Clips
-- Publicado: 18/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 22.289
-- Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=qlWNySfPuy0
 
 ### DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
 - Categoria: Cuenta de clips
@@ -29,23 +18,13 @@ Distribución por categoría: Cuenta de clips: 2.
 - Canal que publico: Reydelacityclips
 - Publicado: 18/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 316
+- Vistas reportadas por YouTube: 372
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=re1JJ-DTNYg
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
-
-### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
-- **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Yeferson Cossio.
-- **Título sugerido:** RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
-- **Texto en pantalla:** RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yef
-- **Descripción:** Fragmento relacionado con Yeferson Cossio. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=qlWNySfPuy0
 
 ### DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -59,6 +38,7 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 ## Noticias y contexto
 
+- **[Creadores] Yina Calderon y La Valdiri: Pelea, altura, edad y diferencia de peso - TuNota** — 19/12/2026 09:12 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMibEFVX3lxTE4xMWxQRDNCYm1QbnRyMjN0Q0FGZlp0azJGZ2hlOF9jbHpMS2RxUjNfUEx5SDJXTkoxYzMtODhOZURTa05YNC0yTkQxdkg2eDlpbGxXV2lSaW95SmZqQWFUWlFSRVVVei1oMXJZcw?oc=5)
 - **[Creadores] ¡Se destapó! Yeferson Cossio contó por qué terminó con Carolina Gómez tras cuatro años - Minuto30** — 19/12/2026 07:23 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJzdl8yb0c2cTdZMnFwZWhVVjhEVmRUdlB1M19wbW5QRWRnNFRSdG9VUE5RTF9vXzc4RGRPc1hmbVdjNUdOMXZTdGIxY0VjOWNLTnk4SmVRUVdoeXVPaVNNYklWUU01U0xLWUxuek53ekdZYUo3MmZBVERHY0djazNiaTAxc0wyb1l2YmV1M3F5eXhKSUt5MW1jOWRaTEk1ZFdnR1dKd0dDbEVsODFVdklMTVFFODMxS1E?oc=5)
 - **[Creadores] Robert Farah propuso a Pautips, Julieta y Emmanuel partir los $ 200 millones de MasterChef - Minuto60** — 19/12/2026 05:12 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSDIxeUgyb08wUmtJaUFtQW1tSGF5NGV0NXVfRDY4T2EyQzB2SUc5aGozVUhGSGRoU0VEQlR3Snhlcm5XeVNFSDR1TWtFYmFtUDdfYzNHZkMtUDNJT3JndmxyamNSV0wwZUpmWTBFbm5MbTJOZVd1NVdJVW13YnZ1Y3B6QkF4b0lOUzFva2RwNkRPVHZHdnpIOE1ZUjI0UVFmSTB5OHhzS05PNzFIWnRvdE5YMkR1UQ?oc=5)
 - **[Creadores] Doña Alegría arremete contra Yeferson Cossio tras polémica con Poncho de Nigris - EXA FM** — 18/12/2026 03:45 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmx5OWdwZnRIQURHZ2pKdG5QekNaZ29MRFVlajNZeGR1SmUxZk1pT05fTzFzSTlQZmF3Z0xJOW5pR0stbnVWTlFPVW1GYmgwMkJwek9oQlowQmprUGVoa1lVRnNKTHYxU2gtakZEb3pJSFRoNEdOMVZndkdHLWlMTVNUanpRWUNZUE8ySjlBUlVnV0M4NXFkSVhla0h4WDBSaXcxSWJMQW8xOHNDbzlucmJSVTFaYmlia0l3VnZOVE5ndw?oc=5)
