@@ -1,15 +1,56 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 20/12/2026 02:47 AM (hora de Colombia)
+Actualizado: 20/12/2026 09:11 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 1.
+Clips incluidos: 5.
 Noticias recientes: 4.
-Distribución por categoría: Cuenta de clips: 1.
+Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
+
+### ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos EliteCraft 4
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos Minecraft
+- Canal que publico: RecopilacionesTYK
+- Publicado: 18/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 6.183
+- Puntaje heurístico de interés: 8
+- Enlace directo: https://www.youtube.com/watch?v=-Ux8RevGwK0
+
+### WILLITO VUELVE HACER FELIZ DEJO LA DEPRESION PERO REGRESO A LOS CASINOS CON SOYPAN Y JELTY | Lonche
+- Categoria: Clip de terceros
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: La Lonchiza
+- Publicado: 18/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 61.937
+- Puntaje heurístico de interés: 6
+- Enlace directo: https://www.youtube.com/watch?v=8DP2WXUVGYQ
+
+### FUIMOS A ESQUIAR CON WILLITO Y SOYPAN PERO NO CREERAS LO QUE PASO AL BAJAR LA GRAN MONTAÑA | Lonche
+- Categoria: Clip de terceros
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: La Lonchiza
+- Publicado: 19/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 5.335
+- Puntaje heurístico de interés: 4
+- Enlace directo: https://www.youtube.com/watch?v=iHOOu3NSMXQ
+
+### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Yeferson Cossio Clips
+- Creador relacionado en el título: Yeferson Cossio
+- Canal que publico: Yeferson Cossio Clips
+- Publicado: 19/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 26.575
+- Puntaje heurístico de interés: 6
+- Enlace directo: https://www.youtube.com/watch?v=qlWNySfPuy0
 
 ### DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
 - Categoria: Cuenta de clips
@@ -18,13 +59,53 @@ Distribución por categoría: Cuenta de clips: 1.
 - Canal que publico: Reydelacityclips
 - Publicado: 18/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 372
+- Vistas reportadas por YouTube: 413
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=re1JJ-DTNYg
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
+
+### ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos EliteCraft 4
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
+- **Título sugerido:** ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos EliteCraft 4
+- **Texto en pantalla:** ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos Elite
+- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=-Ux8RevGwK0
+
+### WILLITO VUELVE HACER FELIZ DEJO LA DEPRESION PERO REGRESO A LOS CASINOS CON SOYPAN Y JELTY | Lonche
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** WILLITO VUELVE HACER FELIZ DEJO LA DEPRESION PERO REGRESO A LOS CASINOS CON SOYPAN Y JELTY | Lonche
+- **Texto en pantalla:** WILLITO VUELVE HACER FELIZ DEJO LA DEPRESION PERO REGRESO A LOS CASINO
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=8DP2WXUVGYQ
+
+### FUIMOS A ESQUIAR CON WILLITO Y SOYPAN PERO NO CREERAS LO QUE PASO AL BAJAR LA GRAN MONTAÑA | Lonche
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** FUIMOS A ESQUIAR CON WILLITO Y SOYPAN PERO NO CREERAS LO QUE PASO AL BAJAR LA GRAN MONTAÑA | Lonche
+- **Texto en pantalla:** FUIMOS A ESQUIAR CON WILLITO Y SOYPAN PERO NO CREERAS LO QUE PASO AL B
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=iHOOu3NSMXQ
+
+### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
+- **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Yeferson Cossio.
+- **Título sugerido:** RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
+- **Texto en pantalla:** RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yef
+- **Descripción:** Fragmento relacionado con Yeferson Cossio. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=qlWNySfPuy0
 
 ### DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -63,7 +144,7 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
-- **¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita EliteCraft 4** (candidata por revisar) — última detección: 2026-12-19
+- **¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita EliteCraft 4** (candidata por revisar) — última detección: 2026-12-20
   - https://www.youtube.com/watch?v=-Ux8RevGwK0
 - **The Best Moments of the Idiots in Minecraft Murder Mystery** (candidata por revisar) — última detección: 2026-12-17
   - https://www.youtube.com/watch?v=ihDhc8axamc
