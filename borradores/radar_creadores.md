@@ -1,54 +1,34 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 20/12/2026 09:11 AM (hora de Colombia)
+Actualizado: 20/12/2026 02:52 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 5.
-Noticias recientes: 4.
-Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 2.
+Clips incluidos: 3.
+Noticias recientes: 5.
+Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos EliteCraft 4
+### Legion RG, Ruben Salazar - Traigo Lonche (Video Oficial)
 - Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos Minecraft
-- Canal que publico: RecopilacionesTYK
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: Legion RG TV
 - Publicado: 18/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 6.183
+- Vistas reportadas por YouTube: 107.934
 - Puntaje heurístico de interés: 8
-- Enlace directo: https://www.youtube.com/watch?v=-Ux8RevGwK0
-
-### WILLITO VUELVE HACER FELIZ DEJO LA DEPRESION PERO REGRESO A LOS CASINOS CON SOYPAN Y JELTY | Lonche
-- Categoria: Clip de terceros
-- Creador/canal detectado: Lonche de Huevito
-- Canal que publico: La Lonchiza
-- Publicado: 18/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 61.937
-- Puntaje heurístico de interés: 6
-- Enlace directo: https://www.youtube.com/watch?v=8DP2WXUVGYQ
-
-### FUIMOS A ESQUIAR CON WILLITO Y SOYPAN PERO NO CREERAS LO QUE PASO AL BAJAR LA GRAN MONTAÑA | Lonche
-- Categoria: Clip de terceros
-- Creador/canal detectado: Lonche de Huevito
-- Canal que publico: La Lonchiza
-- Publicado: 19/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 5.335
-- Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=iHOOu3NSMXQ
+- Enlace directo: https://www.youtube.com/watch?v=gwEcI2Fr4qA
 
 ### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Yeferson Cossio Clips
 - Creador relacionado en el título: Yeferson Cossio
 - Canal que publico: Yeferson Cossio Clips
-- Publicado: 19/12/2026 07:00 PM
+- Publicado: 18/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 26.575
+- Vistas reportadas por YouTube: 27.040
 - Puntaje heurístico de interés: 6
 - Enlace directo: https://www.youtube.com/watch?v=qlWNySfPuy0
 
@@ -59,7 +39,7 @@ Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 2.
 - Canal que publico: Reydelacityclips
 - Publicado: 18/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 413
+- Vistas reportadas por YouTube: 471
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=re1JJ-DTNYg
 
@@ -67,35 +47,15 @@ Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 2.
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos EliteCraft 4
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos EliteCraft 4
-- **Texto en pantalla:** ¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita | Mejores Momentos Elite
-- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=-Ux8RevGwK0
-
-### WILLITO VUELVE HACER FELIZ DEJO LA DEPRESION PERO REGRESO A LOS CASINOS CON SOYPAN Y JELTY | Lonche
+### Legion RG, Ruben Salazar - Traigo Lonche (Video Oficial)
 - **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
-- **Título sugerido:** WILLITO VUELVE HACER FELIZ DEJO LA DEPRESION PERO REGRESO A LOS CASINOS CON SOYPAN Y JELTY | Lonche
-- **Texto en pantalla:** WILLITO VUELVE HACER FELIZ DEJO LA DEPRESION PERO REGRESO A LOS CASINO
+- **Título sugerido:** Legion RG, Ruben Salazar - Traigo Lonche (Video Oficial)
+- **Texto en pantalla:** Legion RG, Ruben Salazar - Traigo Lonche (Video Oficial)
 - **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=8DP2WXUVGYQ
-
-### FUIMOS A ESQUIAR CON WILLITO Y SOYPAN PERO NO CREERAS LO QUE PASO AL BAJAR LA GRAN MONTAÑA | Lonche
-- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
-- **Título sugerido:** FUIMOS A ESQUIAR CON WILLITO Y SOYPAN PERO NO CREERAS LO QUE PASO AL BAJAR LA GRAN MONTAÑA | Lonche
-- **Texto en pantalla:** FUIMOS A ESQUIAR CON WILLITO Y SOYPAN PERO NO CREERAS LO QUE PASO AL B
-- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=iHOOu3NSMXQ
+- **Fuente original:** https://www.youtube.com/watch?v=gwEcI2Fr4qA
 
 ### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
 - **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
@@ -119,6 +79,7 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 ## Noticias y contexto
 
+- **[Creadores] Valentino Lázaro explica por qué no quiere una amistad con Juanda Caribe tras el 'reality': "No me interesa" - Infobae** — 20/12/2026 11:17 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWndMaDh1VjYxYXZpeG1qUWRPWDRCYi1mSG1IaVd2NjRMSm5abEJ1U0Z1V1doVXdjaWt3bFZta2Rrak1xZEgwNjB4ZExfSXdFY0JnTGRyNmJmcmdObzJqMFRWeXhTSG94VVVzMzYtd2JkRUJ3VF9vUURGTlhOWGVzU2luMElRUDJsQ3NJbVZXU0JQdUVfRnNJYWFEWUlBdDU4UnIxcUl2bXl1YWdFNW5idzRhbFA0NnljWmVIOXhyOUx5QjBDY0lLVlJxOHhJai1zZ2RBekt0UUpGZFJrekNJWFJ30gH8AUFVX3lxTE1HNXEyTUhUVDlrLUM0cUhiOXRKRm1weDZzT3pTeFpMbUV6OTIyNkZRVWkxODl5ZGFYaXNiN19PYmxlOFQwNWhLMVRpTTUwNkxZWnFjVGl6RDZIb2JCQ1l0X2p2VVpDbDZ4c015cTQ4V3U2Z2pUV251TTZ0c0ZBX09hLWdNNkdoVTV0WUVadWFndDVpbUI4dVl2a1FlUlA0dDZGZ01kaFkxY2lqVXRveFZtOFROOEVycGFWaFVxRmdsVlBCRm9fdF81NVBWd1oxdkxjaDZic2hDYXgyRFppcWx6WjgxRjdJS1NOWHkxV0VZa2Fwbk9RU3k0ajlTQQ?oc=5)
 - **[Creadores] Yina Calderon y La Valdiri: Pelea, altura, edad y diferencia de peso - TuNota** — 19/12/2026 09:12 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMibEFVX3lxTE4xMWxQRDNCYm1QbnRyMjN0Q0FGZlp0azJGZ2hlOF9jbHpMS2RxUjNfUEx5SDJXTkoxYzMtODhOZURTa05YNC0yTkQxdkg2eDlpbGxXV2lSaW95SmZqQWFUWlFSRVVVei1oMXJZcw?oc=5)
 - **[Creadores] ¡Se destapó! Yeferson Cossio contó por qué terminó con Carolina Gómez tras cuatro años - Minuto30** — 19/12/2026 07:23 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJzdl8yb0c2cTdZMnFwZWhVVjhEVmRUdlB1M19wbW5QRWRnNFRSdG9VUE5RTF9vXzc4RGRPc1hmbVdjNUdOMXZTdGIxY0VjOWNLTnk4SmVRUVdoeXVPaVNNYklWUU01U0xLWUxuek53ekdZYUo3MmZBVERHY0djazNiaTAxc0wyb1l2YmV1M3F5eXhKSUt5MW1jOWRaTEk1ZFdnR1dKd0dDbEVsODFVdklMTVFFODMxS1E?oc=5)
 - **[Creadores] Robert Farah propuso a Pautips, Julieta y Emmanuel partir los $ 200 millones de MasterChef - Minuto60** — 19/12/2026 05:12 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSDIxeUgyb08wUmtJaUFtQW1tSGF5NGV0NXVfRDY4T2EyQzB2SUc5aGozVUhGSGRoU0VEQlR3Snhlcm5XeVNFSDR1TWtFYmFtUDdfYzNHZkMtUDNJT3JndmxyamNSV0wwZUpmWTBFbm5MbTJOZVd1NVdJVW13YnZ1Y3B6QkF4b0lOUzFva2RwNkRPVHZHdnpIOE1ZUjI0UVFmSTB5OHhzS05PNzFIWnRvdE5YMkR1UQ?oc=5)
