@@ -1,6 +1,17 @@
 {
-  "actualizado": "2026-12-21T09:42:08.621930-05:00",
+  "actualizado": "2026-12-21T17:53:31.937788-05:00",
   "series": [
+    {
+      "nombre": "Naim \"TENEMOS QUE HABLAR\". Esta es la verdad sobre todo",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-21T17:53:31.937788-05:00",
+      "ultima_deteccion": "2026-12-21T17:53:31.937788-05:00",
+      "canal_muestra": "Naim darrechi clip",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=NvVAZtp1oMA"
+      ]
+    },
     {
       "nombre": "¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita EliteCraft 4",
       "tipo": "serie_o_tema_candidato",
