@@ -1,68 +1,34 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 20/12/2026 06:13 PM (hora de Colombia)
+Actualizado: 20/12/2026 11:52 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 2.
-Noticias recientes: 4.
-Distribución por categoría: Cuenta de clips: 2.
+Clips incluidos: 0.
+Noticias recientes: 5.
+Distribución por categoría: sin clips.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Yeferson Cossio Clips
-- Creador relacionado en el título: Yeferson Cossio
-- Canal que publico: Yeferson Cossio Clips
-- Publicado: 18/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 27.623
-- Puntaje heurístico de interés: 6
-- Enlace directo: https://www.youtube.com/watch?v=qlWNySfPuy0
+No se encontraron videos con fechas verificables dentro de las ultimas 48 horas.
 
-### DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
-- Publicado: 18/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 556
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=re1JJ-DTNYg
+Esto no demuestra que no existan videos nuevos.
+Revisa los registros del workflow para conocer los descartes.
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
-- **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Yeferson Cossio.
-- **Título sugerido:** RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yeferson Cossio
-- **Texto en pantalla:** RESPONDIENDO PREGUNTAS DE LA MANSION VIP CON CINTIA 🤔EXPERIENCIA | Yef
-- **Descripción:** Fragmento relacionado con Yeferson Cossio. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=qlWNySfPuy0
-
-### DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
-- **Texto en pantalla:** DISFRUTAMOS DE LA GRANJA DE BORREGO CON LA GANGA| REYDELACITY
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=re1JJ-DTNYg
+No hay clips para generar borradores en esta ejecución.
 
 ## Noticias y contexto
 
+- **[Creadores] ¿Quién es Ronald Moscoso, el esposo de Pautips, la ganadora de MasterChef Celebrity? - Minuto60** — 20/12/2026 10:46 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmVPS01KOXVMVU96Qk1OZThVam9Sdml6djRIQ1JRNS1vUVZpODVEUElGUi1TdFk5elFEV09YZk5CSl9kZHQ4T1ZKTVJ4Tmdxc2pPUGlmUUxCS2tGTHBmb1ZmcDR2bmZOQjBpdnktZ1phUDJRZXAxWVNjMGpfaTJya1VJOGhPbmdmcHVHcm52U2d6ZzJsbFprY1BBQ2ZOV0I5YmNOWEloblNBc0c4N3lWV1NwWQ?oc=5)
+- **[Creadores] Final de MasterChef Celebrity 2026: así ganó Pautips el trofeo y los $ 200 millones - Minuto60** — 20/12/2026 08:37 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNzFUbFJDYUxCNGh2eF9oOGdjcUVJUjB6MUlTOFhqWEVoWXhlbF9GSXB1VTY4T0ZDZUlsMDRac2lsUXRwNlZtV0FqZVlzejJhZ3Zfb0NkN20tSjZpLXMzZThEN0dsWHVVaktYVlNYRzdvbGhKaUo1VWF6UHYwZXlSbVg4QjZOQWdBSFNlSUkzT1VkbHV3UzF4dDBDZzVaOTNRd09mTkZEc0ZqejNfQUZVcmVlY21GNWVucnFN?oc=5)
 - **[Creadores] Valentino Lázaro explica por qué no quiere una amistad con Juanda Caribe tras el 'reality': "No me interesa" - Infobae** — 20/12/2026 11:17 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWndMaDh1VjYxYXZpeG1qUWRPWDRCYi1mSG1IaVd2NjRMSm5abEJ1U0Z1V1doVXdjaWt3bFZta2Rrak1xZEgwNjB4ZExfSXdFY0JnTGRyNmJmcmdObzJqMFRWeXhTSG94VVVzMzYtd2JkRUJ3VF9vUURGTlhOWGVzU2luMElRUDJsQ3NJbVZXU0JQdUVfRnNJYWFEWUlBdDU4UnIxcUl2bXl1YWdFNW5idzRhbFA0NnljWmVIOXhyOUx5QjBDY0lLVlJxOHhJai1zZ2RBekt0UUpGZFJrekNJWFJ30gH8AUFVX3lxTE1HNXEyTUhUVDlrLUM0cUhiOXRKRm1weDZzT3pTeFpMbUV6OTIyNkZRVWkxODl5ZGFYaXNiN19PYmxlOFQwNWhLMVRpTTUwNkxZWnFjVGl6RDZIb2JCQ1l0X2p2VVpDbDZ4c015cTQ4V3U2Z2pUV251TTZ0c0ZBX09hLWdNNkdoVTV0WUVadWFndDVpbUI4dVl2a1FlUlA0dDZGZ01kaFkxY2lqVXRveFZtOFROOEVycGFWaFVxRmdsVlBCRm9fdF81NVBWd1oxdkxjaDZic2hDYXgyRFppcWx6WjgxRjdJS1NOWHkxV0VZa2Fwbk9RU3k0ajlTQQ?oc=5)
 - **[Creadores] Yina Calderon y La Valdiri: Pelea, altura, edad y diferencia de peso - TuNota** — 19/12/2026 09:12 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMibEFVX3lxTE4xMWxQRDNCYm1QbnRyMjN0Q0FGZlp0azJGZ2hlOF9jbHpMS2RxUjNfUEx5SDJXTkoxYzMtODhOZURTa05YNC0yTkQxdkg2eDlpbGxXV2lSaW95SmZqQWFUWlFSRVVVei1oMXJZcw?oc=5)
 - **[Creadores] ¡Se destapó! Yeferson Cossio contó por qué terminó con Carolina Gómez tras cuatro años - Minuto30** — 19/12/2026 07:23 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJzdl8yb0c2cTdZMnFwZWhVVjhEVmRUdlB1M19wbW5QRWRnNFRSdG9VUE5RTF9vXzc4RGRPc1hmbVdjNUdOMXZTdGIxY0VjOWNLTnk4SmVRUVdoeXVPaVNNYklWUU01U0xLWUxuek53ekdZYUo3MmZBVERHY0djazNiaTAxc0wyb1l2YmV1M3F5eXhKSUt5MW1jOWRaTEk1ZFdnR1dKd0dDbEVsODFVdklMTVFFODMxS1E?oc=5)
-- **[Creadores] Robert Farah propuso a Pautips, Julieta y Emmanuel partir los $ 200 millones de MasterChef - Minuto60** — 19/12/2026 05:12 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSDIxeUgyb08wUmtJaUFtQW1tSGF5NGV0NXVfRDY4T2EyQzB2SUc5aGozVUhGSGRoU0VEQlR3Snhlcm5XeVNFSDR1TWtFYmFtUDdfYzNHZkMtUDNJT3JndmxyamNSV0wwZUpmWTBFbm5MbTJOZVd1NVdJVW13YnZ1Y3B6QkF4b0lOUzFva2RwNkRPVHZHdnpIOE1ZUjI0UVFmSTB5OHhzS05PNzFIWnRvdE5YMkR1UQ?oc=5)
 
 ## Creadores principales vigilados
 
