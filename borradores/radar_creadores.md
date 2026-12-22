@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 21/12/2026 05:53 PM (hora de Colombia)
+Actualizado: 22/12/2026 01:07 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 2.
-Noticias recientes: 5.
-Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 1.
+Clips incluidos: 7.
+Noticias recientes: 0.
+Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 3, Influencer de respaldo: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -17,9 +17,41 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 1.
 - Canal que publico: Naim darrechi clip
 - Publicado: 21/12/2026 11:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.450
+- Vistas reportadas por YouTube: 2.843
 - Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=NvVAZtp1oMA
+
+### Westcol PICKING UP CHICKS in ARGENTINA with Tomas Mazza & Chanty
+- Categoria: Clip de terceros
+- Creador/canal detectado: Westcol
+- Canal que publico: Stream Stars
+- Publicado: 20/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 2.745
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=WIJoxpWrznk
+
+### Medellín #mrstiventc #gosh #clips #streamer #colombia #viral
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: JuliClipBox
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: JuliClipBox
+- Publicado: 22/12/2026 12:09 AM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 5
+- Enlace directo: https://www.youtube.com/watch?v=VRulpr_oyBY
+
+### Accidente #mrstiventc #gosh #clips #streamer #colombia #viral
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: JuliClipBox
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: JuliClipBox
+- Publicado: 22/12/2026 12:08 AM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 5
+- Enlace directo: https://www.youtube.com/watch?v=fNq5zNO4KyQ
 
 ### WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
 - Categoria: Cuenta de clips
@@ -27,9 +59,29 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 1.
 - Canal que publico: Lonche de Huevito Clips
 - Publicado: 21/12/2026 03:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 2
+- Vistas reportadas por YouTube: 4
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=TjWOV1v-W2s
+
+### GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
+- Categoria: Influencer de respaldo
+- Creador/canal detectado: Pautips
+- Canal que publico: Pautips
+- Publicado: 21/12/2026 08:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 64.933
+- Puntaje heurístico de interés: 6
+- Enlace directo: https://www.youtube.com/watch?v=oMhus_ekNYM
+
+### QUÉ PASÓ ENTRE Carolina Gómez y YEFERSON COSSIO REVELAN TODO | Katy Cardona | Carolina Gómez
+- Categoria: Influencer de respaldo
+- Creador/canal detectado: Yeferson Cossio
+- Canal que publico: Katy Cardona YT
+- Publicado: 22/12/2026 12:00 AM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 353
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=Vy9zyAow-QM
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
@@ -45,6 +97,36 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=NvVAZtp1oMA
 
+### Westcol PICKING UP CHICKS in ARGENTINA with Tomas Mazza & Chanty
+- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Westcol.
+- **Título sugerido:** Westcol PICKING UP CHICKS in ARGENTINA with Tomas Mazza & Chanty
+- **Texto en pantalla:** Westcol PICKING UP CHICKS in ARGENTINA with Tomas Mazza & Chanty
+- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=WIJoxpWrznk
+
+### Medellín #mrstiventc #gosh #clips #streamer #colombia #viral
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** Medellín #mrstiventc #gosh #clips #streamer #colombia #viral
+- **Texto en pantalla:** Medellín #mrstiventc #gosh #clips #streamer #colombia #viral
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=VRulpr_oyBY
+
+### Accidente #mrstiventc #gosh #clips #streamer #colombia #viral
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** Accidente #mrstiventc #gosh #clips #streamer #colombia #viral
+- **Texto en pantalla:** Accidente #mrstiventc #gosh #clips #streamer #colombia #viral
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=fNq5zNO4KyQ
+
 ### WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
 - **Gancho A:** ¿Ya habías visto este momento de Cuenta de clips: Lonche de Huevito Clips? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -55,13 +137,29 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=TjWOV1v-W2s
 
+### GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
+- **Gancho A:** ¿Ya habías visto este momento de Pautips? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Pautips.
+- **Título sugerido:** GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
+- **Texto en pantalla:** GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
+- **Descripción:** Fragmento relacionado con Pautips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
+- **Fuente original:** https://www.youtube.com/watch?v=oMhus_ekNYM
+
+### QUÉ PASÓ ENTRE Carolina Gómez y YEFERSON COSSIO REVELAN TODO | Katy Cardona | Carolina Gómez
+- **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Yeferson Cossio.
+- **Título sugerido:** QUÉ PASÓ ENTRE Carolina Gómez y YEFERSON COSSIO REVELAN TODO | Katy Cardona | Carolina Gómez
+- **Texto en pantalla:** QUÉ PASÓ ENTRE Carolina Gómez y YEFERSON COSSIO REVELAN TODO | Katy Ca
+- **Descripción:** Fragmento relacionado con Yeferson Cossio. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
+- **Fuente original:** https://www.youtube.com/watch?v=Vy9zyAow-QM
+
 ## Noticias y contexto
 
-- **[Creadores] Yina Calderón reaccionó a la publicación de ella con Petro y contó si tiene alguna relación con el expresidente: “No faltaba más” - Revista Semana** — 21/12/2026 02:08 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiggJBVV95cUxNUndveHAwU0VvMHFvbVBRLUNiNDlUdzJ1d0RNTVFZLWJFS1Vxbm5SVzV6WXlTay1IWHBKbG4yQUNZMUdWLURUcTJKRlc3Q0hLQmNRb2hILXZrVDZ6ZXJXYjZuY2JKNW9WSzdHd3RRTUZKSGhqX1pKdE1xc2hSM2JhSXRtZFZNaTJ1YmNKVHlfUEptMGQzT29jOER0OFhQcXUtUm9XWExzRlV6eV94eDg2NE1VV215NjNRQXpwTlNRRVlNYjR0a0lPM2NzMmhfYUpBeWVrWkNsck43OUQ5ZUhJOFNDWWxQMkVmWFU1TXVVOXcyMUI5VW1UWDNNdlhSeTBSWVHSAYcCQVVfeXFMTXBUT1JZMmVya0JWbUhTSld0ZGM4MnhDU1BKWmI2Q3NFRFZ4eHRUWnRVVEhNZm9mNlBzRmpFbFFhTnhGcmtVNTd0enBrSGFvdGVQb3JXd1JjZU92aE5FS1FYdDJ5M3lEVHpKNjFRbjR6RFYwdlJUQmwtUHA4VzR5d3RLNDUtcFdkOElwRVFxNWc2WWtnS1Y4R3ByQXlXZFhFVTRBY3c5YmRwOElNWmVLaGlwQndvajVCYXM5S0ZjMFpiTUNmVFlxTHhCbWZ5SkVxOHpzengzeEhKT1UyTWN2UlliMVJsakVZNWJuQlBMTHZhSGdFT1g3TDhYLVBtWW1PRmp1UENZSDg?oc=5)
-- **[Creadores] Pautips gana MasterChef Celebrity 2026 tras una final sin errores - Estereofonica** — 21/12/2026 01:33 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV3BVTy1TOFA0eUhrdzlWQWhiOFFOcnZ5SHM4aWFEQ05YM2UteDJhUHZRTnl0WmZQVkZxS3lLelQ4OGZ6bkxuNkFZSWdyTTFsd29WSlZkQjBMVGRXZVlCeERjdlcxOVJBVUlmb1VFUXpDaUIteVliNXRVcGplWmlpTEJ1MGF1bU82?oc=5)
-- **[Creadores] De los tutoriales de maquillaje a campeona: Pautips es la ganadora de MasterChef Celebrity 2026 | El Colombiano - El Colombiano** — 21/12/2026 12:18 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFNXcWFYajg4NnZhMXVLMUhIR1NVV19CZHNCU2h6dWNqRGNwa1ZJbnRxdC1GWFpOUE9RUV9XTWc0OHc5Mm9ORG1xWnh2NkF1UU96d1lvcGZOQmpCWFBNZVBVSTdMeXBSVXBwamlUaHR1RUwwaGx5LWRwbndGdjRVVnd2MFVqaDltaDRXZUFXakZHUjVpWThCRy1oUDNXQVowLU8wa3F1c0F5NHVDNjFmSVg2c2xxc29G0gG-AUFVX3lxTFA3enY4a2txZFBBZk82ekdScjlUeW13QTUxbFYzQmRkQVZnaHJCSVBKM08td0VRZF9lSVhHNXp3eUVWQnFQNE5EQjBEX0NqQUR4WHpJSHVXN3c1SkVWNXpSZzI4dlVIeXpjcWVLWHZfWVVSV1JZZ09QNEUyU1M3UENRMVQxd0U0dXJjRU9zb0NjTl82V2ZBQ0pvR1o4eGxsbnF5YUZkU0hPeXp4M1lfQzl2UHNyM2Zra0hHTnhmQ1E?oc=5)
-- **[Creadores] Yina Calderon y La Valdiri: Pelea, altura, edad y diferencia de peso - TuNota** — 19/12/2026 09:12 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMibEFVX3lxTE4xMWxQRDNCYm1QbnRyMjN0Q0FGZlp0azJGZ2hlOF9jbHpMS2RxUjNfUEx5SDJXTkoxYzMtODhOZURTa05YNC0yTkQxdkg2eDlpbGxXV2lSaW95SmZqQWFUWlFSRVVVei1oMXJZcw?oc=5)
-- **[Creadores] ¡Se destapó! Yeferson Cossio contó por qué terminó con Carolina Gómez tras cuatro años - Minuto30** — 19/12/2026 07:23 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJzdl8yb0c2cTdZMnFwZWhVVjhEVmRUdlB1M19wbW5QRWRnNFRSdG9VUE5RTF9vXzc4RGRPc1hmbVdjNUdOMXZTdGIxY0VjOWNLTnk4SmVRUVdoeXVPaVNNYklWUU01U0xLWUxuek53ekdZYUo3MmZBVERHY0djazNiaTAxc0wyb1l2YmV1M3F5eXhKSUt5MW1jOWRaTEk1ZFdnR1dKd0dDbEVsODFVdklMTVFFODMxS1E?oc=5)
+No se encontraron noticias recientes en Google News RSS.
 
 ## Creadores principales vigilados
 
@@ -83,7 +181,7 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
-- **Naim "TENEMOS QUE HABLAR". Esta es la verdad sobre todo** (candidata por revisar) — última detección: 2026-12-21
+- **Naim "TENEMOS QUE HABLAR". Esta es la verdad sobre todo** (candidata por revisar) — última detección: 2026-12-22
   - https://www.youtube.com/watch?v=NvVAZtp1oMA
 - **¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita EliteCraft 4** (candidata por revisar) — última detección: 2026-12-20
   - https://www.youtube.com/watch?v=-Ux8RevGwK0
