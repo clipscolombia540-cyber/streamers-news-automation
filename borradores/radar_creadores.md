@@ -1,44 +1,45 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 22/12/2026 10:41 AM (hora de Colombia)
+Actualizado: 22/12/2026 04:18 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 6.
+Clips incluidos: 7.
 Noticias recientes: 4.
-Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 3, Influencer de respaldo: 1.
+Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 4, Emergente por verificar: 1, Influencer de respaldo: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### ASI SE GRABO EL VIDEO DE OLIVIA LA FLAKA 2 CON NATANAEL CANO x TITO DOUBLE P x VICTOR Y OVI | LONCHE
-- Categoria: Clip de terceros
-- Creador/canal detectado: Lonche de Huevito
-- Canal que publico: La Lonchiza
-- Publicado: 21/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 10.498
-- Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=JPh8idqeUs8
-
 ### Naim: "TENEMOS QUE HABLAR". Esta es la verdad sobre todo
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos de streamers
 - Canal que publico: Naim darrechi clip
-- Publicado: 21/12/2026 12:00 PM
+- Publicado: 21/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3.333
+- Vistas reportadas por YouTube: 3.827
 - Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=NvVAZtp1oMA
+
+### I RETURNED TO PRECISE AIMING ALONGSIDE A LEGEND IN FREE FIRE🥵|Mrstiven
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: MR Moroclips
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: MR Moroclips
+- Publicado: 22/12/2026 03:23 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 494
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=Qid97iaXWuo
 
 ### REGALO UNA COLECCION DE 10MIL DOLARES EN SNEAKERS | REYDELACITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
-- Publicado: 22/12/2026 10:00 AM
+- Publicado: 22/12/2026 09:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 2
+- Vistas reportadas por YouTube: 142
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=SXGLkJbSHfg
 
@@ -49,20 +50,29 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 3, Influence
 - Canal que publico: Mr clips TC 🔥🦅
 - Publicado: 22/12/2026 02:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 22
+- Vistas reportadas por YouTube: 23
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=G_T6-7NQCDY
 
-### MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free Fire
+### WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
 - Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
-- Creador relacionado en el título: MrStivenTC
-- Canal que publico: INSANO TC CLIPS
-- Publicado: 21/12/2026 09:00 PM
+- Creador/canal detectado: Cuenta de clips: Lonche de Huevito Clips
+- Canal que publico: Lonche de Huevito Clips
+- Publicado: 21/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
+- Vistas reportadas por YouTube: 4
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=grtDO5ZkcCc
+- Enlace directo: https://www.youtube.com/watch?v=TjWOV1v-W2s
+
+### BELLAKATH LLEGA A COLOMBIA CON DEIBY Y ASÍ LA RECIBIERON 😱 | LO MEJOR DE KICK MX #6
+- Categoria: Emergente por verificar
+- Creador/canal detectado: Emergente: Lo Mejor de Kick MX
+- Canal que publico: Lo Mejor de Kick MX
+- Publicado: 22/12/2026 03:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 149
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=EcOuM1SVGuA
 
 ### MI REACCIÓN AL GANAR MASTERCHEF CELEBRITY 2026!
 - Categoria: Influencer de respaldo
@@ -70,23 +80,13 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 3, Influence
 - Canal que publico: Pautips
 - Publicado: 21/12/2026 08:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 101.733
+- Vistas reportadas por YouTube: 135.645
 - Puntaje heurístico de interés: 9
 - Enlace directo: https://www.youtube.com/watch?v=oMhus_ekNYM
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
-
-### ASI SE GRABO EL VIDEO DE OLIVIA LA FLAKA 2 CON NATANAEL CANO x TITO DOUBLE P x VICTOR Y OVI | LONCHE
-- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
-- **Título sugerido:** ASI SE GRABO EL VIDEO DE OLIVIA LA FLAKA 2 CON NATANAEL CANO x TITO DOUBLE P x VICTOR Y OVI | LONCHE
-- **Texto en pantalla:** ASI SE GRABO EL VIDEO DE OLIVIA LA FLAKA 2 CON NATANAEL CANO x TITO DO
-- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=JPh8idqeUs8
 
 ### Naim: "TENEMOS QUE HABLAR". Esta es la verdad sobre todo
 - **Gancho A:** ¿Ya habías visto este momento de Series y eventos de streamers? 👀
@@ -97,6 +97,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Series y eventos de streamers. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=NvVAZtp1oMA
+
+### I RETURNED TO PRECISE AIMING ALONGSIDE A LEGEND IN FREE FIRE🥵|Mrstiven
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** I RETURNED TO PRECISE AIMING ALONGSIDE A LEGEND IN FREE FIRE🥵|Mrstiven
+- **Texto en pantalla:** I RETURNED TO PRECISE AIMING ALONGSIDE A LEGEND IN FREE FIRE🥵|Mrstiven
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=Qid97iaXWuo
 
 ### REGALO UNA COLECCION DE 10MIL DOLARES EN SNEAKERS | REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -118,15 +128,25 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=G_T6-7NQCDY
 
-### MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free Fire
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+### WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
+- **Gancho A:** ¿Ya habías visto este momento de Cuenta de clips: Lonche de Huevito Clips? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free Fire
-- **Texto en pantalla:** MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free 
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Cuenta de clips: Lonche de Huevito Clips.
+- **Título sugerido:** WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
+- **Texto en pantalla:** WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
+- **Descripción:** Fragmento relacionado con Cuenta de clips: Lonche de Huevito Clips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=grtDO5ZkcCc
+- **Fuente original:** https://www.youtube.com/watch?v=TjWOV1v-W2s
+
+### BELLAKATH LLEGA A COLOMBIA CON DEIBY Y ASÍ LA RECIBIERON 😱 | LO MEJOR DE KICK MX #6
+- **Gancho A:** ¿Ya habías visto este momento de Emergente: Lo Mejor de Kick MX? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Emergente: Lo Mejor de Kick MX.
+- **Título sugerido:** BELLAKATH LLEGA A COLOMBIA CON DEIBY Y ASÍ LA RECIBIERON 😱 | LO MEJOR DE KICK MX #6
+- **Texto en pantalla:** BELLAKATH LLEGA A COLOMBIA CON DEIBY Y ASÍ LA RECIBIERON 😱 | LO MEJOR 
+- **Descripción:** Fragmento relacionado con Emergente: Lo Mejor de Kick MX. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
+- **Fuente original:** https://www.youtube.com/watch?v=EcOuM1SVGuA
 
 ### MI REACCIÓN AL GANAR MASTERCHEF CELEBRITY 2026!
 - **Gancho A:** ¿Ya habías visto este momento de Pautips? 👀
@@ -140,10 +160,10 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 ## Noticias y contexto
 
+- **[Creadores] Luisa Fernanda W responde a las críticas por bromear con los nombres de las ex de Pipe Bueno para su futura hija: “La cantidad de inseguras que hay” - Infobae** — 22/12/2026 10:36 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMimgJBVV95cUxQRXdlZDV1VWFGcjBQakIyb2ZJWEw2dFB5UUVEdE8yLU41Vi1hQVo5YlNvTGV4bGJrRHc0Ukc3S3FYOGdtVzRtSU9sWEI5cjhIZzhWN2x2SU1oVTBaeVhsTlhWeXU2SXNUelJwMXhrWWtySG5tTHJNOWF5S01pdl9TWG5vd3F6MUs1c2U2NzhiVGpUYl9nbl9YbU5sMHhxTnR0eU01MEY3NVVDMmhTV3JwNUU4ajZSc29UY3g5ckhPWkx0dFVxaWVUTnBDeVZLdHB2bVRsQ0hLVEVJS0JRVWJlZE1HYThoUmk1TzQzWFpsX1lRdVhNdzNqQldReEEydUo3Wm1xaXJtTkt6ZWJCT2VUanFmcDhWYjBTSGfSAbQCQVVfeXFMTnRvelJXNzNtdDBVNlp2TU83RXctVHczREZCLTRaeW1SSkVCRlR6eEp2WUYzUXRKTnRDRTNqdDdxcVRJUmVlZzFfMGdwc2FfclhaOU00SWpBdGpIT0poaHZnU3Iwd25xNVFUdXhBSS1mcXVZVnVlTE8wN3hKRW9OaDJXUGNlX0FNT1o5RlduVW1nbUdaNWdhMW9LLVBaU2FISmJpbE9UQXdmbnVFeUZLZzlXZ19uc1A2MV9RUXRhdVJ1aGlMY3ZmdXY0V3VkN0tydlBRNlQ0Y21YRFVnWjF4WDhvTHFxLTdXcnljTlpwV0VJQ0RPTEdscktEOF8xTlpOTk90TDRRdDNSTWFRYS1uUVpYcGliRFYxay13Zjc0czY5X3N5LXdpVE9IeGhGOXFvTWtOSlQ?oc=5)
 - **[Creadores] Yina Calderón reaccionó a la publicación de ella con Petro y contó si tiene alguna relación con el expresidente: “No faltaba más” - Revista Semana** — 21/12/2026 02:08 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiggJBVV95cUxNUndveHAwU0VvMHFvbVBRLUNiNDlUdzJ1d0RNTVFZLWJFS1Vxbm5SVzV6WXlTay1IWHBKbG4yQUNZMUdWLURUcTJKRlc3Q0hLQmNRb2hILXZrVDZ6ZXJXYjZuY2JKNW9WSzdHd3RRTUZKSGhqX1pKdE1xc2hSM2JhSXRtZFZNaTJ1YmNKVHlfUEptMGQzT29jOER0OFhQcXUtUm9XWExzRlV6eV94eDg2NE1VV215NjNRQXpwTlNRRVlNYjR0a0lPM2NzMmhfYUpBeWVrWkNsck43OUQ5ZUhJOFNDWWxQMkVmWFU1TXVVOXcyMUI5VW1UWDNNdlhSeTBSWVHSAYcCQVVfeXFMTXBUT1JZMmVya0JWbUhTSld0ZGM4MnhDU1BKWmI2Q3NFRFZ4eHRUWnRVVEhNZm9mNlBzRmpFbFFhTnhGcmtVNTd0enBrSGFvdGVQb3JXd1JjZU92aE5FS1FYdDJ5M3lEVHpKNjFRbjR6RFYwdlJUQmwtUHA4VzR5d3RLNDUtcFdkOElwRVFxNWc2WWtnS1Y4R3ByQXlXZFhFVTRBY3c5YmRwOElNWmVLaGlwQndvajVCYXM5S0ZjMFpiTUNmVFlxTHhCbWZ5SkVxOHpzengzeEhKT1UyTWN2UlliMVJsakVZNWJuQlBMTHZhSGdFT1g3TDhYLVBtWW1PRmp1UENZSDg?oc=5)
 - **[Creadores] Pautips gana MasterChef Celebrity 2026 tras una final sin errores - Estereofonica** — 21/12/2026 01:33 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV3BVTy1TOFA0eUhrdzlWQWhiOFFOcnZ5SHM4aWFEQ05YM2UteDJhUHZRTnl0WmZQVkZxS3lLelQ4OGZ6bkxuNkFZSWdyTTFsd29WSlZkQjBMVGRXZVlCeERjdlcxOVJBVUlmb1VFUXpDaUIteVliNXRVcGplWmlpTEJ1MGF1bU82?oc=5)
 - **[Creadores] De los tutoriales de maquillaje a campeona: Pautips es la ganadora de MasterChef Celebrity 2026 | El Colombiano - El Colombiano** — 21/12/2026 12:18 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFNXcWFYajg4NnZhMXVLMUhIR1NVV19CZHNCU2h6dWNqRGNwa1ZJbnRxdC1GWFpOUE9RUV9XTWc0OHc5Mm9ORG1xWnh2NkF1UU96d1lvcGZOQmpCWFBNZVBVSTdMeXBSVXBwamlUaHR1RUwwaGx5LWRwbndGdjRVVnd2MFVqaDltaDRXZUFXakZHUjVpWThCRy1oUDNXQVowLU8wa3F1c0F5NHVDNjFmSVg2c2xxc29G0gG-AUFVX3lxTFA3enY4a2txZFBBZk82ekdScjlUeW13QTUxbFYzQmRkQVZnaHJCSVBKM08td0VRZF9lSVhHNXp3eUVWQnFQNE5EQjBEX0NqQUR4WHpJSHVXN3c1SkVWNXpSZzI4dlVIeXpjcWVLWHZfWVVSV1JZZ09QNEUyU1M3UENRMVQxd0U0dXJjRU9zb0NjTl82V2ZBQ0pvR1o4eGxsbnF5YUZkU0hPeXp4M1lfQzl2UHNyM2Zra0hHTnhmQ1E?oc=5)
-- **[Creadores] Valentino Lázaro explica por qué no quiere una amistad con Juanda Caribe tras el 'reality': "No me interesa" - Infobae** — 20/12/2026 11:17 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWndMaDh1VjYxYXZpeG1qUWRPWDRCYi1mSG1IaVd2NjRMSm5abEJ1U0Z1V1doVXdjaWt3bFZta2Rrak1xZEgwNjB4ZExfSXdFY0JnTGRyNmJmcmdObzJqMFRWeXhTSG94VVVzMzYtd2JkRUJ3VF9vUURGTlhOWGVzU2luMElRUDJsQ3NJbVZXU0JQdUVfRnNJYWFEWUlBdDU4UnIxcUl2bXl1YWdFNW5idzRhbFA0NnljWmVIOXhyOUx5QjBDY0lLVlJxOHhJai1zZ2RBekt0UUpGZFJrekNJWFJ30gH8AUFVX3lxTE1HNXEyTUhUVDlrLUM0cUhiOXRKRm1weDZzT3pTeFpMbUV6OTIyNkZRVWkxODl5ZGFYaXNiN19PYmxlOFQwNWhLMVRpTTUwNkxZWnFjVGl6RDZIb2JCQ1l0X2p2VVpDbDZ4c015cTQ4V3U2Z2pUV251TTZ0c0ZBX09hLWdNNkdoVTV0WUVadWFndDVpbUI4dVl2a1FlUlA0dDZGZ01kaFkxY2lqVXRveFZtOFROOEVycGFWaFVxRmdsVlBCRm9fdF81NVBWd1oxdkxjaDZic2hDYXgyRFppcWx6WjgxRjdJS1NOWHkxV0VZa2Fwbk9RU3k0ajlTQQ?oc=5)
 
 ## Creadores principales vigilados
 
