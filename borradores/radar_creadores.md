@@ -1,15 +1,25 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 22/12/2026 09:00 PM (hora de Colombia)
+Actualizado: 23/12/2026 06:16 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 8.
-Noticias recientes: 5.
-Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 5, Emergente por verificar: 1, Influencer de respaldo: 1.
+Clips incluidos: 9.
+Noticias recientes: 6.
+Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 5, Emergente por verificar: 1, Influencer de respaldo: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
+
+### VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos de streamers
+- Canal que publico: PalamiClips
+- Publicado: 22/12/2026 10:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 6.997
+- Puntaje heurístico de interés: 7
+- Enlace directo: https://www.youtube.com/watch?v=MsFO1UpBwQY
 
 ### Naim: "TENEMOS QUE HABLAR". Esta es la verdad sobre todo
 - Categoria: Clip de terceros
@@ -17,7 +27,7 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 5, Emergente
 - Canal que publico: Naim darrechi clip
 - Publicado: 21/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3.925
+- Vistas reportadas por YouTube: 4.044
 - Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=NvVAZtp1oMA
 
@@ -28,42 +38,42 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 5, Emergente
 - Canal que publico: MR Moroclips
 - Publicado: 22/12/2026 04:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 7.567
+- Vistas reportadas por YouTube: 22.238
 - Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=Qid97iaXWuo
 
-### CHANTY compra carro de 330 MILLONES y pide que le REGALEN el cambio de aceite 😂
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Paisa Clips
-- Creador relacionado en el título: Chanty
-- Canal que publico: Paisa Clips
-- Publicado: 22/12/2026 08:09 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=9fpilWRBM5Q
-
-### ¡33 KILLS entre tres! MrStiven y la VIEJA ESCUELA volvieron a Free Fire 🔥
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
-- Creador relacionado en el título: MrStivenTC
-- Canal que publico: INSANO TC CLIPS
-- Publicado: 22/12/2026 08:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=tmhVwy3Mu1o
-
-### REGALO UNA COLECCION DE 10MIL DOLARES EN SNEAKERS | REYDELACITY
+### REACCIONANDO A TIKTOK QUE MANADAN LOS SEGUIDORES | REYDELACITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
-- Publicado: 22/12/2026 10:00 AM
+- Publicado: 23/12/2026 01:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 218
+- Vistas reportadas por YouTube: 21
+- Puntaje heurístico de interés: 1
+- Enlace directo: https://www.youtube.com/watch?v=R2-uVggmCu0
+
+### 2027 QUIERO SER TIKTOKER | REYDELACITY
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Reydelacityclips
+- Creador relacionado en el título: Rey de la City
+- Canal que publico: Reydelacityclips
+- Publicado: 23/12/2026 01:00 AM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 8
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=SXGLkJbSHfg
+- Enlace directo: https://www.youtube.com/watch?v=gfH_hNqcMyo
+
+### MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free Fire
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: INSANO TC CLIPS
+- Publicado: 21/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=grtDO5ZkcCc
 
 ### WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
 - Categoria: Cuenta de clips
@@ -71,7 +81,7 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 5, Emergente
 - Canal que publico: Lonche de Huevito Clips
 - Publicado: 21/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 6
+- Vistas reportadas por YouTube: 7
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=TjWOV1v-W2s
 
@@ -81,8 +91,8 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 5, Emergente
 - Canal que publico: Lo Mejor de Kick MX
 - Publicado: 22/12/2026 03:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 773
-- Puntaje heurístico de interés: 0
+- Vistas reportadas por YouTube: 1.151
+- Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=EcOuM1SVGuA
 
 ### MI REACCIÓN AL GANAR MASTERCHEF CELEBRITY 2026!
@@ -91,13 +101,23 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 5, Emergente
 - Canal que publico: Pautips
 - Publicado: 21/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 154.688
+- Vistas reportadas por YouTube: 177.233
 - Puntaje heurístico de interés: 9
 - Enlace directo: https://www.youtube.com/watch?v=oMhus_ekNYM
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
+
+### VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos de streamers? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos de streamers.
+- **Título sugerido:** VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
+- **Texto en pantalla:** VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
+- **Descripción:** Fragmento relacionado con Series y eventos de streamers. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=MsFO1UpBwQY
 
 ### Naim: "TENEMOS QUE HABLAR". Esta es la verdad sobre todo
 - **Gancho A:** ¿Ya habías visto este momento de Series y eventos de streamers? 👀
@@ -119,35 +139,35 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=Qid97iaXWuo
 
-### CHANTY compra carro de 330 MILLONES y pide que le REGALEN el cambio de aceite 😂
-- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Chanty.
-- **Título sugerido:** CHANTY compra carro de 330 MILLONES y pide que le REGALEN el cambio de aceite 😂
-- **Texto en pantalla:** CHANTY compra carro de 330 MILLONES y pide que le REGALEN el cambio de
-- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=9fpilWRBM5Q
-
-### ¡33 KILLS entre tres! MrStiven y la VIEJA ESCUELA volvieron a Free Fire 🔥
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** ¡33 KILLS entre tres! MrStiven y la VIEJA ESCUELA volvieron a Free Fire 🔥
-- **Texto en pantalla:** ¡33 KILLS entre tres! MrStiven y la VIEJA ESCUELA volvieron a Free Fir
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=tmhVwy3Mu1o
-
-### REGALO UNA COLECCION DE 10MIL DOLARES EN SNEAKERS | REYDELACITY
+### REACCIONANDO A TIKTOK QUE MANADAN LOS SEGUIDORES | REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** REGALO UNA COLECCION DE 10MIL DOLARES EN SNEAKERS | REYDELACITY
-- **Texto en pantalla:** REGALO UNA COLECCION DE 10MIL DOLARES EN SNEAKERS | REYDELACITY
+- **Título sugerido:** REACCIONANDO A TIKTOK QUE MANADAN LOS SEGUIDORES | REYDELACITY
+- **Texto en pantalla:** REACCIONANDO A TIKTOK QUE MANADAN LOS SEGUIDORES | REYDELACITY
 - **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=SXGLkJbSHfg
+- **Fuente original:** https://www.youtube.com/watch?v=R2-uVggmCu0
+
+### 2027 QUIERO SER TIKTOKER | REYDELACITY
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** 2027 QUIERO SER TIKTOKER | REYDELACITY
+- **Texto en pantalla:** 2027 QUIERO SER TIKTOKER | REYDELACITY
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=gfH_hNqcMyo
+
+### MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free Fire
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free Fire
+- **Texto en pantalla:** MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free 
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=grtDO5ZkcCc
 
 ### WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
 - **Gancho A:** ¿Ya habías visto este momento de Cuenta de clips: Lonche de Huevito Clips? 👀
@@ -181,11 +201,12 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 ## Noticias y contexto
 
+- **[Creadores] Yina Calderón reaccionó tras señalamientos de una supuesta relación amorosa con Gustavo Petro - Publimetro Colombia** — 22/12/2026 09:17 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOelFfSHRYYjZqNFZqNjdwTXViY3d2NkYyZTQtM0l0U092ZjlLWURWNE95U1BfWU5FTXVmZnkzbUJ1dldlS3N3NXpaUF9VN0N3eXFxZUVRemhVNUhwZ3NuOGtvTHdmcl9mblJ5bEpyRlQxeW5UcVJudmNMaF9MS195RmdKX0ZnODNFbjJ6cjZ5ZW9BUmJMd2M5bmtIZk9Za0N5VHlKMXU3WnVISXFxUV81RnFrS2Fsd3FObzg5SUkxYjViSEF3TkFPdTJLZlZZOGNnNE5jZ2ttMjE2R3pFM21tOQ?oc=5)
 - **[Creadores] Westcol hace su Marranada de la W en Itagüí: lo que se sabe - Telemedellín** — 22/12/2026 05:45 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMigAFBVV95cUxNc1ZKMy1vWGtSQzBWQ0J0b3Q3d3J6VlhoZHE1bWZGd1REMlllRW5VT0tLa041MjdRZ3lmS1Y1Q3JqT004OWlrR2dEbDdPdUVrUkZ2dGp5WWZOVkNZbl9hSDJnZDNoNmZNX0V1SzY4NUFBcTRKN3F2NVNad0l3WnBYSw?oc=5)
 - **[Creadores] Luisa Fernanda W responde a las críticas por bromear con los nombres de las ex de Pipe Bueno para su futura hija: “La cantidad de inseguras que hay” - Infobae** — 22/12/2026 10:36 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMimgJBVV95cUxQRXdlZDV1VWFGcjBQakIyb2ZJWEw2dFB5UUVEdE8yLU41Vi1hQVo5YlNvTGV4bGJrRHc0Ukc3S3FYOGdtVzRtSU9sWEI5cjhIZzhWN2x2SU1oVTBaeVhsTlhWeXU2SXNUelJwMXhrWWtySG5tTHJNOWF5S01pdl9TWG5vd3F6MUs1c2U2NzhiVGpUYl9nbl9YbU5sMHhxTnR0eU01MEY3NVVDMmhTV3JwNUU4ajZSc29UY3g5ckhPWkx0dFVxaWVUTnBDeVZLdHB2bVRsQ0hLVEVJS0JRVWJlZE1HYThoUmk1TzQzWFpsX1lRdVhNdzNqQldReEEydUo3Wm1xaXJtTkt6ZWJCT2VUanFmcDhWYjBTSGfSAbQCQVVfeXFMTnRvelJXNzNtdDBVNlp2TU83RXctVHczREZCLTRaeW1SSkVCRlR6eEp2WUYzUXRKTnRDRTNqdDdxcVRJUmVlZzFfMGdwc2FfclhaOU00SWpBdGpIT0poaHZnU3Iwd25xNVFUdXhBSS1mcXVZVnVlTE8wN3hKRW9OaDJXUGNlX0FNT1o5RlduVW1nbUdaNWdhMW9LLVBaU2FISmJpbE9UQXdmbnVFeUZLZzlXZ19uc1A2MV9RUXRhdVJ1aGlMY3ZmdXY0V3VkN0tydlBRNlQ0Y21YRFVnWjF4WDhvTHFxLTdXcnljTlpwV0VJQ0RPTEdscktEOF8xTlpOTk90TDRRdDNSTWFRYS1uUVpYcGliRFYxay13Zjc0czY5X3N5LXdpVE9IeGhGOXFvTWtOSlQ?oc=5)
 - **[Creadores] ¿Quién es ‘Pautips’, ganadora de MasterChef, en imágenes? Sus fotos más virales - Minuto60** — 21/12/2026 07:03 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEFTQjg1NDhxWVVreUdVUjQ5NVFpYWl5MTVGWEZNUDV3OEpRSmVXNzlWbjE0MjN5cTVNSUVDdGJxTHZ3NjB2NHpHZ3hjV1I5S1p1Y1U4bVpLMGlRT21xdHIta0xQblJ0M0RsWURpbFRKWWp2by01OGx0ZXhPcnJ0Q0hXOWlCTXc5NnMtcTJOUzkyTUc1cWFYOVF2RklKMGdyMGNpMVIxYkRZZ3RCNXlBdFdfWTRBQQ?oc=5)
+- **[Creadores] ¿Quién es Pautips? La pionera de YouTube que se coronó en MasterChef Celebrity - Nueva Mujer** — 21/12/2026 03:38 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlFtcVlMWVFrMlJDdENzemJwZ015R2F5SHhLYlgzbTBYdHBPd1llbzBOSHlDcFlHdEtVWFNtdEt6eXk2cGo4a0lTcEg5Vzc3M3F4ZHlrdVpSdlU0Mzc4bTFQWmszN3UzQ1QtQXdYMFlwWmVJR3ExUWNQa2dTaGpiOGtWRXdpQ3hla3hvTjFncVFVdXowMi16d0Vja1oxalE5T28tZ1ZvNXJMNTNLMW5TdkhVMnFMdzh0bGNWblpqRjAxRkU3WHg0?oc=5)
 - **[Creadores] Yina Calderón reaccionó a la publicación de ella con Petro y contó si tiene alguna relación con el expresidente: “No faltaba más” - Revista Semana** — 21/12/2026 02:08 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiggJBVV95cUxNUndveHAwU0VvMHFvbVBRLUNiNDlUdzJ1d0RNTVFZLWJFS1Vxbm5SVzV6WXlTay1IWHBKbG4yQUNZMUdWLURUcTJKRlc3Q0hLQmNRb2hILXZrVDZ6ZXJXYjZuY2JKNW9WSzdHd3RRTUZKSGhqX1pKdE1xc2hSM2JhSXRtZFZNaTJ1YmNKVHlfUEptMGQzT29jOER0OFhQcXUtUm9XWExzRlV6eV94eDg2NE1VV215NjNRQXpwTlNRRVlNYjR0a0lPM2NzMmhfYUpBeWVrWkNsck43OUQ5ZUhJOFNDWWxQMkVmWFU1TXVVOXcyMUI5VW1UWDNNdlhSeTBSWVHSAYcCQVVfeXFMTXBUT1JZMmVya0JWbUhTSld0ZGM4MnhDU1BKWmI2Q3NFRFZ4eHRUWnRVVEhNZm9mNlBzRmpFbFFhTnhGcmtVNTd0enBrSGFvdGVQb3JXd1JjZU92aE5FS1FYdDJ5M3lEVHpKNjFRbjR6RFYwdlJUQmwtUHA4VzR5d3RLNDUtcFdkOElwRVFxNWc2WWtnS1Y4R3ByQXlXZFhFVTRBY3c5YmRwOElNWmVLaGlwQndvajVCYXM5S0ZjMFpiTUNmVFlxTHhCbWZ5SkVxOHpzengzeEhKT1UyTWN2UlliMVJsakVZNWJuQlBMTHZhSGdFT1g3TDhYLVBtWW1PRmp1UENZSDg?oc=5)
-- **[Creadores] Pautips gana MasterChef Celebrity 2026 tras una final sin errores - Estereofonica** — 21/12/2026 01:33 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV3BVTy1TOFA0eUhrdzlWQWhiOFFOcnZ5SHM4aWFEQ05YM2UteDJhUHZRTnl0WmZQVkZxS3lLelQ4OGZ6bkxuNkFZSWdyTTFsd29WSlZkQjBMVGRXZVlCeERjdlcxOVJBVUlmb1VFUXpDaUIteVliNXRVcGplWmlpTEJ1MGF1bU82?oc=5)
 
 ## Creadores principales vigilados
 
@@ -207,8 +228,10 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
-- **Naim "TENEMOS QUE HABLAR". Esta es la verdad sobre todo** (candidata por revisar) — última detección: 2026-12-22
+- **Naim "TENEMOS QUE HABLAR". Esta es la verdad sobre todo** (candidata por revisar) — última detección: 2026-12-23
   - https://www.youtube.com/watch?v=NvVAZtp1oMA
+- **VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch** (candidata por revisar) — última detección: 2026-12-23
+  - https://www.youtube.com/watch?v=MsFO1UpBwQY
 - **¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita EliteCraft 4** (candidata por revisar) — última detección: 2026-12-20
   - https://www.youtube.com/watch?v=-Ux8RevGwK0
 - **The Best Moments of the Idiots in Minecraft Murder Mystery** (candidata por revisar) — última detección: 2026-12-17
@@ -266,8 +289,6 @@ Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferi
   - https://www.youtube.com/watch?v=EdG8FENpOqM
 - **KatieB Reacts to BEST QSMP for Awards on QSMP 2 Minecraft** (candidata por revisar) — última detección: 2026-11-11
   - https://www.youtube.com/watch?v=0cC6vvqpy04
-- **KatieB VOTA por los MÁS DIVERTIDOS del QSMP en los QSMP AWARDS! QSMP 2 Minecraft** (candidata por revisar) — última detección: 2026-11-10
-  - https://www.youtube.com/watch?v=EdG8FENpOqM
 
 ## Busquedas de emergentes
 
