@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 23/12/2026 06:16 AM (hora de Colombia)
+Actualizado: 23/12/2026 01:51 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
 Clips incluidos: 9.
 Noticias recientes: 6.
-Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 5, Emergente por verificar: 1, Influencer de respaldo: 1.
+Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 5, Influencer de respaldo: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -17,7 +17,7 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 5, Emergente
 - Canal que publico: PalamiClips
 - Publicado: 22/12/2026 10:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 6.997
+- Vistas reportadas por YouTube: 12.406
 - Puntaje heurístico de interés: 7
 - Enlace directo: https://www.youtube.com/watch?v=MsFO1UpBwQY
 
@@ -27,7 +27,7 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 5, Emergente
 - Canal que publico: Naim darrechi clip
 - Publicado: 21/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 4.044
+- Vistas reportadas por YouTube: 4.129
 - Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=NvVAZtp1oMA
 
@@ -38,8 +38,8 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 5, Emergente
 - Canal que publico: MR Moroclips
 - Publicado: 22/12/2026 04:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 22.238
-- Puntaje heurístico de interés: 4
+- Vistas reportadas por YouTube: 28.255
+- Puntaje heurístico de interés: 6
 - Enlace directo: https://www.youtube.com/watch?v=Qid97iaXWuo
 
 ### REACCIONANDO A TIKTOK QUE MANADAN LOS SEGUIDORES | REYDELACITY
@@ -49,7 +49,7 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 5, Emergente
 - Canal que publico: Reydelacityclips
 - Publicado: 23/12/2026 01:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 21
+- Vistas reportadas por YouTube: 100
 - Puntaje heurístico de interés: 1
 - Enlace directo: https://www.youtube.com/watch?v=R2-uVggmCu0
 
@@ -60,50 +60,50 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 5, Emergente
 - Canal que publico: Reydelacityclips
 - Publicado: 23/12/2026 01:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 8
+- Vistas reportadas por YouTube: 60
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=gfH_hNqcMyo
 
-### MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free Fire
+### ¡33 KILLS entre tres! MrStiven y la VIEJA ESCUELA volvieron a Free Fire 🔥
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
 - Creador relacionado en el título: MrStivenTC
 - Canal que publico: INSANO TC CLIPS
-- Publicado: 21/12/2026 07:00 PM
+- Publicado: 22/12/2026 09:00 PM
 - Fuente: YouTube / yt-dlp
 - Vistas reportadas por YouTube: 0
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=grtDO5ZkcCc
+- Enlace directo: https://www.youtube.com/watch?v=tmhVwy3Mu1o
 
 ### WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Lonche de Huevito Clips
 - Canal que publico: Lonche de Huevito Clips
-- Publicado: 21/12/2026 07:00 PM
+- Publicado: 22/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
 - Vistas reportadas por YouTube: 7
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=TjWOV1v-W2s
 
-### BELLAKATH LLEGA A COLOMBIA CON DEIBY Y ASÍ LA RECIBIERON 😱 | LO MEJOR DE KICK MX #6
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: Lo Mejor de Kick MX
-- Canal que publico: Lo Mejor de Kick MX
-- Publicado: 22/12/2026 03:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.151
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=EcOuM1SVGuA
-
-### MI REACCIÓN AL GANAR MASTERCHEF CELEBRITY 2026!
+### GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
 - Categoria: Influencer de respaldo
 - Creador/canal detectado: Pautips
 - Canal que publico: Pautips
-- Publicado: 21/12/2026 07:00 PM
+- Publicado: 22/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 177.233
-- Puntaje heurístico de interés: 9
+- Vistas reportadas por YouTube: 184.994
+- Puntaje heurístico de interés: 8
 - Enlace directo: https://www.youtube.com/watch?v=oMhus_ekNYM
+
+### Lo que hizo Pautips para ganar MasterChef Celebrity 2026
+- Categoria: Influencer de respaldo
+- Creador/canal detectado: Pautips
+- Canal que publico: La Placa
+- Publicado: 23/12/2026 01:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=Yd9CZSxURHk
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
@@ -159,15 +159,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=gfH_hNqcMyo
 
-### MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free Fire
+### ¡33 KILLS entre tres! MrStiven y la VIEJA ESCUELA volvieron a Free Fire 🔥
 - **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free Fire
-- **Texto en pantalla:** MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free 
+- **Título sugerido:** ¡33 KILLS entre tres! MrStiven y la VIEJA ESCUELA volvieron a Free Fire 🔥
+- **Texto en pantalla:** ¡33 KILLS entre tres! MrStiven y la VIEJA ESCUELA volvieron a Free Fir
 - **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=grtDO5ZkcCc
+- **Fuente original:** https://www.youtube.com/watch?v=tmhVwy3Mu1o
 
 ### WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
 - **Gancho A:** ¿Ya habías visto este momento de Cuenta de clips: Lonche de Huevito Clips? 👀
@@ -179,34 +179,34 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=TjWOV1v-W2s
 
-### BELLAKATH LLEGA A COLOMBIA CON DEIBY Y ASÍ LA RECIBIERON 😱 | LO MEJOR DE KICK MX #6
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: Lo Mejor de Kick MX? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: Lo Mejor de Kick MX.
-- **Título sugerido:** BELLAKATH LLEGA A COLOMBIA CON DEIBY Y ASÍ LA RECIBIERON 😱 | LO MEJOR DE KICK MX #6
-- **Texto en pantalla:** BELLAKATH LLEGA A COLOMBIA CON DEIBY Y ASÍ LA RECIBIERON 😱 | LO MEJOR 
-- **Descripción:** Fragmento relacionado con Emergente: Lo Mejor de Kick MX. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=EcOuM1SVGuA
-
-### MI REACCIÓN AL GANAR MASTERCHEF CELEBRITY 2026!
+### GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
 - **Gancho A:** ¿Ya habías visto este momento de Pautips? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Pautips.
-- **Título sugerido:** MI REACCIÓN AL GANAR MASTERCHEF CELEBRITY 2026!
-- **Texto en pantalla:** MI REACCIÓN AL GANAR MASTERCHEF CELEBRITY 2026!
+- **Título sugerido:** GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
+- **Texto en pantalla:** GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
 - **Descripción:** Fragmento relacionado con Pautips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
 - **Fuente original:** https://www.youtube.com/watch?v=oMhus_ekNYM
+
+### Lo que hizo Pautips para ganar MasterChef Celebrity 2026
+- **Gancho A:** ¿Ya habías visto este momento de Pautips? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Pautips.
+- **Título sugerido:** Lo que hizo Pautips para ganar MasterChef Celebrity 2026
+- **Texto en pantalla:** Lo que hizo Pautips para ganar MasterChef Celebrity 2026
+- **Descripción:** Fragmento relacionado con Pautips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
+- **Fuente original:** https://www.youtube.com/watch?v=Yd9CZSxURHk
 
 ## Noticias y contexto
 
 - **[Creadores] Yina Calderón reaccionó tras señalamientos de una supuesta relación amorosa con Gustavo Petro - Publimetro Colombia** — 22/12/2026 09:17 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOelFfSHRYYjZqNFZqNjdwTXViY3d2NkYyZTQtM0l0U092ZjlLWURWNE95U1BfWU5FTXVmZnkzbUJ1dldlS3N3NXpaUF9VN0N3eXFxZUVRemhVNUhwZ3NuOGtvTHdmcl9mblJ5bEpyRlQxeW5UcVJudmNMaF9MS195RmdKX0ZnODNFbjJ6cjZ5ZW9BUmJMd2M5bmtIZk9Za0N5VHlKMXU3WnVISXFxUV81RnFrS2Fsd3FObzg5SUkxYjViSEF3TkFPdTJLZlZZOGNnNE5jZ2ttMjE2R3pFM21tOQ?oc=5)
 - **[Creadores] Westcol hace su Marranada de la W en Itagüí: lo que se sabe - Telemedellín** — 22/12/2026 05:45 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMigAFBVV95cUxNc1ZKMy1vWGtSQzBWQ0J0b3Q3d3J6VlhoZHE1bWZGd1REMlllRW5VT0tLa041MjdRZ3lmS1Y1Q3JqT004OWlrR2dEbDdPdUVrUkZ2dGp5WWZOVkNZbl9hSDJnZDNoNmZNX0V1SzY4NUFBcTRKN3F2NVNad0l3WnBYSw?oc=5)
+- **[Creadores] Yina Calderón reaccionó a supuestas imágenes junto a Gustavo Petro y aclaró si tuvieron un romance: “Solo me faltaba esto” - Infobae** — 22/12/2026 10:38 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNEw0dEN0OUdvRTE1Q1RadmRKaWZUSWZaRVdZWjNwRWhNTllUc2pfN0RZbmExYlI2OVZCbmVhUmRpVHZvMkROTnJXQ3I4MU1mSGx0dmQ4RWExbzlxQjVxbm5nejAtTktvSDdDa0pfMnVRZ2JsTE4yc2pwSEc2WlpYSXp6am9GeDBpNzhTZmFOVVNPMENqZ290WXVZWTR4MVRmUGRkalNRM3BjMHBPLUFCVUxIY0Y2Ul9wT2tkVkZIMkQyVHB5NEtuOEFFbHRvTUlFSUcwTk9jMmtoMmtyNTU3d1NkT0g5RWdoa0lEVGhZaHp3MWNHdUJJ0gGSAkFVX3lxTE1IdmQxQmlVdzZsUFhGY1lPdDZPWnprSWV4S0tFRldGdlI3ZUFFWFRRS0xuMy1OSVl2ZXZBQzc1TkUwcjk5MXBuaGd6MVYzbkxyTk5Ya2h0REhjWXNEXzB1MHR4SkVZQXUtRmdfVVJQUUU0Z1drWW5ja0paRTJRaHU3bC12ODQ1VjZVaHYycTVBTE9UQnRZYklnQW5tX0FtMVZZMDZudHRqbVo5UUVBNTRQNU1ickpNMkh0T1k1eGJvZTF3d09HQUtnR3J4YXgtVXMzSzVVcUR0cmZ0SkZXeXBMVElaLUNLSTdhNTBOdENJOHdQcERtRmtwNHJvaC1WOVB0MkFyMlA3SVJWVVlOUFZxUkE?oc=5)
 - **[Creadores] Luisa Fernanda W responde a las críticas por bromear con los nombres de las ex de Pipe Bueno para su futura hija: “La cantidad de inseguras que hay” - Infobae** — 22/12/2026 10:36 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMimgJBVV95cUxQRXdlZDV1VWFGcjBQakIyb2ZJWEw2dFB5UUVEdE8yLU41Vi1hQVo5YlNvTGV4bGJrRHc0Ukc3S3FYOGdtVzRtSU9sWEI5cjhIZzhWN2x2SU1oVTBaeVhsTlhWeXU2SXNUelJwMXhrWWtySG5tTHJNOWF5S01pdl9TWG5vd3F6MUs1c2U2NzhiVGpUYl9nbl9YbU5sMHhxTnR0eU01MEY3NVVDMmhTV3JwNUU4ajZSc29UY3g5ckhPWkx0dFVxaWVUTnBDeVZLdHB2bVRsQ0hLVEVJS0JRVWJlZE1HYThoUmk1TzQzWFpsX1lRdVhNdzNqQldReEEydUo3Wm1xaXJtTkt6ZWJCT2VUanFmcDhWYjBTSGfSAbQCQVVfeXFMTnRvelJXNzNtdDBVNlp2TU83RXctVHczREZCLTRaeW1SSkVCRlR6eEp2WUYzUXRKTnRDRTNqdDdxcVRJUmVlZzFfMGdwc2FfclhaOU00SWpBdGpIT0poaHZnU3Iwd25xNVFUdXhBSS1mcXVZVnVlTE8wN3hKRW9OaDJXUGNlX0FNT1o5RlduVW1nbUdaNWdhMW9LLVBaU2FISmJpbE9UQXdmbnVFeUZLZzlXZ19uc1A2MV9RUXRhdVJ1aGlMY3ZmdXY0V3VkN0tydlBRNlQ0Y21YRFVnWjF4WDhvTHFxLTdXcnljTlpwV0VJQ0RPTEdscktEOF8xTlpOTk90TDRRdDNSTWFRYS1uUVpYcGliRFYxay13Zjc0czY5X3N5LXdpVE9IeGhGOXFvTWtOSlQ?oc=5)
-- **[Creadores] ¿Quién es ‘Pautips’, ganadora de MasterChef, en imágenes? Sus fotos más virales - Minuto60** — 21/12/2026 07:03 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEFTQjg1NDhxWVVreUdVUjQ5NVFpYWl5MTVGWEZNUDV3OEpRSmVXNzlWbjE0MjN5cTVNSUVDdGJxTHZ3NjB2NHpHZ3hjV1I5S1p1Y1U4bVpLMGlRT21xdHIta0xQblJ0M0RsWURpbFRKWWp2by01OGx0ZXhPcnJ0Q0hXOWlCTXc5NnMtcTJOUzkyTUc1cWFYOVF2RklKMGdyMGNpMVIxYkRZZ3RCNXlBdFdfWTRBQQ?oc=5)
-- **[Creadores] ¿Quién es Pautips? La pionera de YouTube que se coronó en MasterChef Celebrity - Nueva Mujer** — 21/12/2026 03:38 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlFtcVlMWVFrMlJDdENzemJwZ015R2F5SHhLYlgzbTBYdHBPd1llbzBOSHlDcFlHdEtVWFNtdEt6eXk2cGo4a0lTcEg5Vzc3M3F4ZHlrdVpSdlU0Mzc4bTFQWmszN3UzQ1QtQXdYMFlwWmVJR3ExUWNQa2dTaGpiOGtWRXdpQ3hla3hvTjFncVFVdXowMi16d0Vja1oxalE5T28tZ1ZvNXJMNTNLMW5TdkhVMnFMdzh0bGNWblpqRjAxRkU3WHg0?oc=5)
-- **[Creadores] Yina Calderón reaccionó a la publicación de ella con Petro y contó si tiene alguna relación con el expresidente: “No faltaba más” - Revista Semana** — 21/12/2026 02:08 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiggJBVV95cUxNUndveHAwU0VvMHFvbVBRLUNiNDlUdzJ1d0RNTVFZLWJFS1Vxbm5SVzV6WXlTay1IWHBKbG4yQUNZMUdWLURUcTJKRlc3Q0hLQmNRb2hILXZrVDZ6ZXJXYjZuY2JKNW9WSzdHd3RRTUZKSGhqX1pKdE1xc2hSM2JhSXRtZFZNaTJ1YmNKVHlfUEptMGQzT29jOER0OFhQcXUtUm9XWExzRlV6eV94eDg2NE1VV215NjNRQXpwTlNRRVlNYjR0a0lPM2NzMmhfYUpBeWVrWkNsck43OUQ5ZUhJOFNDWWxQMkVmWFU1TXVVOXcyMUI5VW1UWDNNdlhSeTBSWVHSAYcCQVVfeXFMTXBUT1JZMmVya0JWbUhTSld0ZGM4MnhDU1BKWmI2Q3NFRFZ4eHRUWnRVVEhNZm9mNlBzRmpFbFFhTnhGcmtVNTd0enBrSGFvdGVQb3JXd1JjZU92aE5FS1FYdDJ5M3lEVHpKNjFRbjR6RFYwdlJUQmwtUHA4VzR5d3RLNDUtcFdkOElwRVFxNWc2WWtnS1Y4R3ByQXlXZFhFVTRBY3c5YmRwOElNWmVLaGlwQndvajVCYXM5S0ZjMFpiTUNmVFlxTHhCbWZ5SkVxOHpzengzeEhKT1UyTWN2UlliMVJsakVZNWJuQlBMTHZhSGdFT1g3TDhYLVBtWW1PRmp1UENZSDg?oc=5)
+- **[Creadores] Pautips contó qué hará con los $200 millones que ganó en MasterChef Celebrity - Infobae** — 22/12/2026 09:01 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUGk4ZFhoLWNYMXpIMHBEUjA5YzA0T0c5MXdPRGJIQzRBN0ZSbzl6RFFzZ3JiOHg0X3E4dGU0bDBFUUQtdUZvS1hSamVfQ3BaNU81MFI3SnNuVm9SLVpjdTZpaFFTSU14WlcwSkxnMmc4ell5cGg0Ui1adWZCdV9tdzJRTGE4QVoyTUJMMElxWFNOR1I0UjVhNEZWakttTWVyVXY2T2RHaUhCYmU1Y2RHV2VtMWtYSDlPazE2MHRxaGMtdEZiM2Jud1hmM0M?oc=5)
+- **[Creadores] Pautips hizo varias revelaciones tras ganar ‘MasterChef Celebrity Colombia 2026’: habló de nietos, trastornos y más - Infobae** — 21/12/2026 09:34 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLTlmaHJybnE1YVMzbXBHV2ZRVWdiZFF4TjZWQlhDajFLRndINWZWRVFFZWZvT3ROUGxTX2RjSVZFY1lYZWxLeUl0ZDFWYW5Ca1RDQl9RUW9VZWxEZVZ6RVdBcldtbENsdFZUMUphbjBGNDU4d0hUMjk2d1pfVVQzRmQ3bUV4dzZ0UEFPY2xCdzlQM3lqRVdxLVdiVXhFTzc0MDFLM3lpa0pid1M1dHNMYXBCWnlVUjMzS2FfMHVZTXFqb2V3d2lsTXk5YVRiZ2k2MVcweTB2V2J4V1BaSU9sYlpwNjhWal9ReDdzeNIBhwJBVV95cUxNRWdwTU8xTzgwN1p2NTZ1TXgxcFdKaGlmb1hqRTZoVk9xTE42ME9Bc0FWMzdMOTZXUnM1R2dBRWZXdUZ4N19lV3lTeHR1Qk8ySkJWYkJ5dGdYbTNNSlRpazAxVFdFUHBVc3ZLdnZRQUdIOVU4R0xLUDdDR3RrS2lWckxlY3IxWTE0dmV6cEdTNTVTUG9Xd0dJWDdackpTczh1c2JSZEU2eERiUUFNazVFdUZCYUV2RG9FamYzU0RFVjYweHVQRHFaSThDR2lnQlBLUTRseHo4UFJncUx0RTVfUUg2UU5INnMzZDBVckU0cURfT281eE04RjhXcUFtN01DcDFEdmNqVQ?oc=5)
 
 ## Creadores principales vigilados
 
