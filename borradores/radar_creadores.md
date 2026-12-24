@@ -1,23 +1,23 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 24/12/2026 12:07 PM (hora de Colombia)
+Actualizado: 24/12/2026 05:37 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 12.
+Clips incluidos: 10.
 Noticias recientes: 4.
-Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 4, Emergente por verificar: 1, Influencer de respaldo: 3.
+Distribución por categoría: Clip de terceros: 5, Cuenta de clips: 3, Influencer de respaldo: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### Minecraft Duo Speedrunning Clips That Make You Wish You Had a Duo
+### Minecraft Speedrunning Clips That Make You Wish You Had a Duo
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos Minecraft
 - Canal que publico: Lingering Potion of the Turtle Master II Clips
 - Publicado: 23/12/2026 09:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 8.202
+- Vistas reportadas por YouTube: 9.301
 - Puntaje heurístico de interés: 7
 - Enlace directo: https://www.youtube.com/watch?v=Z6YSG-8xYYU
 
@@ -27,7 +27,7 @@ Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 4, Emergente
 - Canal que publico: PalamiClips
 - Publicado: 23/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 16.733
+- Vistas reportadas por YouTube: 17.297
 - Puntaje heurístico de interés: 7
 - Enlace directo: https://www.youtube.com/watch?v=MsFO1UpBwQY
 
@@ -37,17 +37,27 @@ Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 4, Emergente
 - Canal que publico: INMORTAL FF
 - Publicado: 24/12/2026 12:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 7.496
+- Vistas reportadas por YouTube: 14.426
 - Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=dYLNFCkf20o
+
+### SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samulx
+- Categoria: Clip de terceros
+- Creador/canal detectado: Samulx
+- Canal que publico: LagangaWSLCWLR
+- Publicado: 23/12/2026 09:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 2.480
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=HuqfebWRL6Y
 
 ### "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPONDE | Reydelacity
 - Categoria: Clip de terceros
 - Creador/canal detectado: Rey de la City
 - Canal que publico: LagangaWSLCWLR
-- Publicado: 23/12/2026 06:00 PM
+- Publicado: 23/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 906
+- Vistas reportadas por YouTube: 995
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=e5-oBac-x1k
 
@@ -56,9 +66,9 @@ Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 4, Emergente
 - Creador/canal detectado: Cuenta de clips: MR Moroclips
 - Creador relacionado en el título: MrStivenTC
 - Canal que publico: MR Moroclips
-- Publicado: 23/12/2026 07:00 PM
+- Publicado: 22/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 45.304
+- Vistas reportadas por YouTube: 48.780
 - Puntaje heurístico de interés: 6
 - Enlace directo: https://www.youtube.com/watch?v=Qid97iaXWuo
 
@@ -66,9 +76,9 @@ Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 4, Emergente
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: West Coast Clips
 - Canal que publico: West Coast Clips
-- Publicado: 24/12/2026 04:00 AM
+- Publicado: 24/12/2026 05:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 6.995
+- Vistas reportadas por YouTube: 19.568
 - Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=6SNgvMZsnaw
 
@@ -79,57 +89,27 @@ Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 4, Emergente
 - Canal que publico: Reydelacityclips
 - Publicado: 23/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 250
+- Vistas reportadas por YouTube: 268
 - Puntaje heurístico de interés: 1
 - Enlace directo: https://www.youtube.com/watch?v=R2-uVggmCu0
 
-### WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Lonche de Huevito Clips
-- Canal que publico: Lonche de Huevito Clips
-- Publicado: 22/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 8
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=TjWOV1v-W2s
-
-### BELLAKATH LLEGA A COLOMBIA CON DEIBY Y ASÍ LA RECIBIERON 😱 | LO MEJOR DE KICK MX #6
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: Lo Mejor de Kick MX
-- Canal que publico: Lo Mejor de Kick MX
-- Publicado: 23/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.654
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=EcOuM1SVGuA
-
-### GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
+### MI REACCIÓN AL GANAR MASTERCHEF CELEBRITY 2026!
 - Categoria: Influencer de respaldo
 - Creador/canal detectado: Pautips
 - Canal que publico: Pautips
 - Publicado: 22/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 203.818
-- Puntaje heurístico de interés: 8
+- Vistas reportadas por YouTube: 207.154
+- Puntaje heurístico de interés: 9
 - Enlace directo: https://www.youtube.com/watch?v=oMhus_ekNYM
-
-### YEFERSON COSSIO: La verdad detrás de su separación
-- Categoria: Influencer de respaldo
-- Creador/canal detectado: Yeferson Cossio
-- Canal que publico: La Placa
-- Publicado: 22/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 12.740
-- Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=nDi40CRNsQc
 
 ### Lo que hizo Pautips para ganar MasterChef Celebrity 2026
 - Categoria: Influencer de respaldo
 - Creador/canal detectado: Pautips
 - Canal que publico: La Placa
-- Publicado: 23/12/2026 01:00 PM
+- Publicado: 23/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 2.498
+- Vistas reportadas por YouTube: 2.942
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=Yd9CZSxURHk
 
@@ -137,12 +117,12 @@ Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 4, Emergente
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### Minecraft Duo Speedrunning Clips That Make You Wish You Had a Duo
+### Minecraft Speedrunning Clips That Make You Wish You Had a Duo
 - **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** Minecraft Duo Speedrunning Clips That Make You Wish You Had a Duo
-- **Texto en pantalla:** Minecraft Duo Speedrunning Clips That Make You Wish You Had a Duo
+- **Título sugerido:** Minecraft Speedrunning Clips That Make You Wish You Had a Duo
+- **Texto en pantalla:** Minecraft Speedrunning Clips That Make You Wish You Had a Duo
 - **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=Z6YSG-8xYYU
@@ -166,6 +146,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=dYLNFCkf20o
+
+### SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samulx
+- **Gancho A:** ¿Ya habías visto este momento de Samulx? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Samulx.
+- **Título sugerido:** SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samulx
+- **Texto en pantalla:** SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samul
+- **Descripción:** Fragmento relacionado con Samulx. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=HuqfebWRL6Y
 
 ### "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPONDE | Reydelacity
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -207,45 +197,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=R2-uVggmCu0
 
-### WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
-- **Gancho A:** ¿Ya habías visto este momento de Cuenta de clips: Lonche de Huevito Clips? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Cuenta de clips: Lonche de Huevito Clips.
-- **Título sugerido:** WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
-- **Texto en pantalla:** WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
-- **Descripción:** Fragmento relacionado con Cuenta de clips: Lonche de Huevito Clips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=TjWOV1v-W2s
-
-### BELLAKATH LLEGA A COLOMBIA CON DEIBY Y ASÍ LA RECIBIERON 😱 | LO MEJOR DE KICK MX #6
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: Lo Mejor de Kick MX? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: Lo Mejor de Kick MX.
-- **Título sugerido:** BELLAKATH LLEGA A COLOMBIA CON DEIBY Y ASÍ LA RECIBIERON 😱 | LO MEJOR DE KICK MX #6
-- **Texto en pantalla:** BELLAKATH LLEGA A COLOMBIA CON DEIBY Y ASÍ LA RECIBIERON 😱 | LO MEJOR 
-- **Descripción:** Fragmento relacionado con Emergente: Lo Mejor de Kick MX. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=EcOuM1SVGuA
-
-### GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
+### MI REACCIÓN AL GANAR MASTERCHEF CELEBRITY 2026!
 - **Gancho A:** ¿Ya habías visto este momento de Pautips? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Pautips.
-- **Título sugerido:** GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
-- **Texto en pantalla:** GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
+- **Título sugerido:** MI REACCIÓN AL GANAR MASTERCHEF CELEBRITY 2026!
+- **Texto en pantalla:** MI REACCIÓN AL GANAR MASTERCHEF CELEBRITY 2026!
 - **Descripción:** Fragmento relacionado con Pautips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
 - **Fuente original:** https://www.youtube.com/watch?v=oMhus_ekNYM
-
-### YEFERSON COSSIO: La verdad detrás de su separación
-- **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Yeferson Cossio.
-- **Título sugerido:** YEFERSON COSSIO: La verdad detrás de su separación
-- **Texto en pantalla:** YEFERSON COSSIO: La verdad detrás de su separación
-- **Descripción:** Fragmento relacionado con Yeferson Cossio. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
-- **Fuente original:** https://www.youtube.com/watch?v=nDi40CRNsQc
 
 ### Lo que hizo Pautips para ganar MasterChef Celebrity 2026
 - **Gancho A:** ¿Ya habías visto este momento de Pautips? 👀
@@ -259,9 +219,9 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 ## Noticias y contexto
 
+- **[Creadores] “Estoy tan triste”: Westcol enfrenta a la justicia por sus comentarios sobre la comunidad LGBTIQ+ - Chica Noticias** — 24/12/2026 03:46 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZMUUyd0o1NEk3ZUZCcDQzYVFubGdhUjd6SUo1N1RraEM5UWNpUmlnclpMc29NWHVSbXZxUmZtQnVaOExWTU1MNjhUZm11QVFPblJ4MWctQ2xaazEycFE?oc=5)
 - **[Creadores] ¿Yeferson Cossio regresará con su expareja?: comentario encendió las redes sociales - Noticias RCN** — 24/12/2026 08:14 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUWNBN3BtYUZ1M015dnVTT0ppOEhNSU44RERkRE5hUjhibG1aOUpCQTNVOFFWSHNFcDZHUHdNSS1IWGRkdzVlci1RNkFkdVhMMFB1VnFqWVUxX3NPYTRPR2xqVnh6R2pWclpVU2dYYW1hM29HMDdudDhlM3RHVl9JbGVGTy1FcGIzOUljOExZVEpLVVl5MVZjX1JEbzk4dFgycHfSAaIBQVVfeXFMTkN0NjZEY2NNQ0loSzFEN1NjN3RMVHlKUFY4eGVzZ3lzWlVmdmZ2Q1Z1RC1NWVRLaWc4c192UGNkelFxMkhmNElJdlM5Y2ZuRmZsbHJJdFB5cGUwc1dXWHZGTlhlTXRqcFlpOWg5bVpjSnlVQ2tuRFYxd2tUbkJsT1VySFZpZ0I1dUhMTjdULWwtODRqTkhuMVctZEs2QmhsNndR?oc=5)
 - **[Creadores] Westcol irá ante la justicia por comentarios sobre la comunidad LGBTIQ+: “Estoy tan triste” - Eluniversal.com.co** — 23/12/2026 08:16 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTVhwQW1pTC1mRGFMUjAwT3otajRGcXdoSHlxb0c4ZktaQVFYalBzMEVBRnVucDMxT0RFc2x6VThrT3ZoRGJFTTExbWFaMjA2U0VsNUVac0xXeUhoN1lQMUhaSFdzVW9zemhzdjRlaU8zVllzRFo1UGh3THBTNUVhUU1nd3NOb2w0OVpnZXNadFpsVUI1MXlVeEN1SHRwSC1kVXlWd0ppTC1SQW5jRVFyY0Z3SFhTWWU2bm5aRDNLdDV4MDhHMzdlMHVnSG1Nd0EtRU41X1dmRQ?oc=5)
-- **[Creadores] Westcol tendrá que comparecer ante la justicia por comentarios despectivos contra la comunidad Lgbtiq+ y así reaccionó: “Estoy tan triste” - Infobae** — 23/12/2026 01:51 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSTZzcVBqVXNGWlFKTll6X1AxY0RPYXpoNmpPbExGRGo3OHE1dzJTY1BFLVpPUl8wTG5jQ25zWXU1dnVlUm1ILTYzS1FlZVM1WUhRT3pncmtrcXl5ZU5NckUzb0pWWTFYZndDLTY3bDRjVWtjOUFyaWxNc1h4Rm9VTlpNS180SEhWb3l6Q0NLMlV2MUlkRXhCMWlDQlpjVEEtZzVJTVpBTHlvNEN3YXlxV3BqWDlLM3RSMTh0WFNRQmpCWm5qaHMxS0pDbmt1Z2pUN3N4eE4tVTJaRjhnMDJUQWVOSXl0NDd6QmtqVXl3TVpJbXJZb3IwYVZzX2FVQlFmSlFyMm5XN21lZVnSAaYCQVVfeXFMTUN2QmJrQV9wNXkzNTk2OGtzSjU5elg1UTNjNXRSbFExYzYtS25MdG9rT3VwWWFSbnpvSy1jSmQtZG9jbTdMS290MThDdVFXaWFBMnlFT1RUSlRVQnZZQURLb3VXWXBrWFBOMGFuMmdiaWRrN3BmWkdiOVZLWFpiT0hVaGRid3lLcTZHZGpxTHhEbGhwcWxhRmFUSUlLemtKYWRsRlREUkxfdTg0VFd6cEw1UkhBa0JaSHAyWGh6YkMwRzFfUUwyUGN4UTBvUUVrVDFCT3JMdlZNV0xCWEVPc0dxNDNENFRsUzA3MWlTd2NrT3VLM04tZnVQT0NYeG4xVzlFcGVTS3NkVmhkdEJoNXByR1pST19BNDk4aUh6Wk5JYmcwcU1R?oc=5)
 - **[Creadores] Yina Calderón reaccionó tras señalamientos de una supuesta relación amorosa con Gustavo Petro - Publimetro Colombia** — 22/12/2026 09:17 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOelFfSHRYYjZqNFZqNjdwTXViY3d2NkYyZTQtM0l0U092ZjlLWURWNE95U1BfWU5FTXVmZnkzbUJ1dldlS3N3NXpaUF9VN0N3eXFxZUVRemhVNUhwZ3NuOGtvTHdmcl9mblJ5bEpyRlQxeW5UcVJudmNMaF9MS195RmdKX0ZnODNFbjJ6cjZ5ZW9BUmJMd2M5bmtIZk9Za0N5VHlKMXU3WnVISXFxUV81RnFrS2Fsd3FObzg5SUkxYjViSEF3TkFPdTJLZlZZOGNnNE5jZ2ttMjE2R3pFM21tOQ?oc=5)
 
 ## Creadores principales vigilados
@@ -286,6 +246,8 @@ Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferi
 
 - **VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch** (candidata por revisar) — última detección: 2026-12-24
   - https://www.youtube.com/watch?v=MsFO1UpBwQY
+- **Minecraft Speedrunning That Make You Wish You Had a Duo** (candidata por revisar) — última detección: 2026-12-24
+  - https://www.youtube.com/watch?v=Z6YSG-8xYYU
 - **Minecraft Duo Speedrunning That Make You Wish You Had a Duo** (candidata por revisar) — última detección: 2026-12-24
   - https://www.youtube.com/watch?v=Z6YSG-8xYYU
 - **Naim "TENEMOS QUE HABLAR". Esta es la verdad sobre todo** (candidata por revisar) — última detección: 2026-12-23
@@ -343,8 +305,6 @@ Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferi
   - https://www.youtube.com/watch?v=CVssZC80EG4
 - **El secreto de los cliperos para sacar 20 en minutos** (candidata por revisar) — última detección: 2026-11-13
   - https://www.youtube.com/watch?v=7n3zUxKpsXE
-- **KatieB VOTES For The FUNNIEST QSMP In The QSMP AWARDS! QSMP 2 Minecraft** (candidata por revisar) — última detección: 2026-11-12
-  - https://www.youtube.com/watch?v=EdG8FENpOqM
 
 ## Busquedas de emergentes
 
