@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 23/12/2026 01:51 PM (hora de Colombia)
+Actualizado: 23/12/2026 07:04 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 9.
-Noticias recientes: 6.
-Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 5, Influencer de respaldo: 2.
+Clips incluidos: 8.
+Noticias recientes: 7.
+Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 3, Influencer de respaldo: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -17,30 +17,29 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 5, Influence
 - Canal que publico: PalamiClips
 - Publicado: 22/12/2026 10:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 12.406
+- Vistas reportadas por YouTube: 14.796
 - Puntaje heurístico de interés: 7
 - Enlace directo: https://www.youtube.com/watch?v=MsFO1UpBwQY
 
-### Naim: "TENEMOS QUE HABLAR". Esta es la verdad sobre todo
+### SAMULX VUELVE a VENEZUELA DESPUÉS de 11 AÑOS 🇻🇪 "16 DÓLARES un PIRULÍN" 😱 | Samulx
 - Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos de streamers
-- Canal que publico: Naim darrechi clip
-- Publicado: 21/12/2026 07:00 PM
+- Creador/canal detectado: Samulx
+- Canal que publico: LagangaWSLCWLR
+- Publicado: 23/12/2026 06:57 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 4.129
-- Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=NvVAZtp1oMA
+- Vistas reportadas por YouTube: 28
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=Z-2QxZAV1p0
 
-### VOLVI AL PRECISO EN MIRA JUNTO A UNA LEYENDA EN FREE FIRE🥵|Mrstiven
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: MR Moroclips
-- Creador relacionado en el título: MrStivenTC
-- Canal que publico: MR Moroclips
-- Publicado: 22/12/2026 04:00 PM
+### "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPONDE | Reydelacity
+- Categoria: Clip de terceros
+- Creador/canal detectado: Rey de la City
+- Canal que publico: LagangaWSLCWLR
+- Publicado: 23/12/2026 06:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 28.255
-- Puntaje heurístico de interés: 6
-- Enlace directo: https://www.youtube.com/watch?v=Qid97iaXWuo
+- Vistas reportadas por YouTube: 80
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=e5-oBac-x1k
 
 ### REACCIONANDO A TIKTOK QUE MANADAN LOS SEGUIDORES | REYDELACITY
 - Categoria: Cuenta de clips
@@ -49,41 +48,31 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 5, Influence
 - Canal que publico: Reydelacityclips
 - Publicado: 23/12/2026 01:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 100
+- Vistas reportadas por YouTube: 173
 - Puntaje heurístico de interés: 1
 - Enlace directo: https://www.youtube.com/watch?v=R2-uVggmCu0
-
-### 2027 QUIERO SER TIKTOKER | REYDELACITY
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
-- Publicado: 23/12/2026 01:00 AM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 60
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=gfH_hNqcMyo
 
 ### ¡33 KILLS entre tres! MrStiven y la VIEJA ESCUELA volvieron a Free Fire 🔥
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
 - Creador relacionado en el título: MrStivenTC
 - Canal que publico: INSANO TC CLIPS
-- Publicado: 22/12/2026 09:00 PM
+- Publicado: 22/12/2026 08:00 PM
 - Fuente: YouTube / yt-dlp
 - Vistas reportadas por YouTube: 0
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=tmhVwy3Mu1o
 
-### WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
+### MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free Fire
 - Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Lonche de Huevito Clips
-- Canal que publico: Lonche de Huevito Clips
+- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: INSANO TC CLIPS
 - Publicado: 22/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 7
+- Vistas reportadas por YouTube: 0
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=TjWOV1v-W2s
+- Enlace directo: https://www.youtube.com/watch?v=grtDO5ZkcCc
 
 ### GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
 - Categoria: Influencer de respaldo
@@ -91,7 +80,7 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 5, Influence
 - Canal que publico: Pautips
 - Publicado: 22/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 184.994
+- Vistas reportadas por YouTube: 192.623
 - Puntaje heurístico de interés: 8
 - Enlace directo: https://www.youtube.com/watch?v=oMhus_ekNYM
 
@@ -101,7 +90,7 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 5, Influence
 - Canal que publico: La Placa
 - Publicado: 23/12/2026 01:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
+- Vistas reportadas por YouTube: 11
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=Yd9CZSxURHk
 
@@ -119,25 +108,25 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=MsFO1UpBwQY
 
-### Naim: "TENEMOS QUE HABLAR". Esta es la verdad sobre todo
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos de streamers? 👀
+### SAMULX VUELVE a VENEZUELA DESPUÉS de 11 AÑOS 🇻🇪 "16 DÓLARES un PIRULÍN" 😱 | Samulx
+- **Gancho A:** ¿Ya habías visto este momento de Samulx? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos de streamers.
-- **Título sugerido:** Naim: "TENEMOS QUE HABLAR". Esta es la verdad sobre todo
-- **Texto en pantalla:** Naim: "TENEMOS QUE HABLAR". Esta es la verdad sobre todo
-- **Descripción:** Fragmento relacionado con Series y eventos de streamers. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Samulx.
+- **Título sugerido:** SAMULX VUELVE a VENEZUELA DESPUÉS de 11 AÑOS 🇻🇪 "16 DÓLARES un PIRULÍN" 😱 | Samulx
+- **Texto en pantalla:** SAMULX VUELVE a VENEZUELA DESPUÉS de 11 AÑOS 🇻🇪 "16 DÓLARES un PIRULÍN
+- **Descripción:** Fragmento relacionado con Samulx. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=NvVAZtp1oMA
+- **Fuente original:** https://www.youtube.com/watch?v=Z-2QxZAV1p0
 
-### VOLVI AL PRECISO EN MIRA JUNTO A UNA LEYENDA EN FREE FIRE🥵|Mrstiven
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+### "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPONDE | Reydelacity
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** VOLVI AL PRECISO EN MIRA JUNTO A UNA LEYENDA EN FREE FIRE🥵|Mrstiven
-- **Texto en pantalla:** VOLVI AL PRECISO EN MIRA JUNTO A UNA LEYENDA EN FREE FIRE🥵|Mrstiven
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPONDE | Reydelacity
+- **Texto en pantalla:** "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPO
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=Qid97iaXWuo
+- **Fuente original:** https://www.youtube.com/watch?v=e5-oBac-x1k
 
 ### REACCIONANDO A TIKTOK QUE MANADAN LOS SEGUIDORES | REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -149,16 +138,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=R2-uVggmCu0
 
-### 2027 QUIERO SER TIKTOKER | REYDELACITY
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** 2027 QUIERO SER TIKTOKER | REYDELACITY
-- **Texto en pantalla:** 2027 QUIERO SER TIKTOKER | REYDELACITY
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=gfH_hNqcMyo
-
 ### ¡33 KILLS entre tres! MrStiven y la VIEJA ESCUELA volvieron a Free Fire 🔥
 - **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -169,15 +148,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=tmhVwy3Mu1o
 
-### WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
-- **Gancho A:** ¿Ya habías visto este momento de Cuenta de clips: Lonche de Huevito Clips? 👀
+### MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free Fire
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Cuenta de clips: Lonche de Huevito Clips.
-- **Título sugerido:** WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
-- **Texto en pantalla:** WILLITO REVELA SU NUEVA URUS PERFORMANTE 🔥 | Willito
-- **Descripción:** Fragmento relacionado con Cuenta de clips: Lonche de Huevito Clips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free Fire
+- **Texto en pantalla:** MrStiven iba por 300 KILLS y hasta el audio le llegaba tarde 😂 | Free 
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=TjWOV1v-W2s
+- **Fuente original:** https://www.youtube.com/watch?v=grtDO5ZkcCc
 
 ### GANÉ MASTERCHEF CELEBRITY Y ESTO PASO!
 - **Gancho A:** ¿Ya habías visto este momento de Pautips? 👀
@@ -201,8 +180,9 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 ## Noticias y contexto
 
+- **[Creadores] Westcol tendrá que comparecer ante la justicia por comentarios despectivos contra la comunidad Lgbtiq+ y así reaccionó: “Estoy tan triste” - Infobae** — 23/12/2026 01:51 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSTZzcVBqVXNGWlFKTll6X1AxY0RPYXpoNmpPbExGRGo3OHE1dzJTY1BFLVpPUl8wTG5jQ25zWXU1dnVlUm1ILTYzS1FlZVM1WUhRT3pncmtrcXl5ZU5NckUzb0pWWTFYZndDLTY3bDRjVWtjOUFyaWxNc1h4Rm9VTlpNS180SEhWb3l6Q0NLMlV2MUlkRXhCMWlDQlpjVEEtZzVJTVpBTHlvNEN3YXlxV3BqWDlLM3RSMTh0WFNRQmpCWm5qaHMxS0pDbmt1Z2pUN3N4eE4tVTJaRjhnMDJUQWVOSXl0NDd6QmtqVXl3TVpJbXJZb3IwYVZzX2FVQlFmSlFyMm5XN21lZVnSAaYCQVVfeXFMTUN2QmJrQV9wNXkzNTk2OGtzSjU5elg1UTNjNXRSbFExYzYtS25MdG9rT3VwWWFSbnpvSy1jSmQtZG9jbTdMS290MThDdVFXaWFBMnlFT1RUSlRVQnZZQURLb3VXWXBrWFBOMGFuMmdiaWRrN3BmWkdiOVZLWFpiT0hVaGRid3lLcTZHZGpxTHhEbGhwcWxhRmFUSUlLemtKYWRsRlREUkxfdTg0VFd6cEw1UkhBa0JaSHAyWGh6YkMwRzFfUUwyUGN4UTBvUUVrVDFCT3JMdlZNV0xCWEVPc0dxNDNENFRsUzA3MWlTd2NrT3VLM04tZnVQT0NYeG4xVzlFcGVTS3NkVmhkdEJoNXByR1pST19BNDk4aUh6Wk5JYmcwcU1R?oc=5)
+- **[Creadores] Westcol criticó la fecha a la citación a una audiencia por el proceso legal de 2022 por declaraciones contra la comunidad Lgbti+ - Infobae** — 23/12/2026 01:24 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMikAJBVV95cUxOaVBaaEhwS2hzNVdVWFl5UjJnVUNjQndmV2lsWmtrY3pmWTY1VU9DNlR4WG9abDdLRC1naWJwNFBaTW9TNmtyUklYUFRmTGdQMlQyTzVfXzBIRWxhLVloNHphcFgyX1BvUzFSOGRrdVhFVk5uQWVfVkVyb25feXo5a1UxTzdzMG9Fd1VBbFdQQk1ERGQ0VEs0U19LV2s3Ylc1SmsyNzZDMktqUXpFaUxaYmlfQ3VSMGdZeHJNQmZiZlJXOWNpRkFNZTJmRDRqZE1IRGJVakRKY3pHbXA1QzhvSkd0T0txd3dvUnJUQ0phTk5CbHAxbDhodmgxcUZnOTFZMmZfUVRNZU1zS0g0WkZoVw?oc=5)
 - **[Creadores] Yina Calderón reaccionó tras señalamientos de una supuesta relación amorosa con Gustavo Petro - Publimetro Colombia** — 22/12/2026 09:17 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOelFfSHRYYjZqNFZqNjdwTXViY3d2NkYyZTQtM0l0U092ZjlLWURWNE95U1BfWU5FTXVmZnkzbUJ1dldlS3N3NXpaUF9VN0N3eXFxZUVRemhVNUhwZ3NuOGtvTHdmcl9mblJ5bEpyRlQxeW5UcVJudmNMaF9MS195RmdKX0ZnODNFbjJ6cjZ5ZW9BUmJMd2M5bmtIZk9Za0N5VHlKMXU3WnVISXFxUV81RnFrS2Fsd3FObzg5SUkxYjViSEF3TkFPdTJLZlZZOGNnNE5jZ2ttMjE2R3pFM21tOQ?oc=5)
-- **[Creadores] Westcol hace su Marranada de la W en Itagüí: lo que se sabe - Telemedellín** — 22/12/2026 05:45 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMigAFBVV95cUxNc1ZKMy1vWGtSQzBWQ0J0b3Q3d3J6VlhoZHE1bWZGd1REMlllRW5VT0tLa041MjdRZ3lmS1Y1Q3JqT004OWlrR2dEbDdPdUVrUkZ2dGp5WWZOVkNZbl9hSDJnZDNoNmZNX0V1SzY4NUFBcTRKN3F2NVNad0l3WnBYSw?oc=5)
 - **[Creadores] Yina Calderón reaccionó a supuestas imágenes junto a Gustavo Petro y aclaró si tuvieron un romance: “Solo me faltaba esto” - Infobae** — 22/12/2026 10:38 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNEw0dEN0OUdvRTE1Q1RadmRKaWZUSWZaRVdZWjNwRWhNTllUc2pfN0RZbmExYlI2OVZCbmVhUmRpVHZvMkROTnJXQ3I4MU1mSGx0dmQ4RWExbzlxQjVxbm5nejAtTktvSDdDa0pfMnVRZ2JsTE4yc2pwSEc2WlpYSXp6am9GeDBpNzhTZmFOVVNPMENqZ290WXVZWTR4MVRmUGRkalNRM3BjMHBPLUFCVUxIY0Y2Ul9wT2tkVkZIMkQyVHB5NEtuOEFFbHRvTUlFSUcwTk9jMmtoMmtyNTU3d1NkT0g5RWdoa0lEVGhZaHp3MWNHdUJJ0gGSAkFVX3lxTE1IdmQxQmlVdzZsUFhGY1lPdDZPWnprSWV4S0tFRldGdlI3ZUFFWFRRS0xuMy1OSVl2ZXZBQzc1TkUwcjk5MXBuaGd6MVYzbkxyTk5Ya2h0REhjWXNEXzB1MHR4SkVZQXUtRmdfVVJQUUU0Z1drWW5ja0paRTJRaHU3bC12ODQ1VjZVaHYycTVBTE9UQnRZYklnQW5tX0FtMVZZMDZudHRqbVo5UUVBNTRQNU1ickpNMkh0T1k1eGJvZTF3d09HQUtnR3J4YXgtVXMzSzVVcUR0cmZ0SkZXeXBMVElaLUNLSTdhNTBOdENJOHdQcERtRmtwNHJvaC1WOVB0MkFyMlA3SVJWVVlOUFZxUkE?oc=5)
 - **[Creadores] Luisa Fernanda W responde a las críticas por bromear con los nombres de las ex de Pipe Bueno para su futura hija: “La cantidad de inseguras que hay” - Infobae** — 22/12/2026 10:36 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMimgJBVV95cUxQRXdlZDV1VWFGcjBQakIyb2ZJWEw2dFB5UUVEdE8yLU41Vi1hQVo5YlNvTGV4bGJrRHc0Ukc3S3FYOGdtVzRtSU9sWEI5cjhIZzhWN2x2SU1oVTBaeVhsTlhWeXU2SXNUelJwMXhrWWtySG5tTHJNOWF5S01pdl9TWG5vd3F6MUs1c2U2NzhiVGpUYl9nbl9YbU5sMHhxTnR0eU01MEY3NVVDMmhTV3JwNUU4ajZSc29UY3g5ckhPWkx0dFVxaWVUTnBDeVZLdHB2bVRsQ0hLVEVJS0JRVWJlZE1HYThoUmk1TzQzWFpsX1lRdVhNdzNqQldReEEydUo3Wm1xaXJtTkt6ZWJCT2VUanFmcDhWYjBTSGfSAbQCQVVfeXFMTnRvelJXNzNtdDBVNlp2TU83RXctVHczREZCLTRaeW1SSkVCRlR6eEp2WUYzUXRKTnRDRTNqdDdxcVRJUmVlZzFfMGdwc2FfclhaOU00SWpBdGpIT0poaHZnU3Iwd25xNVFUdXhBSS1mcXVZVnVlTE8wN3hKRW9OaDJXUGNlX0FNT1o5RlduVW1nbUdaNWdhMW9LLVBaU2FISmJpbE9UQXdmbnVFeUZLZzlXZ19uc1A2MV9RUXRhdVJ1aGlMY3ZmdXY0V3VkN0tydlBRNlQ0Y21YRFVnWjF4WDhvTHFxLTdXcnljTlpwV0VJQ0RPTEdscktEOF8xTlpOTk90TDRRdDNSTWFRYS1uUVpYcGliRFYxay13Zjc0czY5X3N5LXdpVE9IeGhGOXFvTWtOSlQ?oc=5)
 - **[Creadores] Pautips contó qué hará con los $200 millones que ganó en MasterChef Celebrity - Infobae** — 22/12/2026 09:01 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUGk4ZFhoLWNYMXpIMHBEUjA5YzA0T0c5MXdPRGJIQzRBN0ZSbzl6RFFzZ3JiOHg0X3E4dGU0bDBFUUQtdUZvS1hSamVfQ3BaNU81MFI3SnNuVm9SLVpjdTZpaFFTSU14WlcwSkxnMmc4ell5cGg0Ui1adWZCdV9tdzJRTGE4QVoyTUJMMElxWFNOR1I0UjVhNEZWakttTWVyVXY2T2RHaUhCYmU1Y2RHV2VtMWtYSDlPazE2MHRxaGMtdEZiM2Jud1hmM0M?oc=5)
@@ -228,10 +208,10 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
-- **Naim "TENEMOS QUE HABLAR". Esta es la verdad sobre todo** (candidata por revisar) — última detección: 2026-12-23
-  - https://www.youtube.com/watch?v=NvVAZtp1oMA
 - **VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch** (candidata por revisar) — última detección: 2026-12-23
   - https://www.youtube.com/watch?v=MsFO1UpBwQY
+- **Naim "TENEMOS QUE HABLAR". Esta es la verdad sobre todo** (candidata por revisar) — última detección: 2026-12-23
+  - https://www.youtube.com/watch?v=NvVAZtp1oMA
 - **¡Intentó NADAR en LAVA en Minecraft! 🔥 Rawita EliteCraft 4** (candidata por revisar) — última detección: 2026-12-20
   - https://www.youtube.com/watch?v=-Ux8RevGwK0
 - **The Best Moments of the Idiots in Minecraft Murder Mystery** (candidata por revisar) — última detección: 2026-12-17
