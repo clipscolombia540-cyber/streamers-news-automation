@@ -1,15 +1,26 @@
 {
-  "actualizado": "2026-12-23T19:04:06.320533-05:00",
+  "actualizado": "2026-12-24T03:32:54.837660-05:00",
   "series": [
     {
       "nombre": "VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch",
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-23T06:16:48.189168-05:00",
-      "ultima_deteccion": "2026-12-23T19:04:06.320533-05:00",
+      "ultima_deteccion": "2026-12-24T03:32:54.837660-05:00",
       "canal_muestra": "PalamiClips",
       "enlaces": [
         "https://www.youtube.com/watch?v=MsFO1UpBwQY"
+      ]
+    },
+    {
+      "nombre": "Minecraft Duo Speedrunning That Make You Wish You Had a Duo",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-24T03:32:54.837660-05:00",
+      "ultima_deteccion": "2026-12-24T03:32:54.837660-05:00",
+      "canal_muestra": "Lingering Potion of the Turtle Master II Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=Z6YSG-8xYYU"
       ]
     },
     {
