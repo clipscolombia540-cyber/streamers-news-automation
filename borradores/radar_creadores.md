@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 25/12/2026 12:20 AM (hora de Colombia)
+Actualizado: 25/12/2026 08:23 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 10.
+Clips incluidos: 11.
 Noticias recientes: 3.
-Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 2, Influencer de respaldo: 1.
+Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 3, Influencer de respaldo: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -15,9 +15,9 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 2, Influence
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos Minecraft
 - Canal que publico: LaironCraft
-- Publicado: 23/12/2026 07:00 PM
+- Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 11.952
+- Vistas reportadas por YouTube: 14.588
 - Puntaje heurístico de interés: 8
 - Enlace directo: https://www.youtube.com/watch?v=1frJ_uwTauY
 
@@ -25,71 +25,82 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 2, Influence
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos Minecraft
 - Canal que publico: Lingering Potion of the Turtle Master II Clips
-- Publicado: 23/12/2026 07:00 PM
+- Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 9.988
+- Vistas reportadas por YouTube: 10.262
 - Puntaje heurístico de interés: 7
 - Enlace directo: https://www.youtube.com/watch?v=Z6YSG-8xYYU
+
+### BEST EXTREME MINECRAFT CLIPS DAY 1
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos Minecraft
+- Canal que publico: Peereira7 Vod
+- Publicado: 23/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 11.113
+- Puntaje heurístico de interés: 7
+- Enlace directo: https://www.youtube.com/watch?v=kq8GETESaMU
+
+### VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos de streamers
+- Canal que publico: PalamiClips
+- Publicado: 23/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 17.936
+- Puntaje heurístico de interés: 7
+- Enlace directo: https://www.youtube.com/watch?v=MsFO1UpBwQY
 
 ### LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos Minecraft
 - Canal que publico: Clipero30
-- Publicado: 23/12/2026 07:00 PM
+- Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 15.650
+- Vistas reportadas por YouTube: 16.949
 - Puntaje heurístico de interés: 5
 - Enlace directo: https://www.youtube.com/watch?v=lz2TtEWlCxs
 
-### 🤬LA PUT* CAPTURADORA SI CHIMBEA PARCE😂 Y Me Tiene Kga0* #ff #funny #freefire #mrstiven
+### 🥵🌲MERRY CHRISTMAS YOU SORRY BOTS 🤣 #freefire #ff #mrstiven
 - Categoria: Clip de terceros
 - Creador/canal detectado: MrStivenTC
 - Canal que publico: INMORTAL FF
-- Publicado: 23/12/2026 07:00 PM
+- Publicado: 25/12/2026 12:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 19.266
-- Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=dYLNFCkf20o
-
-### SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samulx
-- Categoria: Clip de terceros
-- Creador/canal detectado: Samulx
-- Canal que publico: LagangaWSLCWLR
-- Publicado: 23/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 2.741
+- Vistas reportadas por YouTube: 1.757
 - Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=HuqfebWRL6Y
+- Enlace directo: https://www.youtube.com/watch?v=WTWDwBOf0EY
 
 ### "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPONDE | Reydelacity
 - Categoria: Clip de terceros
 - Creador/canal detectado: Rey de la City
 - Canal que publico: LagangaWSLCWLR
-- Publicado: 23/12/2026 07:00 PM
+- Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.169
+- Vistas reportadas por YouTube: 1.364
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=e5-oBac-x1k
-
-### 🥵🌲FELÍZ NAVIDAD HPTS BOTS 🤣 #freefire #ff #mrstiven
-- Categoria: Clip de terceros
-- Creador/canal detectado: MrStivenTC
-- Canal que publico: INMORTAL FF
-- Publicado: 25/12/2026 12:01 AM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 72
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=WTWDwBOf0EY
 
 ### DEIBY INVITA A BELLAKATH A UNA CITA POR COLOMBIA 😍 | DEIBY RUIZ | MANSION VIP 2
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: West Coast Clips
 - Canal que publico: West Coast Clips
-- Publicado: 24/12/2026 04:00 AM
+- Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 26.197
+- Vistas reportadas por YouTube: 28.073
 - Puntaje heurístico de interés: 6
 - Enlace directo: https://www.youtube.com/watch?v=6SNgvMZsnaw
+
+### VOLVI AL PRECISO EN MIRA JUNTO A UNA LEYENDA EN FREE FIRE🥵|Mrstiven
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: MR Moroclips
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: MR Moroclips
+- Publicado: 23/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 52.034
+- Puntaje heurístico de interés: 6
+- Enlace directo: https://www.youtube.com/watch?v=Qid97iaXWuo
 
 ### REACCIONANDO A TIKTOK QUE MANADAN LOS SEGUIDORES | REYDELACITY
 - Categoria: Cuenta de clips
@@ -98,7 +109,7 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 2, Influence
 - Canal que publico: Reydelacityclips
 - Publicado: 23/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 285
+- Vistas reportadas por YouTube: 295
 - Puntaje heurístico de interés: 1
 - Enlace directo: https://www.youtube.com/watch?v=R2-uVggmCu0
 
@@ -106,9 +117,9 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 2, Influence
 - Categoria: Influencer de respaldo
 - Creador/canal detectado: Pautips
 - Canal que publico: La Placa
-- Publicado: 23/12/2026 07:00 PM
+- Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3.099
+- Vistas reportadas por YouTube: 3.411
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=Yd9CZSxURHk
 
@@ -136,6 +147,26 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=Z6YSG-8xYYU
 
+### BEST EXTREME MINECRAFT CLIPS DAY 1
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
+- **Título sugerido:** BEST EXTREME MINECRAFT CLIPS DAY 1
+- **Texto en pantalla:** BEST EXTREME MINECRAFT CLIPS DAY 1
+- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=kq8GETESaMU
+
+### VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos de streamers? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos de streamers.
+- **Título sugerido:** VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
+- **Texto en pantalla:** VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
+- **Descripción:** Fragmento relacionado con Series y eventos de streamers. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=MsFO1UpBwQY
+
 ### LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga
 - **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -146,25 +177,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=lz2TtEWlCxs
 
-### 🤬LA PUT* CAPTURADORA SI CHIMBEA PARCE😂 Y Me Tiene Kga0* #ff #funny #freefire #mrstiven
+### 🥵🌲MERRY CHRISTMAS YOU SORRY BOTS 🤣 #freefire #ff #mrstiven
 - **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** 🤬LA PUT* CAPTURADORA SI CHIMBEA PARCE😂 Y Me Tiene Kga0* #ff #funny #freefire #mrstiven
-- **Texto en pantalla:** 🤬LA PUT* CAPTURADORA SI CHIMBEA PARCE😂 Y Me Tiene Kga0* #ff #funny #fr
+- **Título sugerido:** 🥵🌲MERRY CHRISTMAS YOU SORRY BOTS 🤣 #freefire #ff #mrstiven
+- **Texto en pantalla:** 🥵🌲MERRY CHRISTMAS YOU SORRY BOTS 🤣 #freefire #ff #mrstiven
 - **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=dYLNFCkf20o
-
-### SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samulx
-- **Gancho A:** ¿Ya habías visto este momento de Samulx? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Samulx.
-- **Título sugerido:** SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samulx
-- **Texto en pantalla:** SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samul
-- **Descripción:** Fragmento relacionado con Samulx. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=HuqfebWRL6Y
+- **Fuente original:** https://www.youtube.com/watch?v=WTWDwBOf0EY
 
 ### "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPONDE | Reydelacity
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -176,16 +197,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=e5-oBac-x1k
 
-### 🥵🌲FELÍZ NAVIDAD HPTS BOTS 🤣 #freefire #ff #mrstiven
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** 🥵🌲FELÍZ NAVIDAD HPTS BOTS 🤣 #freefire #ff #mrstiven
-- **Texto en pantalla:** 🥵🌲FELÍZ NAVIDAD HPTS BOTS 🤣 #freefire #ff #mrstiven
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=WTWDwBOf0EY
-
 ### DEIBY INVITA A BELLAKATH A UNA CITA POR COLOMBIA 😍 | DEIBY RUIZ | MANSION VIP 2
 - **Gancho A:** ¿Ya habías visto este momento de Cuenta de clips: West Coast Clips? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -195,6 +206,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Cuenta de clips: West Coast Clips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=6SNgvMZsnaw
+
+### VOLVI AL PRECISO EN MIRA JUNTO A UNA LEYENDA EN FREE FIRE🥵|Mrstiven
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** VOLVI AL PRECISO EN MIRA JUNTO A UNA LEYENDA EN FREE FIRE🥵|Mrstiven
+- **Texto en pantalla:** VOLVI AL PRECISO EN MIRA JUNTO A UNA LEYENDA EN FREE FIRE🥵|Mrstiven
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=Qid97iaXWuo
 
 ### REACCIONANDO A TIKTOK QUE MANADAN LOS SEGUIDORES | REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -248,8 +269,12 @@ Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferi
   - https://www.youtube.com/watch?v=1frJ_uwTauY
 - **LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga** (candidata por revisar) — última detección: 2026-12-25
   - https://www.youtube.com/watch?v=lz2TtEWlCxs
-- **VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch** (candidata por revisar) — última detección: 2026-12-24
+- **VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch** (candidata por revisar) — última detección: 2026-12-25
   - https://www.youtube.com/watch?v=MsFO1UpBwQY
+- **BEST EXTREME MINECRAFT DAY 1** (candidata por revisar) — última detección: 2026-12-25
+  - https://www.youtube.com/watch?v=kq8GETESaMU
+- **The Best Moments of the Webones in Murder Mystery in Minecraft But Only TikToks Are Sent 🫩** (candidata por revisar) — última detección: 2026-12-25
+  - https://www.youtube.com/watch?v=6MnZgG_c1Uw
 - **Minecraft Duo Speedrunning That Make You Wish You Had a Duo** (candidata por revisar) — última detección: 2026-12-24
   - https://www.youtube.com/watch?v=Z6YSG-8xYYU
 - **Naim "TENEMOS QUE HABLAR". Esta es la verdad sobre todo** (candidata por revisar) — última detección: 2026-12-23
@@ -298,11 +323,6 @@ Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferi
   - https://www.youtube.com/watch?v=xP9kFZFfDF4
 - **The Streamer Awards and Austin Show Asked Strangers to Condemn Hasan Piker Denims Reacts** (candidata por revisar) — última detección: 2026-11-15
   - https://www.youtube.com/watch?v=5EJJOlxCJ3M
-- **Pvp with You live #minecraft #ytshorts # #youtubeshorts #shortsfeed #mcpe #minecraftsurvival** (candidata por revisar) — última detección: 2026-11-15
-  - https://www.youtube.com/watch?v=_TbnVvnAnQ0
-  - https://www.youtube.com/watch?v=JnyDCulmTVw
-- **Quackity receives Legacy Award at The Streamer Awards 2026** (candidata por revisar) — última detección: 2026-11-14
-  - https://www.youtube.com/watch?v=CVssZC80EG4
 
 ## Busquedas de emergentes
 

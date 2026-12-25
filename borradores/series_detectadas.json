@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-25T00:20:36.283109-05:00",
+  "actualizado": "2026-12-25T08:23:57.844979-05:00",
   "series": [
     {
       "nombre": "Minecraft Speedrunning That Make You Wish You Had a Duo",
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-24T17:37:38.013662-05:00",
-      "ultima_deteccion": "2026-12-25T00:20:36.283109-05:00",
+      "ultima_deteccion": "2026-12-25T08:23:57.844979-05:00",
       "canal_muestra": "Lingering Potion of the Turtle Master II Clips",
       "enlaces": [
         "https://www.youtube.com/watch?v=Z6YSG-8xYYU"
@@ -17,7 +17,7 @@
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-25T00:20:36.283109-05:00",
-      "ultima_deteccion": "2026-12-25T00:20:36.283109-05:00",
+      "ultima_deteccion": "2026-12-25T08:23:57.844979-05:00",
       "canal_muestra": "LaironCraft",
       "enlaces": [
         "https://www.youtube.com/watch?v=1frJ_uwTauY"
@@ -28,7 +28,7 @@
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-25T00:20:36.283109-05:00",
-      "ultima_deteccion": "2026-12-25T00:20:36.283109-05:00",
+      "ultima_deteccion": "2026-12-25T08:23:57.844979-05:00",
       "canal_muestra": "Clipero30",
       "enlaces": [
         "https://www.youtube.com/watch?v=lz2TtEWlCxs"
@@ -39,10 +39,32 @@
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-23T06:16:48.189168-05:00",
-      "ultima_deteccion": "2026-12-24T17:37:38.013662-05:00",
+      "ultima_deteccion": "2026-12-25T08:23:57.844979-05:00",
       "canal_muestra": "PalamiClips",
       "enlaces": [
         "https://www.youtube.com/watch?v=MsFO1UpBwQY"
+      ]
+    },
+    {
+      "nombre": "BEST EXTREME MINECRAFT DAY 1",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-25T08:23:57.844979-05:00",
+      "ultima_deteccion": "2026-12-25T08:23:57.844979-05:00",
+      "canal_muestra": "Peereira7 Vod",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=kq8GETESaMU"
+      ]
+    },
+    {
+      "nombre": "The Best Moments of the Webones in Murder Mystery in Minecraft But Only TikToks Are Sent 🫩",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-25T08:23:57.844979-05:00",
+      "ultima_deteccion": "2026-12-25T08:23:57.844979-05:00",
+      "canal_muestra": "Aquiso Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=6MnZgG_c1Uw"
       ]
     },
     {
