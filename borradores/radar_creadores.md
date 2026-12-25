@@ -1,45 +1,15 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 25/12/2026 08:23 AM (hora de Colombia)
+Actualizado: 25/12/2026 02:39 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 11.
+Clips incluidos: 8.
 Noticias recientes: 3.
-Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 3, Influencer de respaldo: 1.
+Distribución por categoría: Clip de terceros: 4, Cuenta de clips: 3, Influencer de respaldo: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
-
-### MEJORES CLIPS de MINECRAFT HARDCORE EXTREMO #1 | Peereira7 y Agustin51 😭💀
-- Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos Minecraft
-- Canal que publico: LaironCraft
-- Publicado: 24/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 14.588
-- Puntaje heurístico de interés: 8
-- Enlace directo: https://www.youtube.com/watch?v=1frJ_uwTauY
-
-### Minecraft Speedrunning Clips That Make You Wish You Had a Duo
-- Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos Minecraft
-- Canal que publico: Lingering Potion of the Turtle Master II Clips
-- Publicado: 24/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 10.262
-- Puntaje heurístico de interés: 7
-- Enlace directo: https://www.youtube.com/watch?v=Z6YSG-8xYYU
-
-### BEST EXTREME MINECRAFT CLIPS DAY 1
-- Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos Minecraft
-- Canal que publico: Peereira7 Vod
-- Publicado: 23/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 11.113
-- Puntaje heurístico de interés: 7
-- Enlace directo: https://www.youtube.com/watch?v=kq8GETESaMU
 
 ### VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
 - Categoria: Clip de terceros
@@ -47,7 +17,7 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 3, Influence
 - Canal que publico: PalamiClips
 - Publicado: 23/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 17.936
+- Vistas reportadas por YouTube: 18.029
 - Puntaje heurístico de interés: 7
 - Enlace directo: https://www.youtube.com/watch?v=MsFO1UpBwQY
 
@@ -57,7 +27,7 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 3, Influence
 - Canal que publico: Clipero30
 - Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 16.949
+- Vistas reportadas por YouTube: 18.094
 - Puntaje heurístico de interés: 5
 - Enlace directo: https://www.youtube.com/watch?v=lz2TtEWlCxs
 
@@ -65,9 +35,9 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 3, Influence
 - Categoria: Clip de terceros
 - Creador/canal detectado: MrStivenTC
 - Canal que publico: INMORTAL FF
-- Publicado: 25/12/2026 12:00 AM
+- Publicado: 25/12/2026 01:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.757
+- Vistas reportadas por YouTube: 3.918
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=WTWDwBOf0EY
 
@@ -77,7 +47,7 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 3, Influence
 - Canal que publico: LagangaWSLCWLR
 - Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.364
+- Vistas reportadas por YouTube: 1.401
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=e5-oBac-x1k
 
@@ -87,7 +57,7 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 3, Influence
 - Canal que publico: West Coast Clips
 - Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 28.073
+- Vistas reportadas por YouTube: 29.034
 - Puntaje heurístico de interés: 6
 - Enlace directo: https://www.youtube.com/watch?v=6SNgvMZsnaw
 
@@ -98,7 +68,7 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 3, Influence
 - Canal que publico: MR Moroclips
 - Publicado: 23/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 52.034
+- Vistas reportadas por YouTube: 53.012
 - Puntaje heurístico de interés: 6
 - Enlace directo: https://www.youtube.com/watch?v=Qid97iaXWuo
 
@@ -109,7 +79,7 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 3, Influence
 - Canal que publico: Reydelacityclips
 - Publicado: 23/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 295
+- Vistas reportadas por YouTube: 306
 - Puntaje heurístico de interés: 1
 - Enlace directo: https://www.youtube.com/watch?v=R2-uVggmCu0
 
@@ -117,45 +87,15 @@ Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 3, Influence
 - Categoria: Influencer de respaldo
 - Creador/canal detectado: Pautips
 - Canal que publico: La Placa
-- Publicado: 24/12/2026 07:00 PM
+- Publicado: 23/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3.411
+- Vistas reportadas por YouTube: 3.595
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=Yd9CZSxURHk
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
-
-### MEJORES CLIPS de MINECRAFT HARDCORE EXTREMO #1 | Peereira7 y Agustin51 😭💀
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** MEJORES CLIPS de MINECRAFT HARDCORE EXTREMO #1 | Peereira7 y Agustin51 😭💀
-- **Texto en pantalla:** MEJORES CLIPS de MINECRAFT HARDCORE EXTREMO #1 | Peereira7 y Agustin51
-- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=1frJ_uwTauY
-
-### Minecraft Speedrunning Clips That Make You Wish You Had a Duo
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** Minecraft Speedrunning Clips That Make You Wish You Had a Duo
-- **Texto en pantalla:** Minecraft Speedrunning Clips That Make You Wish You Had a Duo
-- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=Z6YSG-8xYYU
-
-### BEST EXTREME MINECRAFT CLIPS DAY 1
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** BEST EXTREME MINECRAFT CLIPS DAY 1
-- **Texto en pantalla:** BEST EXTREME MINECRAFT CLIPS DAY 1
-- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=kq8GETESaMU
 
 ### VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
 - **Gancho A:** ¿Ya habías visto este momento de Series y eventos de streamers? 👀
@@ -263,14 +203,14 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
-- **Minecraft Speedrunning That Make You Wish You Had a Duo** (candidata por revisar) — última detección: 2026-12-25
-  - https://www.youtube.com/watch?v=Z6YSG-8xYYU
-- **MINECRAFT HARDCORE** (candidata por revisar) — última detección: 2026-12-25
-  - https://www.youtube.com/watch?v=1frJ_uwTauY
 - **LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga** (candidata por revisar) — última detección: 2026-12-25
   - https://www.youtube.com/watch?v=lz2TtEWlCxs
 - **VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch** (candidata por revisar) — última detección: 2026-12-25
   - https://www.youtube.com/watch?v=MsFO1UpBwQY
+- **Minecraft Speedrunning That Make You Wish You Had a Duo** (candidata por revisar) — última detección: 2026-12-25
+  - https://www.youtube.com/watch?v=Z6YSG-8xYYU
+- **MINECRAFT HARDCORE** (candidata por revisar) — última detección: 2026-12-25
+  - https://www.youtube.com/watch?v=1frJ_uwTauY
 - **BEST EXTREME MINECRAFT DAY 1** (candidata por revisar) — última detección: 2026-12-25
   - https://www.youtube.com/watch?v=kq8GETESaMU
 - **The Best Moments of the Webones in Murder Mystery in Minecraft But Only TikToks Are Sent 🫩** (candidata por revisar) — última detección: 2026-12-25
