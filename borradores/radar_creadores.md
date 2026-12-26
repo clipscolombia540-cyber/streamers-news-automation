@@ -1,75 +1,25 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 25/12/2026 06:47 PM (hora de Colombia)
+Actualizado: 26/12/2026 12:17 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 9.
+Clips incluidos: 5.
 Noticias recientes: 3.
-Distribución por categoría: Clip de terceros: 6, Cuenta de clips: 2, Influencer de respaldo: 1.
+Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 4.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### MEJORES CLIPS de MINECRAFT HARDCORE EXTREMO #1 | Peereira7 y Agustin51 😭💀
-- Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos Minecraft
-- Canal que publico: LaironCraft
-- Publicado: 23/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 19.096
-- Puntaje heurístico de interés: 8
-- Enlace directo: https://www.youtube.com/watch?v=1frJ_uwTauY
-
-### Minecraft Duo Speedrunning Clips That Make You Wish You Had a Duo
-- Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos Minecraft
-- Canal que publico: Lingering Potion of the Turtle Master II Clips
-- Publicado: 24/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 10.529
-- Puntaje heurístico de interés: 7
-- Enlace directo: https://www.youtube.com/watch?v=Z6YSG-8xYYU
-
-### VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
-- Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos de streamers
-- Canal que publico: PalamiClips
-- Publicado: 23/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 18.083
-- Puntaje heurístico de interés: 7
-- Enlace directo: https://www.youtube.com/watch?v=MsFO1UpBwQY
-
-### LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga
-- Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos Minecraft
-- Canal que publico: Clipero30
-- Publicado: 23/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 18.802
-- Puntaje heurístico de interés: 5
-- Enlace directo: https://www.youtube.com/watch?v=lz2TtEWlCxs
-
 ### 🥵🌲MERRY CHRISTMAS YOU SORRY BOTS 🤣 #freefire #ff #mrstiven
 - Categoria: Clip de terceros
 - Creador/canal detectado: MrStivenTC
 - Canal que publico: INMORTAL FF
-- Publicado: 25/12/2026 01:00 AM
+- Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 5.419
+- Vistas reportadas por YouTube: 8.274
 - Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=WTWDwBOf0EY
-
-### "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPONDE | Reydelacity
-- Categoria: Clip de terceros
-- Creador/canal detectado: Rey de la City
-- Canal que publico: LagangaWSLCWLR
-- Publicado: 23/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.525
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=e5-oBac-x1k
 
 ### DEIBY INVITA A BELLAKATH A UNA CITA POR COLOMBIA 😍 | DEIBY RUIZ | MANSION VIP 2
 - Categoria: Cuenta de clips
@@ -77,74 +27,46 @@ Distribución por categoría: Clip de terceros: 6, Cuenta de clips: 2, Influence
 - Canal que publico: West Coast Clips
 - Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 29.952
+- Vistas reportadas por YouTube: 31.035
 - Puntaje heurístico de interés: 6
 - Enlace directo: https://www.youtube.com/watch?v=6SNgvMZsnaw
 
-### REACCIONANDO A TIKTOK QUE MANADAN LOS SEGUIDORES | REYDELACITY
+### MrStiven gastó 5 MIL DIAMANTES en Naruto… ¿y así estrenó la skin? 😂 | Free Fire
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: INSANO TC CLIPS
+- Publicado: 25/12/2026 08:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 3
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=KPtELtUZsp4
+
+### HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
-- Publicado: 23/12/2026 07:00 PM
+- Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 314
-- Puntaje heurístico de interés: 1
-- Enlace directo: https://www.youtube.com/watch?v=R2-uVggmCu0
+- Vistas reportadas por YouTube: 26
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=gYatJ9U7uYM
 
-### Lo que hizo Pautips para ganar MasterChef Celebrity 2026
-- Categoria: Influencer de respaldo
-- Creador/canal detectado: Pautips
-- Canal que publico: La Placa
-- Publicado: 23/12/2026 07:00 PM
+### HAY GENTE MUY RARA EN OME TV🤣 | REYDELACITY
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Reydelacityclips
+- Creador relacionado en el título: Rey de la City
+- Canal que publico: Reydelacityclips
+- Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3.920
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=Yd9CZSxURHk
+- Vistas reportadas por YouTube: 41
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=_GJJyzYOS3Q
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
-
-### MEJORES CLIPS de MINECRAFT HARDCORE EXTREMO #1 | Peereira7 y Agustin51 😭💀
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** MEJORES CLIPS de MINECRAFT HARDCORE EXTREMO #1 | Peereira7 y Agustin51 😭💀
-- **Texto en pantalla:** MEJORES CLIPS de MINECRAFT HARDCORE EXTREMO #1 | Peereira7 y Agustin51
-- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=1frJ_uwTauY
-
-### Minecraft Duo Speedrunning Clips That Make You Wish You Had a Duo
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** Minecraft Duo Speedrunning Clips That Make You Wish You Had a Duo
-- **Texto en pantalla:** Minecraft Duo Speedrunning Clips That Make You Wish You Had a Duo
-- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=Z6YSG-8xYYU
-
-### VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos de streamers? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos de streamers.
-- **Título sugerido:** VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
-- **Texto en pantalla:** VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch
-- **Descripción:** Fragmento relacionado con Series y eventos de streamers. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=MsFO1UpBwQY
-
-### LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga
-- **Texto en pantalla:** LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga
-- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=lz2TtEWlCxs
 
 ### 🥵🌲MERRY CHRISTMAS YOU SORRY BOTS 🤣 #freefire #ff #mrstiven
 - **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
@@ -156,16 +78,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=WTWDwBOf0EY
 
-### "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPONDE | Reydelacity
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPONDE | Reydelacity
-- **Texto en pantalla:** "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPO
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=e5-oBac-x1k
-
 ### DEIBY INVITA A BELLAKATH A UNA CITA POR COLOMBIA 😍 | DEIBY RUIZ | MANSION VIP 2
 - **Gancho A:** ¿Ya habías visto este momento de Cuenta de clips: West Coast Clips? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -176,25 +88,35 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=6SNgvMZsnaw
 
-### REACCIONANDO A TIKTOK QUE MANADAN LOS SEGUIDORES | REYDELACITY
+### MrStiven gastó 5 MIL DIAMANTES en Naruto… ¿y así estrenó la skin? 😂 | Free Fire
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** MrStiven gastó 5 MIL DIAMANTES en Naruto… ¿y así estrenó la skin? 😂 | Free Fire
+- **Texto en pantalla:** MrStiven gastó 5 MIL DIAMANTES en Naruto… ¿y así estrenó la skin? 😂 | 
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=KPtELtUZsp4
+
+### HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** REACCIONANDO A TIKTOK QUE MANADAN LOS SEGUIDORES | REYDELACITY
-- **Texto en pantalla:** REACCIONANDO A TIKTOK QUE MANADAN LOS SEGUIDORES | REYDELACITY
+- **Título sugerido:** HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
+- **Texto en pantalla:** HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
 - **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=R2-uVggmCu0
+- **Fuente original:** https://www.youtube.com/watch?v=gYatJ9U7uYM
 
-### Lo que hizo Pautips para ganar MasterChef Celebrity 2026
-- **Gancho A:** ¿Ya habías visto este momento de Pautips? 👀
+### HAY GENTE MUY RARA EN OME TV🤣 | REYDELACITY
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Pautips.
-- **Título sugerido:** Lo que hizo Pautips para ganar MasterChef Celebrity 2026
-- **Texto en pantalla:** Lo que hizo Pautips para ganar MasterChef Celebrity 2026
-- **Descripción:** Fragmento relacionado con Pautips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
-- **Fuente original:** https://www.youtube.com/watch?v=Yd9CZSxURHk
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** HAY GENTE MUY RARA EN OME TV🤣 | REYDELACITY
+- **Texto en pantalla:** HAY GENTE MUY RARA EN OME TV🤣 | REYDELACITY
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=_GJJyzYOS3Q
 
 ## Noticias y contexto
 
