@@ -1,25 +1,85 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 26/12/2026 12:17 AM (hora de Colombia)
+Actualizado: 26/12/2026 07:42 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 5.
+Clips incluidos: 11.
 Noticias recientes: 3.
-Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 4.
+Distribución por categoría: Clip de terceros: 7, Cuenta de clips: 3, Influencer de respaldo: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### 🥵🌲MERRY CHRISTMAS YOU SORRY BOTS 🤣 #freefire #ff #mrstiven
+### Minecraft Hardcore But I Can't Leave This Island..
 - Categoria: Clip de terceros
-- Creador/canal detectado: MrStivenTC
-- Canal que publico: INMORTAL FF
+- Creador/canal detectado: Series y eventos Minecraft
+- Canal que publico: Goblin Clips
+- Publicado: 25/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 37.092
+- Puntaje heurístico de interés: 8
+- Enlace directo: https://www.youtube.com/watch?v=37KPLWKNEr4
+
+### MEJORES CLIPS de MINECRAFT HARDCORE EXTREMO #1 | Peereira7 y Agustin51 😭💀
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos Minecraft
+- Canal que publico: LaironCraft
 - Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 8.274
-- Puntaje heurístico de interés: 4
-- Enlace directo: https://www.youtube.com/watch?v=WTWDwBOf0EY
+- Vistas reportadas por YouTube: 21.697
+- Puntaje heurístico de interés: 8
+- Enlace directo: https://www.youtube.com/watch?v=1frJ_uwTauY
+
+### Minecraft Speedrunning Clips That Make You Wish You Had a Duo
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos Minecraft
+- Canal que publico: Lingering Potion of the Turtle Master II Clips
+- Publicado: 24/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 10.700
+- Puntaje heurístico de interés: 7
+- Enlace directo: https://www.youtube.com/watch?v=Z6YSG-8xYYU
+
+### LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos Minecraft
+- Canal que publico: Clipero30
+- Publicado: 24/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 20.174
+- Puntaje heurístico de interés: 5
+- Enlace directo: https://www.youtube.com/watch?v=lz2TtEWlCxs
+
+### SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samulx
+- Categoria: Clip de terceros
+- Creador/canal detectado: Samulx
+- Canal que publico: LagangaWSLCWLR
+- Publicado: 24/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 3.570
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=HuqfebWRL6Y
+
+### "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPONDE | Reydelacity
+- Categoria: Clip de terceros
+- Creador/canal detectado: Rey de la City
+- Canal que publico: LagangaWSLCWLR
+- Publicado: 24/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 1.860
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=e5-oBac-x1k
+
+### ¿Chanty y Samulx en VENEZUELA? 🇻🇪 | El Westiario
+- Categoria: Clip de terceros
+- Creador/canal detectado: Samulx
+- Canal que publico: El Westiario
+- Publicado: 24/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 615
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=p8B33aeQ_Ys
 
 ### DEIBY INVITA A BELLAKATH A UNA CITA POR COLOMBIA 😍 | DEIBY RUIZ | MANSION VIP 2
 - Categoria: Cuenta de clips
@@ -27,7 +87,7 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 4.
 - Canal que publico: West Coast Clips
 - Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 31.035
+- Vistas reportadas por YouTube: 31.724
 - Puntaje heurístico de interés: 6
 - Enlace directo: https://www.youtube.com/watch?v=6SNgvMZsnaw
 
@@ -36,9 +96,9 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 4.
 - Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
 - Creador relacionado en el título: MrStivenTC
 - Canal que publico: INSANO TC CLIPS
-- Publicado: 25/12/2026 08:00 PM
+- Publicado: 25/12/2026 09:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3
+- Vistas reportadas por YouTube: 8
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=KPtELtUZsp4
 
@@ -47,36 +107,95 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 4.
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
-- Publicado: 24/12/2026 07:00 PM
+- Publicado: 25/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 26
+- Vistas reportadas por YouTube: 30
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=gYatJ9U7uYM
 
-### HAY GENTE MUY RARA EN OME TV🤣 | REYDELACITY
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
+### Lo que hizo Pautips para ganar MasterChef Celebrity 2026
+- Categoria: Influencer de respaldo
+- Creador/canal detectado: Pautips
+- Canal que publico: La Placa
 - Publicado: 24/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 41
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=_GJJyzYOS3Q
+- Vistas reportadas por YouTube: 4.147
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=Yd9CZSxURHk
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### 🥵🌲MERRY CHRISTMAS YOU SORRY BOTS 🤣 #freefire #ff #mrstiven
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+### Minecraft Hardcore But I Can't Leave This Island..
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** 🥵🌲MERRY CHRISTMAS YOU SORRY BOTS 🤣 #freefire #ff #mrstiven
-- **Texto en pantalla:** 🥵🌲MERRY CHRISTMAS YOU SORRY BOTS 🤣 #freefire #ff #mrstiven
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
+- **Título sugerido:** Minecraft Hardcore But I Can't Leave This Island..
+- **Texto en pantalla:** Minecraft Hardcore But I Can't Leave This Island..
+- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=WTWDwBOf0EY
+- **Fuente original:** https://www.youtube.com/watch?v=37KPLWKNEr4
+
+### MEJORES CLIPS de MINECRAFT HARDCORE EXTREMO #1 | Peereira7 y Agustin51 😭💀
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
+- **Título sugerido:** MEJORES CLIPS de MINECRAFT HARDCORE EXTREMO #1 | Peereira7 y Agustin51 😭💀
+- **Texto en pantalla:** MEJORES CLIPS de MINECRAFT HARDCORE EXTREMO #1 | Peereira7 y Agustin51
+- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=1frJ_uwTauY
+
+### Minecraft Speedrunning Clips That Make You Wish You Had a Duo
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
+- **Título sugerido:** Minecraft Speedrunning Clips That Make You Wish You Had a Duo
+- **Texto en pantalla:** Minecraft Speedrunning Clips That Make You Wish You Had a Duo
+- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=Z6YSG-8xYYU
+
+### LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
+- **Título sugerido:** LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga
+- **Texto en pantalla:** LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga
+- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=lz2TtEWlCxs
+
+### SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samulx
+- **Gancho A:** ¿Ya habías visto este momento de Samulx? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Samulx.
+- **Título sugerido:** SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samulx
+- **Texto en pantalla:** SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samul
+- **Descripción:** Fragmento relacionado con Samulx. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=HuqfebWRL6Y
+
+### "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPONDE | Reydelacity
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPONDE | Reydelacity
+- **Texto en pantalla:** "VAS A LLORAR COMO NIÑO" 💔 LE PIDEN a REY que DEJE a ASHLEY y ÉL RESPO
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=e5-oBac-x1k
+
+### ¿Chanty y Samulx en VENEZUELA? 🇻🇪 | El Westiario
+- **Gancho A:** ¿Ya habías visto este momento de Samulx? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Samulx.
+- **Título sugerido:** ¿Chanty y Samulx en VENEZUELA? 🇻🇪 | El Westiario
+- **Texto en pantalla:** ¿Chanty y Samulx en VENEZUELA? 🇻🇪 | El Westiario
+- **Descripción:** Fragmento relacionado con Samulx. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=p8B33aeQ_Ys
 
 ### DEIBY INVITA A BELLAKATH A UNA CITA POR COLOMBIA 😍 | DEIBY RUIZ | MANSION VIP 2
 - **Gancho A:** ¿Ya habías visto este momento de Cuenta de clips: West Coast Clips? 👀
@@ -108,15 +227,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=gYatJ9U7uYM
 
-### HAY GENTE MUY RARA EN OME TV🤣 | REYDELACITY
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+### Lo que hizo Pautips para ganar MasterChef Celebrity 2026
+- **Gancho A:** ¿Ya habías visto este momento de Pautips? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** HAY GENTE MUY RARA EN OME TV🤣 | REYDELACITY
-- **Texto en pantalla:** HAY GENTE MUY RARA EN OME TV🤣 | REYDELACITY
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=_GJJyzYOS3Q
+- **Gancho C:** Un momento para revisar del contenido de Pautips.
+- **Título sugerido:** Lo que hizo Pautips para ganar MasterChef Celebrity 2026
+- **Texto en pantalla:** Lo que hizo Pautips para ganar MasterChef Celebrity 2026
+- **Descripción:** Fragmento relacionado con Pautips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
+- **Fuente original:** https://www.youtube.com/watch?v=Yd9CZSxURHk
 
 ## Noticias y contexto
 
@@ -144,15 +263,16 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
-- **LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga** (candidata por revisar) — última detección: 2026-12-25
+- **LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga** (candidata por revisar) — última detección: 2026-12-26
   - https://www.youtube.com/watch?v=lz2TtEWlCxs
+- **Minecraft Hardcore** (candidata por revisar) — última detección: 2026-12-26
+  - https://www.youtube.com/watch?v=37KPLWKNEr4
+  - https://www.youtube.com/watch?v=1frJ_uwTauY
+- **Minecraft Speedrunning That Make You Wish You Had a Duo** (candidata por revisar) — última detección: 2026-12-26
+  - https://www.youtube.com/watch?v=Z6YSG-8xYYU
 - **VICKY TRIES TO BUY FROM ELRICH'S SHOP BUT FAILS #vickypalami #twitch** (candidata por revisar) — última detección: 2026-12-25
   - https://www.youtube.com/watch?v=MsFO1UpBwQY
-- **MINECRAFT HARDCORE** (candidata por revisar) — última detección: 2026-12-25
-  - https://www.youtube.com/watch?v=1frJ_uwTauY
 - **Minecraft Duo Speedrunning That Make You Wish You Had a Duo** (candidata por revisar) — última detección: 2026-12-25
-  - https://www.youtube.com/watch?v=Z6YSG-8xYYU
-- **Minecraft Speedrunning That Make You Wish You Had a Duo** (candidata por revisar) — última detección: 2026-12-25
   - https://www.youtube.com/watch?v=Z6YSG-8xYYU
 - **BEST EXTREME MINECRAFT DAY 1** (candidata por revisar) — última detección: 2026-12-25
   - https://www.youtube.com/watch?v=kq8GETESaMU

@@ -1,15 +1,38 @@
 {
-  "actualizado": "2026-12-26T00:17:06.214523-05:00",
+  "actualizado": "2026-12-26T07:42:18.218845-05:00",
   "series": [
     {
       "nombre": "LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga",
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-25T00:20:36.283109-05:00",
-      "ultima_deteccion": "2026-12-25T18:47:43.473876-05:00",
+      "ultima_deteccion": "2026-12-26T07:42:18.218845-05:00",
       "canal_muestra": "Clipero30",
       "enlaces": [
         "https://www.youtube.com/watch?v=lz2TtEWlCxs"
+      ]
+    },
+    {
+      "nombre": "Minecraft Hardcore",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-25T00:20:36.283109-05:00",
+      "ultima_deteccion": "2026-12-26T07:42:18.218845-05:00",
+      "canal_muestra": "Goblin Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=37KPLWKNEr4",
+        "https://www.youtube.com/watch?v=1frJ_uwTauY"
+      ]
+    },
+    {
+      "nombre": "Minecraft Speedrunning That Make You Wish You Had a Duo",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-24T17:37:38.013662-05:00",
+      "ultima_deteccion": "2026-12-26T07:42:18.218845-05:00",
+      "canal_muestra": "Lingering Potion of the Turtle Master II Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=Z6YSG-8xYYU"
       ]
     },
     {
@@ -24,33 +47,11 @@
       ]
     },
     {
-      "nombre": "MINECRAFT HARDCORE",
-      "tipo": "serie_o_tema_candidato",
-      "confirmada": false,
-      "primera_deteccion": "2026-12-25T00:20:36.283109-05:00",
-      "ultima_deteccion": "2026-12-25T18:47:43.473876-05:00",
-      "canal_muestra": "LaironCraft",
-      "enlaces": [
-        "https://www.youtube.com/watch?v=1frJ_uwTauY"
-      ]
-    },
-    {
       "nombre": "Minecraft Duo Speedrunning That Make You Wish You Had a Duo",
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-24T03:32:54.837660-05:00",
       "ultima_deteccion": "2026-12-25T18:47:43.473876-05:00",
-      "canal_muestra": "Lingering Potion of the Turtle Master II Clips",
-      "enlaces": [
-        "https://www.youtube.com/watch?v=Z6YSG-8xYYU"
-      ]
-    },
-    {
-      "nombre": "Minecraft Speedrunning That Make You Wish You Had a Duo",
-      "tipo": "serie_o_tema_candidato",
-      "confirmada": false,
-      "primera_deteccion": "2026-12-24T17:37:38.013662-05:00",
-      "ultima_deteccion": "2026-12-25T08:23:57.844979-05:00",
       "canal_muestra": "Lingering Potion of the Turtle Master II Clips",
       "enlaces": [
         "https://www.youtube.com/watch?v=Z6YSG-8xYYU"
