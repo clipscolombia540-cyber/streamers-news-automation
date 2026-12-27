@@ -1,35 +1,25 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 27/12/2026 07:54 AM (hora de Colombia)
+Actualizado: 27/12/2026 01:45 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 7.
-Noticias recientes: 1.
-Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente por verificar: 1.
+Clips incluidos: 5.
+Noticias recientes: 2.
+Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente por verificar: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### Minecraft Hardcore But I Can't Leave This Island..
+### REYDELACITY SE REENCUENTRA CON YOVNGCHIMI EN PUERTO RICO 🇵🇷🔥 | CONCIERTO
 - Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos Minecraft
-- Canal que publico: Goblin Clips
-- Publicado: 26/12/2026 07:00 PM
+- Creador/canal detectado: Rey de la City
+- Canal que publico: xVEXARØx_44
+- Publicado: 27/12/2026 07:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 68.177
-- Puntaje heurístico de interés: 8
-- Enlace directo: https://www.youtube.com/watch?v=37KPLWKNEr4
-
-### A CHANTY LO COGE UNA BALACERA EN CALI 😱
-- Categoria: Clip de terceros
-- Creador/canal detectado: Chanty
-- Canal que publico: KLICKPARDOS
-- Publicado: 26/12/2026 10:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 2.027
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=2aCXkthkT4M
+- Vistas reportadas por YouTube: 85
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=v4jUMXHilBA
 
 ### MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire con Eric
 - Categoria: Cuenta de clips
@@ -38,9 +28,20 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 - Canal que publico: INSANO TC CLIPS
 - Publicado: 26/12/2026 09:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 653
-- Puntaje heurístico de interés: 0
+- Vistas reportadas por YouTube: 1.578
+- Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=JREObEdOUf8
+
+### MrStiven y Donato volvieron tras casi 2 AÑOS… ¡y arrancaron con 400 de ping! 😂 | Free Fire
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: INSANO TC CLIPS
+- Publicado: 27/12/2026 12:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 198
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=3253MivFhys
 
 ### IRL CON SORNERKING Y GALAN *DE NUEVO EN NYC* | REYDELACITY
 - Categoria: Cuenta de clips
@@ -53,35 +54,13 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=CW7J3hTSryc
 
-### Willito de DUENDE con Lonche y Pan 😂 en Colombia vale el doble y vendía cocas en la escuela
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Willito Clips | KickMasterClipper
-- Creador relacionado en el título: Lonche de Huevito
-- Canal que publico: Willito Clips | KickMasterClipper
-- Publicado: 26/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 4
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=eTueryDvRjc
-
-### HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
-- Publicado: 25/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 33
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=gYatJ9U7uYM
-
 ### HENZO Y LAUREANO (me la agarras con la mano) | Pokémon Compass #11 | KufferYT
 - Categoria: Emergente por verificar
 - Creador/canal detectado: Emergente: Kuffer Directos
 - Canal que publico: Kuffer Directos
 - Publicado: 26/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 167
+- Vistas reportadas por YouTube: 180
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=sTodaiAZjYI
 
@@ -89,25 +68,15 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### Minecraft Hardcore But I Can't Leave This Island..
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
+### REYDELACITY SE REENCUENTRA CON YOVNGCHIMI EN PUERTO RICO 🇵🇷🔥 | CONCIERTO
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** Minecraft Hardcore But I Can't Leave This Island..
-- **Texto en pantalla:** Minecraft Hardcore But I Can't Leave This Island..
-- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** REYDELACITY SE REENCUENTRA CON YOVNGCHIMI EN PUERTO RICO 🇵🇷🔥 | CONCIERTO
+- **Texto en pantalla:** REYDELACITY SE REENCUENTRA CON YOVNGCHIMI EN PUERTO RICO 🇵🇷🔥 | CONCIER
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=37KPLWKNEr4
-
-### A CHANTY LO COGE UNA BALACERA EN CALI 😱
-- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Chanty.
-- **Título sugerido:** A CHANTY LO COGE UNA BALACERA EN CALI 😱
-- **Texto en pantalla:** A CHANTY LO COGE UNA BALACERA EN CALI 😱
-- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=2aCXkthkT4M
+- **Fuente original:** https://www.youtube.com/watch?v=v4jUMXHilBA
 
 ### MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire con Eric
 - **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
@@ -119,6 +88,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=JREObEdOUf8
 
+### MrStiven y Donato volvieron tras casi 2 AÑOS… ¡y arrancaron con 400 de ping! 😂 | Free Fire
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** MrStiven y Donato volvieron tras casi 2 AÑOS… ¡y arrancaron con 400 de ping! 😂 | Free Fire
+- **Texto en pantalla:** MrStiven y Donato volvieron tras casi 2 AÑOS… ¡y arrancaron con 400 de
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=3253MivFhys
+
 ### IRL CON SORNERKING Y GALAN *DE NUEVO EN NYC* | REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -128,26 +107,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=CW7J3hTSryc
-
-### Willito de DUENDE con Lonche y Pan 😂 en Colombia vale el doble y vendía cocas en la escuela
-- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
-- **Título sugerido:** Willito de DUENDE con Lonche y Pan 😂 en Colombia vale el doble y vendía cocas en la escuela
-- **Texto en pantalla:** Willito de DUENDE con Lonche y Pan 😂 en Colombia vale el doble y vendí
-- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=eTueryDvRjc
-
-### HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
-- **Texto en pantalla:** HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=gYatJ9U7uYM
 
 ### HENZO Y LAUREANO (me la agarras con la mano) | Pokémon Compass #11 | KufferYT
 - **Gancho A:** ¿Ya habías visto este momento de Emergente: Kuffer Directos? 👀
@@ -161,6 +120,7 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 ## Noticias y contexto
 
+- **[Creadores] Aida Victoria Merlano recibió lujoso regalo de su prometido: cuesta más de $200 millones - Revista Semana** — 27/12/2026 01:35 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWC1uN1dsaFBQYWQ2WTE4NTAtZVhIUzJ6UWl4MkwtRkk0dDRuaEdKaU94Y01iWlRuOF9Fcl83UmJzNFdQbHd0TkFuMWlHVnZRZmJUYUo3U1BLYmdpSW8xYXRPZFZ1YnBaTE5iUFdtUWdsRFJoWFdhTmRRakpZdU85Z0U1ajVzeWZ6NUx4SExjMklaOFVWU2xTUWZzMFljb2dZXzhRczJaU3gwSUVrT0RrOXg4NUdTZjVXN0o4M1VlM3gwSVhfbG1CdHJVRHbSAdIBQVVfeXFMT3IyNmJNX0JvOUhIdmpCd1N3NzBNV0xTdjQxdkJ5ZnJLU1hXVzB4UVFhRGhrU3pQRzJmNWVmRkNvMTQzZHBwNmFxZWU5MXBFXzZDUmxRQzQzVVJLY0NVbUdtTUs1clJZeGZ2SFc2cUUza2Zrd2tQUGJlZVB6SHN0NGNpdGRZUWVnUnpGc3d3LXB4YW1hdk00VlNVeUZKeThXRW1oRmVtcl9PTVMwWDVYc21vOVprbTBNTjRvRHlkMllpbU9qdHZ1dER1elVpdW44dEdR?oc=5)
 - **[Creadores] ¿Qué hizo famoso a WestCOL? Inicios en YouTube del famoso streamer, salto a Kick y récords audiencia - LOS40** — 25/12/2026 04:39 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiygFBVV95cUxPU0JYX3pzamJkWVJVMmtUUnhQZE9weFM3ZUlkcUxEQVZyQUtOXzU5RzNKLUVpYXRQRGNpeUlXM1VZRHhScDVfTkhJMlE5TnlUQUp3XzhLTF91M3d1ZGxqT0tnLS11MXotZjhmbDNpLWYxV1Z3clM3WF9Vd1E2YUdxSjFqUjU4alNCM05uaTM3NTd6TVViWW5Qb01mUlpudm9ab2R4TF9QVDNJbHhQS1VPbTc3blpfb2p5M3MwVXNaekY3TVliX2xhQU530gHeAUFVX3lxTE0wZmlUTUtpN0ljUWl2ejZDTXhJR3BGd1hQQ2I1R1ZNV2U3WFhPeWhUUkVaVU1KYnVESE9RT3NON1hZN2I2dmxPcGU2TXZHZEppOW91cDNlR05UQWFycjNFSnk0YTAycnRQR3FycUp2MldlQ182YjZKUkhkd1NEZjNtaFVLQXpiNHgyYWJQTFU0X2FidXNQTWhfQ1o4Mm90LUpIWkp5NkZrTk5oRGt6elVBUm15ODRFLW1EOWplcF9Wek5iVkp3bmhNMGY4RVpseXE4eU1WR0R6Wm5sTVlaZw?oc=5)
 
 ## Creadores principales vigilados
