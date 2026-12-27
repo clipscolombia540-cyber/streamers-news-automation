@@ -1,55 +1,25 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 26/12/2026 06:29 PM (hora de Colombia)
+Actualizado: 27/12/2026 12:03 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 8.
+Clips incluidos: 3.
 Noticias recientes: 1.
-Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 4, Influencer de respaldo: 1.
+Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### Minecraft Hardcore But I Can't Leave This Island..
+### A CHANTY LO COGE UNA BALACERA EN CALI 😱
 - Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos Minecraft
-- Canal que publico: Goblin Clips
-- Publicado: 25/12/2026 07:00 PM
+- Creador/canal detectado: Chanty
+- Canal que publico: KLICKPARDOS
+- Publicado: 26/12/2026 10:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 51.866
-- Puntaje heurístico de interés: 8
-- Enlace directo: https://www.youtube.com/watch?v=37KPLWKNEr4
-
-### Minecraft Speedrunning Clips That Make You Wish You Had a Duo
-- Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos Minecraft
-- Canal que publico: Lingering Potion of the Turtle Master II Clips
-- Publicado: 24/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 10.782
-- Puntaje heurístico de interés: 7
-- Enlace directo: https://www.youtube.com/watch?v=Z6YSG-8xYYU
-
-### SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samulx
-- Categoria: Clip de terceros
-- Creador/canal detectado: Samulx
-- Canal que publico: LagangaWSLCWLR
-- Publicado: 24/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3.871
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=HuqfebWRL6Y
-
-### DEIBY INVITA A BELLAKATH A UNA CITA POR COLOMBIA 😍 | DEIBY RUIZ | MANSION VIP 2
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: West Coast Clips
-- Canal que publico: West Coast Clips
-- Publicado: 24/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 32.695
-- Puntaje heurístico de interés: 6
-- Enlace directo: https://www.youtube.com/watch?v=6SNgvMZsnaw
+- Vistas reportadas por YouTube: 421
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=2aCXkthkT4M
 
 ### IRL CON SORNERKING Y GALAN *DE NUEVO EN NYC* | REYDELACITY
 - Categoria: Cuenta de clips
@@ -58,7 +28,7 @@ Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 4, Influence
 - Canal que publico: Reydelacityclips
 - Publicado: 26/12/2026 08:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 172
+- Vistas reportadas por YouTube: 204
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=CW7J3hTSryc
 
@@ -67,76 +37,25 @@ Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 4, Influence
 - Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
 - Creador relacionado en el título: MrStivenTC
 - Canal que publico: INSANO TC CLIPS
-- Publicado: 25/12/2026 08:00 PM
+- Publicado: 25/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 174
+- Vistas reportadas por YouTube: 258
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=KPtELtUZsp4
-
-### HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
-- Publicado: 24/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 30
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=gYatJ9U7uYM
-
-### CINTIA COSSIO'S SON PLAYS A PRANK ON HER AND CALLS YEFERSON COSSIO FOR HELP 🤣😂
-- Categoria: Influencer de respaldo
-- Creador/canal detectado: Yeferson Cossio
-- Canal que publico: TESEO 999
-- Publicado: 24/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 338.432
-- Puntaje heurístico de interés: 8
-- Enlace directo: https://www.youtube.com/watch?v=7uBRJXdssfg
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### Minecraft Hardcore But I Can't Leave This Island..
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
+### A CHANTY LO COGE UNA BALACERA EN CALI 😱
+- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** Minecraft Hardcore But I Can't Leave This Island..
-- **Texto en pantalla:** Minecraft Hardcore But I Can't Leave This Island..
-- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Chanty.
+- **Título sugerido:** A CHANTY LO COGE UNA BALACERA EN CALI 😱
+- **Texto en pantalla:** A CHANTY LO COGE UNA BALACERA EN CALI 😱
+- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=37KPLWKNEr4
-
-### Minecraft Speedrunning Clips That Make You Wish You Had a Duo
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** Minecraft Speedrunning Clips That Make You Wish You Had a Duo
-- **Texto en pantalla:** Minecraft Speedrunning Clips That Make You Wish You Had a Duo
-- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=Z6YSG-8xYYU
-
-### SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samulx
-- **Gancho A:** ¿Ya habías visto este momento de Samulx? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Samulx.
-- **Título sugerido:** SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samulx
-- **Texto en pantalla:** SAMULX RESPONDE a las CRÍTICAS del NAVIGANG 😤 "FUIMOS BOCONES" | Samul
-- **Descripción:** Fragmento relacionado con Samulx. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=HuqfebWRL6Y
-
-### DEIBY INVITA A BELLAKATH A UNA CITA POR COLOMBIA 😍 | DEIBY RUIZ | MANSION VIP 2
-- **Gancho A:** ¿Ya habías visto este momento de Cuenta de clips: West Coast Clips? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Cuenta de clips: West Coast Clips.
-- **Título sugerido:** DEIBY INVITA A BELLAKATH A UNA CITA POR COLOMBIA 😍 | DEIBY RUIZ | MANSION VIP 2
-- **Texto en pantalla:** DEIBY INVITA A BELLAKATH A UNA CITA POR COLOMBIA 😍 | DEIBY RUIZ | MANS
-- **Descripción:** Fragmento relacionado con Cuenta de clips: West Coast Clips. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=6SNgvMZsnaw
+- **Fuente original:** https://www.youtube.com/watch?v=2aCXkthkT4M
 
 ### IRL CON SORNERKING Y GALAN *DE NUEVO EN NYC* | REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -157,26 +76,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=KPtELtUZsp4
-
-### HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
-- **Texto en pantalla:** HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=gYatJ9U7uYM
-
-### CINTIA COSSIO'S SON PLAYS A PRANK ON HER AND CALLS YEFERSON COSSIO FOR HELP 🤣😂
-- **Gancho A:** ¿Ya habías visto este momento de Yeferson Cossio? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Yeferson Cossio.
-- **Título sugerido:** CINTIA COSSIO'S SON PLAYS A PRANK ON HER AND CALLS YEFERSON COSSIO FOR HELP 🤣😂
-- **Texto en pantalla:** CINTIA COSSIO'S SON PLAYS A PRANK ON HER AND CALLS YEFERSON COSSIO FOR
-- **Descripción:** Fragmento relacionado con Yeferson Cossio. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
-- **Fuente original:** https://www.youtube.com/watch?v=7uBRJXdssfg
 
 ## Noticias y contexto
 
