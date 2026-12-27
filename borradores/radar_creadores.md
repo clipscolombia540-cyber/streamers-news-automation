@@ -1,15 +1,25 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 27/12/2026 12:03 AM (hora de Colombia)
+Actualizado: 27/12/2026 07:54 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 3.
+Clips incluidos: 7.
 Noticias recientes: 1.
-Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2.
+Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente por verificar: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
+
+### Minecraft Hardcore But I Can't Leave This Island..
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos Minecraft
+- Canal que publico: Goblin Clips
+- Publicado: 26/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 68.177
+- Puntaje heurístico de interés: 8
+- Enlace directo: https://www.youtube.com/watch?v=37KPLWKNEr4
 
 ### A CHANTY LO COGE UNA BALACERA EN CALI 😱
 - Categoria: Clip de terceros
@@ -17,35 +27,77 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2.
 - Canal que publico: KLICKPARDOS
 - Publicado: 26/12/2026 10:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 421
-- Puntaje heurístico de interés: 0
+- Vistas reportadas por YouTube: 2.027
+- Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=2aCXkthkT4M
+
+### MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire con Eric
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: INSANO TC CLIPS
+- Publicado: 26/12/2026 09:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 653
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=JREObEdOUf8
 
 ### IRL CON SORNERKING Y GALAN *DE NUEVO EN NYC* | REYDELACITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
-- Publicado: 26/12/2026 08:00 AM
+- Publicado: 26/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 204
+- Vistas reportadas por YouTube: 218
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=CW7J3hTSryc
 
-### MrStiven gastó 5 MIL DIAMANTES en Naruto… ¿y así estrenó la skin? 😂 | Free Fire
+### Willito de DUENDE con Lonche y Pan 😂 en Colombia vale el doble y vendía cocas en la escuela
 - Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
-- Creador relacionado en el título: MrStivenTC
-- Canal que publico: INSANO TC CLIPS
+- Creador/canal detectado: Cuenta de clips: Willito Clips | KickMasterClipper
+- Creador relacionado en el título: Lonche de Huevito
+- Canal que publico: Willito Clips | KickMasterClipper
+- Publicado: 26/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 4
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=eTueryDvRjc
+
+### HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Reydelacityclips
+- Creador relacionado en el título: Rey de la City
+- Canal que publico: Reydelacityclips
 - Publicado: 25/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 258
+- Vistas reportadas por YouTube: 33
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=KPtELtUZsp4
+- Enlace directo: https://www.youtube.com/watch?v=gYatJ9U7uYM
+
+### HENZO Y LAUREANO (me la agarras con la mano) | Pokémon Compass #11 | KufferYT
+- Categoria: Emergente por verificar
+- Creador/canal detectado: Emergente: Kuffer Directos
+- Canal que publico: Kuffer Directos
+- Publicado: 26/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 167
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=sTodaiAZjYI
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
+
+### Minecraft Hardcore But I Can't Leave This Island..
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
+- **Título sugerido:** Minecraft Hardcore But I Can't Leave This Island..
+- **Texto en pantalla:** Minecraft Hardcore But I Can't Leave This Island..
+- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=37KPLWKNEr4
 
 ### A CHANTY LO COGE UNA BALACERA EN CALI 😱
 - **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
@@ -57,6 +109,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=2aCXkthkT4M
 
+### MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire con Eric
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire con Eric
+- **Texto en pantalla:** MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire co
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=JREObEdOUf8
+
 ### IRL CON SORNERKING Y GALAN *DE NUEVO EN NYC* | REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -67,15 +129,35 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=CW7J3hTSryc
 
-### MrStiven gastó 5 MIL DIAMANTES en Naruto… ¿y así estrenó la skin? 😂 | Free Fire
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+### Willito de DUENDE con Lonche y Pan 😂 en Colombia vale el doble y vendía cocas en la escuela
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** MrStiven gastó 5 MIL DIAMANTES en Naruto… ¿y así estrenó la skin? 😂 | Free Fire
-- **Texto en pantalla:** MrStiven gastó 5 MIL DIAMANTES en Naruto… ¿y así estrenó la skin? 😂 | 
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** Willito de DUENDE con Lonche y Pan 😂 en Colombia vale el doble y vendía cocas en la escuela
+- **Texto en pantalla:** Willito de DUENDE con Lonche y Pan 😂 en Colombia vale el doble y vendí
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=KPtELtUZsp4
+- **Fuente original:** https://www.youtube.com/watch?v=eTueryDvRjc
+
+### HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
+- **Texto en pantalla:** HACEN LUCIR MAL A DILON BABY😠 | REYDELACITY
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=gYatJ9U7uYM
+
+### HENZO Y LAUREANO (me la agarras con la mano) | Pokémon Compass #11 | KufferYT
+- **Gancho A:** ¿Ya habías visto este momento de Emergente: Kuffer Directos? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Emergente: Kuffer Directos.
+- **Título sugerido:** HENZO Y LAUREANO (me la agarras con la mano) | Pokémon Compass #11 | KufferYT
+- **Texto en pantalla:** HENZO Y LAUREANO (me la agarras con la mano) | Pokémon Compass #11 | K
+- **Descripción:** Fragmento relacionado con Emergente: Kuffer Directos. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
+- **Fuente original:** https://www.youtube.com/watch?v=sTodaiAZjYI
 
 ## Noticias y contexto
 
@@ -101,7 +183,7 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
-- **Minecraft Hardcore** (candidata por revisar) — última detección: 2026-12-26
+- **Minecraft Hardcore** (candidata por revisar) — última detección: 2026-12-27
   - https://www.youtube.com/watch?v=37KPLWKNEr4
   - https://www.youtube.com/watch?v=1frJ_uwTauY
 - **Minecraft Speedrunning That Make You Wish You Had a Duo** (candidata por revisar) — última detección: 2026-12-26
