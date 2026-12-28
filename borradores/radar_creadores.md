@@ -1,35 +1,56 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 28/12/2026 12:37 AM (hora de Colombia)
+Actualizado: 28/12/2026 10:58 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 8.
+Clips incluidos: 9.
 Noticias recientes: 1.
-Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente por verificar: 2.
+Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 4, Emergente por verificar: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
+### Minecraft Hardcore But I Can't Leave This Island..
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos Minecraft
+- Canal que publico: Goblin Clips
+- Publicado: 26/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 78.107
+- Puntaje heurístico de interés: 8
+- Enlace directo: https://www.youtube.com/watch?v=37KPLWKNEr4
+
+### The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos Minecraft
+- Canal que publico: Aquiso Clips
+- Publicado: 27/12/2026 05:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 25.135
+- Puntaje heurístico de interés: 7
+- Enlace directo: https://www.youtube.com/watch?v=k-zmaude6QY
+
 ### A CHANTY LO COGE UNA BALACERA EN CALI 😱
 - Categoria: Clip de terceros
 - Creador/canal detectado: Chanty
 - Canal que publico: KLICKPARDOS
-- Publicado: 26/12/2026 07:00 PM
+- Publicado: 27/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 5.924
+- Vistas reportadas por YouTube: 6.767
 - Puntaje heurístico de interés: 4
 - Enlace directo: https://www.youtube.com/watch?v=2aCXkthkT4M
 
-### REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
-- Categoria: Clip de terceros
-- Creador/canal detectado: Rey de la City
-- Canal que publico: xVEXARØx_44
-- Publicado: 27/12/2026 07:00 AM
+### MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire con Eric
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: INSANO TC CLIPS
+- Publicado: 27/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 418
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=v4jUMXHilBA
+- Vistas reportadas por YouTube: 5.135
+- Puntaje heurístico de interés: 4
+- Enlace directo: https://www.youtube.com/watch?v=JREObEdOUf8
 
 ### MrStiven y Donato volvieron tras casi 2 AÑOS… ¡y arrancaron con 400 de ping! 😂 | Free Fire
 - Categoria: Cuenta de clips
@@ -38,20 +59,9 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 - Canal que publico: INSANO TC CLIPS
 - Publicado: 27/12/2026 12:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 2.982
+- Vistas reportadas por YouTube: 4.349
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=3253MivFhys
-
-### MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire con Eric
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
-- Creador relacionado en el título: MrStivenTC
-- Canal que publico: INSANO TC CLIPS
-- Publicado: 26/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3.507
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=JREObEdOUf8
 
 ### ¿Quién imita MEJOR a los artistas famosos? ft. SAMULX | Westcol
 - Categoria: Cuenta de clips
@@ -71,9 +81,19 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 - Canal que publico: Reydelacityclips
 - Publicado: 26/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 311
+- Vistas reportadas por YouTube: 339
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=CW7J3hTSryc
+
+### ENTREVISTA A ILUMY EN KICK CON RAFAEL WA | LA CARA DEL TRAP DE MAICAO
+- Categoria: Emergente por verificar
+- Creador/canal detectado: Emergente: Colombian Urbano Records
+- Canal que publico: Colombian Urbano Records
+- Publicado: 27/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 25
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=_E1eou0rMh8
 
 ### HENZO Y LAUREANO (me la agarras con la mano) | Pokémon Compass #11 | KufferYT
 - Categoria: Emergente por verificar
@@ -81,23 +101,33 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 - Canal que publico: Kuffer Directos
 - Publicado: 26/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 223
+- Vistas reportadas por YouTube: 242
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=sTodaiAZjYI
-
-### ENTREVISTA A ILUMY EN KICK CON RAFAEL WA | LA CARA DEL TRAP DE MAICAO
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: Colombian Urbano Records
-- Canal que publico: Colombian Urbano Records
-- Publicado: 26/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 24
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=_E1eou0rMh8
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
+
+### Minecraft Hardcore But I Can't Leave This Island..
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
+- **Título sugerido:** Minecraft Hardcore But I Can't Leave This Island..
+- **Texto en pantalla:** Minecraft Hardcore But I Can't Leave This Island..
+- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=37KPLWKNEr4
+
+### The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
+- **Título sugerido:** The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3
+- **Texto en pantalla:** The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3
+- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=k-zmaude6QY
 
 ### A CHANTY LO COGE UNA BALACERA EN CALI 😱
 - **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
@@ -109,15 +139,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=2aCXkthkT4M
 
-### REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+### MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire con Eric
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
-- **Texto en pantalla:** REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire con Eric
+- **Texto en pantalla:** MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire co
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=v4jUMXHilBA
+- **Fuente original:** https://www.youtube.com/watch?v=JREObEdOUf8
 
 ### MrStiven y Donato volvieron tras casi 2 AÑOS… ¡y arrancaron con 400 de ping! 😂 | Free Fire
 - **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
@@ -128,16 +158,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=3253MivFhys
-
-### MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire con Eric
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire con Eric
-- **Texto en pantalla:** MrStiven iba por la KILL 13 y se soltó de la tirolesa 😂 | Free Fire co
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=JREObEdOUf8
 
 ### ¿Quién imita MEJOR a los artistas famosos? ft. SAMULX | Westcol
 - **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
@@ -159,16 +179,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=CW7J3hTSryc
 
-### HENZO Y LAUREANO (me la agarras con la mano) | Pokémon Compass #11 | KufferYT
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: Kuffer Directos? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: Kuffer Directos.
-- **Título sugerido:** HENZO Y LAUREANO (me la agarras con la mano) | Pokémon Compass #11 | KufferYT
-- **Texto en pantalla:** HENZO Y LAUREANO (me la agarras con la mano) | Pokémon Compass #11 | K
-- **Descripción:** Fragmento relacionado con Emergente: Kuffer Directos. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=sTodaiAZjYI
-
 ### ENTREVISTA A ILUMY EN KICK CON RAFAEL WA | LA CARA DEL TRAP DE MAICAO
 - **Gancho A:** ¿Ya habías visto este momento de Emergente: Colombian Urbano Records? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -178,6 +188,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Emergente: Colombian Urbano Records. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
 - **Fuente original:** https://www.youtube.com/watch?v=_E1eou0rMh8
+
+### HENZO Y LAUREANO (me la agarras con la mano) | Pokémon Compass #11 | KufferYT
+- **Gancho A:** ¿Ya habías visto este momento de Emergente: Kuffer Directos? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Emergente: Kuffer Directos.
+- **Título sugerido:** HENZO Y LAUREANO (me la agarras con la mano) | Pokémon Compass #11 | KufferYT
+- **Texto en pantalla:** HENZO Y LAUREANO (me la agarras con la mano) | Pokémon Compass #11 | K
+- **Descripción:** Fragmento relacionado con Emergente: Kuffer Directos. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
+- **Fuente original:** https://www.youtube.com/watch?v=sTodaiAZjYI
 
 ## Noticias y contexto
 
@@ -203,9 +223,11 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
-- **Minecraft Hardcore** (candidata por revisar) — última detección: 2026-12-27
+- **Minecraft Hardcore** (candidata por revisar) — última detección: 2026-12-28
   - https://www.youtube.com/watch?v=37KPLWKNEr4
   - https://www.youtube.com/watch?v=1frJ_uwTauY
+- **The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3** (candidata por revisar) — última detección: 2026-12-28
+  - https://www.youtube.com/watch?v=k-zmaude6QY
 - **Minecraft Speedrunning That Make You Wish You Had a Duo** (candidata por revisar) — última detección: 2026-12-26
   - https://www.youtube.com/watch?v=Z6YSG-8xYYU
 - **LinTV Reacts to Magmaboi's Emotional Moment in Minecraft Saga** (candidata por revisar) — última detección: 2026-12-26
@@ -262,8 +284,6 @@ Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferi
   - https://www.youtube.com/watch?v=KK-7H9UbRYY
 - **Drdonut loses Minecraft streamer of the year (full )** (candidata por revisar) — última detección: 2026-11-16
   - https://www.youtube.com/watch?v=xP9kFZFfDF4
-- **The Streamer Awards and Austin Show Asked Strangers to Condemn Hasan Piker Denims Reacts** (candidata por revisar) — última detección: 2026-11-15
-  - https://www.youtube.com/watch?v=5EJJOlxCJ3M
 
 ## Busquedas de emergentes
 

@@ -1,16 +1,27 @@
 {
-  "actualizado": "2026-12-28T00:37:11.916657-05:00",
+  "actualizado": "2026-12-28T10:58:46.898607-05:00",
   "series": [
     {
       "nombre": "Minecraft Hardcore",
       "tipo": "serie_o_tema_candidato",
       "confirmada": false,
       "primera_deteccion": "2026-12-25T00:20:36.283109-05:00",
-      "ultima_deteccion": "2026-12-27T18:36:40.135116-05:00",
+      "ultima_deteccion": "2026-12-28T10:58:46.898607-05:00",
       "canal_muestra": "Goblin Clips",
       "enlaces": [
         "https://www.youtube.com/watch?v=37KPLWKNEr4",
         "https://www.youtube.com/watch?v=1frJ_uwTauY"
+      ]
+    },
+    {
+      "nombre": "The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3",
+      "tipo": "serie_o_tema_candidato",
+      "confirmada": false,
+      "primera_deteccion": "2026-12-28T10:58:46.898607-05:00",
+      "ultima_deteccion": "2026-12-28T10:58:46.898607-05:00",
+      "canal_muestra": "Aquiso Clips",
+      "enlaces": [
+        "https://www.youtube.com/watch?v=k-zmaude6QY"
       ]
     },
     {
