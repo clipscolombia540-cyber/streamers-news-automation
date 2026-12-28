@@ -1,25 +1,25 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 27/12/2026 06:36 PM (hora de Colombia)
+Actualizado: 28/12/2026 12:37 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 7.
+Clips incluidos: 8.
 Noticias recientes: 1.
-Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente por verificar: 1.
+Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente por verificar: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### Minecraft Hardcore But I Can't Leave This Island..
+### A CHANTY LO COGE UNA BALACERA EN CALI 😱
 - Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos Minecraft
-- Canal que publico: Goblin Clips
-- Publicado: 25/12/2026 07:00 PM
+- Creador/canal detectado: Chanty
+- Canal que publico: KLICKPARDOS
+- Publicado: 26/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 72.288
-- Puntaje heurístico de interés: 8
-- Enlace directo: https://www.youtube.com/watch?v=37KPLWKNEr4
+- Vistas reportadas por YouTube: 5.924
+- Puntaje heurístico de interés: 4
+- Enlace directo: https://www.youtube.com/watch?v=2aCXkthkT4M
 
 ### REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
 - Categoria: Clip de terceros
@@ -27,7 +27,7 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 - Canal que publico: xVEXARØx_44
 - Publicado: 27/12/2026 07:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 255
+- Vistas reportadas por YouTube: 418
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=v4jUMXHilBA
 
@@ -38,7 +38,7 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 - Canal que publico: INSANO TC CLIPS
 - Publicado: 27/12/2026 12:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.897
+- Vistas reportadas por YouTube: 2.982
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=3253MivFhys
 
@@ -47,9 +47,9 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 - Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
 - Creador relacionado en el título: MrStivenTC
 - Canal que publico: INSANO TC CLIPS
-- Publicado: 26/12/2026 09:00 PM
+- Publicado: 26/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 2.218
+- Vistas reportadas por YouTube: 3.507
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=JREObEdOUf8
 
@@ -71,7 +71,7 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 - Canal que publico: Reydelacityclips
 - Publicado: 26/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 276
+- Vistas reportadas por YouTube: 311
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=CW7J3hTSryc
 
@@ -81,23 +81,33 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 - Canal que publico: Kuffer Directos
 - Publicado: 26/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 202
+- Vistas reportadas por YouTube: 223
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=sTodaiAZjYI
+
+### ENTREVISTA A ILUMY EN KICK CON RAFAEL WA | LA CARA DEL TRAP DE MAICAO
+- Categoria: Emergente por verificar
+- Creador/canal detectado: Emergente: Colombian Urbano Records
+- Canal que publico: Colombian Urbano Records
+- Publicado: 26/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 24
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=_E1eou0rMh8
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### Minecraft Hardcore But I Can't Leave This Island..
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
+### A CHANTY LO COGE UNA BALACERA EN CALI 😱
+- **Gancho A:** ¿Ya habías visto este momento de Chanty? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** Minecraft Hardcore But I Can't Leave This Island..
-- **Texto en pantalla:** Minecraft Hardcore But I Can't Leave This Island..
-- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Chanty.
+- **Título sugerido:** A CHANTY LO COGE UNA BALACERA EN CALI 😱
+- **Texto en pantalla:** A CHANTY LO COGE UNA BALACERA EN CALI 😱
+- **Descripción:** Fragmento relacionado con Chanty. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=37KPLWKNEr4
+- **Fuente original:** https://www.youtube.com/watch?v=2aCXkthkT4M
 
 ### REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -158,6 +168,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Emergente: Kuffer Directos. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
 - **Fuente original:** https://www.youtube.com/watch?v=sTodaiAZjYI
+
+### ENTREVISTA A ILUMY EN KICK CON RAFAEL WA | LA CARA DEL TRAP DE MAICAO
+- **Gancho A:** ¿Ya habías visto este momento de Emergente: Colombian Urbano Records? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Emergente: Colombian Urbano Records.
+- **Título sugerido:** ENTREVISTA A ILUMY EN KICK CON RAFAEL WA | LA CARA DEL TRAP DE MAICAO
+- **Texto en pantalla:** ENTREVISTA A ILUMY EN KICK CON RAFAEL WA | LA CARA DEL TRAP DE MAICAO
+- **Descripción:** Fragmento relacionado con Emergente: Colombian Urbano Records. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
+- **Fuente original:** https://www.youtube.com/watch?v=_E1eou0rMh8
 
 ## Noticias y contexto
 
