@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 28/12/2026 07:35 PM (hora de Colombia)
+Actualizado: 29/12/2026 04:17 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
 Clips incluidos: 4.
 Noticias recientes: 2.
-Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 1, Influencer de respaldo: 1.
+Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 2.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -17,19 +17,30 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 1, Influence
 - Canal que publico: Aquiso Clips
 - Publicado: 27/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 32.221
+- Vistas reportadas por YouTube: 36.035
 - Puntaje heurístico de interés: 7
 - Enlace directo: https://www.youtube.com/watch?v=k-zmaude6QY
 
-### REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
+### El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
 - Categoria: Clip de terceros
-- Creador/canal detectado: Rey de la City
-- Canal que publico: xVEXARØx_44
-- Publicado: 27/12/2026 07:00 PM
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: El Recopilador
+- Publicado: 28/12/2026 08:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 501
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=v4jUMXHilBA
+- Vistas reportadas por YouTube: 76
+- Puntaje heurístico de interés: 3
+- Enlace directo: https://www.youtube.com/watch?v=p9NhmKt4EZ0
+
+### MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | Free Fire
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: INSANO TC CLIPS
+- Publicado: 28/12/2026 08:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 3.065
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=eXm9nqztdUI
 
 ### ¿Quién imita MEJOR a los artistas famosos? ft. SAMULX | Westcol
 - Categoria: Cuenta de clips
@@ -41,16 +52,6 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 1, Influence
 - Vistas reportadas por YouTube: 1
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=lKxc4PKC_5Q
-
-### 😱 NO WAY! REACTING TO LA LIENDRA’S NEW TRUCK… INSANE! 🚙💸
-- Categoria: Influencer de respaldo
-- Creador/canal detectado: La Liendra
-- Canal que publico: EL CANGU
-- Publicado: 28/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=-wszlTFg9fo
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
@@ -66,15 +67,25 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=k-zmaude6QY
 
-### REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+### El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
-- **Texto en pantalla:** REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
+- **Texto en pantalla:** El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=v4jUMXHilBA
+- **Fuente original:** https://www.youtube.com/watch?v=p9NhmKt4EZ0
+
+### MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | Free Fire
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | Free Fire
+- **Texto en pantalla:** MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | 
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=eXm9nqztdUI
 
 ### ¿Quién imita MEJOR a los artistas famosos? ft. SAMULX | Westcol
 - **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
@@ -85,16 +96,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=lKxc4PKC_5Q
-
-### 😱 NO WAY! REACTING TO LA LIENDRA’S NEW TRUCK… INSANE! 🚙💸
-- **Gancho A:** ¿Ya habías visto este momento de La Liendra? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de La Liendra.
-- **Título sugerido:** 😱 NO WAY! REACTING TO LA LIENDRA’S NEW TRUCK… INSANE! 🚙💸
-- **Texto en pantalla:** 😱 NO WAY! REACTING TO LA LIENDRA’S NEW TRUCK… INSANE! 🚙💸
-- **Descripción:** Fragmento relacionado con La Liendra. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
-- **Fuente original:** https://www.youtube.com/watch?v=-wszlTFg9fo
 
 ## Noticias y contexto
 
@@ -121,7 +122,7 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
-- **The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3** (candidata por revisar) — última detección: 2026-12-28
+- **The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3** (candidata por revisar) — última detección: 2026-12-29
   - https://www.youtube.com/watch?v=k-zmaude6QY
 - **Minecraft Hardcore** (candidata por revisar) — última detección: 2026-12-28
   - https://www.youtube.com/watch?v=37KPLWKNEr4
