@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 29/12/2026 12:48 PM (hora de Colombia)
+Actualizado: 29/12/2026 06:17 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 7.
+Clips incluidos: 6.
 Noticias recientes: 5.
-Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 3, Emergente por verificar: 2.
+Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 2, Emergente por verificar: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -15,11 +15,21 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 3, Emergente
 - Categoria: Clip de terceros
 - Creador/canal detectado: Series y eventos Minecraft
 - Canal que publico: Aquiso Clips
-- Publicado: 28/12/2026 07:00 PM
+- Publicado: 27/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 37.560
+- Vistas reportadas por YouTube: 39.697
 - Puntaje heurístico de interés: 7
 - Enlace directo: https://www.youtube.com/watch?v=k-zmaude6QY
+
+### El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
+- Categoria: Clip de terceros
+- Creador/canal detectado: Lonche de Huevito
+- Canal que publico: El Recopilador
+- Publicado: 28/12/2026 08:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 132
+- Puntaje heurístico de interés: 3
+- Enlace directo: https://www.youtube.com/watch?v=p9NhmKt4EZ0
 
 ### REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
 - Categoria: Clip de terceros
@@ -27,20 +37,20 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 3, Emergente
 - Canal que publico: xVEXARØx_44
 - Publicado: 27/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 514
+- Vistas reportadas por YouTube: 519
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=v4jUMXHilBA
 
-### MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | Free Fire
+### ESTAS SON MIS METAS PARA 2027 | Westcol
 - Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
-- Creador relacionado en el título: MrStivenTC
-- Canal que publico: INSANO TC CLIPS
-- Publicado: 28/12/2026 09:00 PM
+- Creador/canal detectado: Cuenta de clips: Westclipsoficial
+- Creador relacionado en el título: Westcol
+- Canal que publico: Westclipsoficial
+- Publicado: 29/12/2026 05:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 4.014
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=eXm9nqztdUI
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=pG7Df2TnFPs
 
 ### CUMPLÍ MIS METAS DE 2026? 👀 | WESTCOL
 - Categoria: Cuenta de clips
@@ -53,36 +63,15 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 3, Emergente
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=pSgxNwAnOFk
 
-### ¿Quién imita MEJOR a los artistas famosos? ft. SAMULX | Westcol
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Westclipsoficial
-- Creador relacionado en el título: Westcol
-- Canal que publico: Westclipsoficial
-- Publicado: 28/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=lKxc4PKC_5Q
-
 ### He was fired during the pandemic… and with his severance pay, he became the most-watched streamer...
 - Categoria: Emergente por verificar
 - Creador/canal detectado: Emergente: La Línea de Tiempo
 - Canal que publico: La Línea de Tiempo
-- Publicado: 29/12/2026 12:01 PM
+- Publicado: 29/12/2026 12:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
+- Vistas reportadas por YouTube: 12
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=845tb-o8QjI
-
-### ENTREVISTA A ILUMY EN KICK CON RAFAEL WA | LA CARA DEL TRAP DE MAICAO
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: Colombian Urbano Records
-- Canal que publico: Colombian Urbano Records
-- Publicado: 27/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 29
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=_E1eou0rMh8
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
@@ -98,6 +87,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=k-zmaude6QY
 
+### El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
+- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
+- **Título sugerido:** El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
+- **Texto en pantalla:** El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
+- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=p9NhmKt4EZ0
+
 ### REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -108,15 +107,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=v4jUMXHilBA
 
-### MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | Free Fire
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+### ESTAS SON MIS METAS PARA 2027 | Westcol
+- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | Free Fire
-- **Texto en pantalla:** MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | 
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Westcol.
+- **Título sugerido:** ESTAS SON MIS METAS PARA 2027 | Westcol
+- **Texto en pantalla:** ESTAS SON MIS METAS PARA 2027 | Westcol
+- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=eXm9nqztdUI
+- **Fuente original:** https://www.youtube.com/watch?v=pG7Df2TnFPs
 
 ### CUMPLÍ MIS METAS DE 2026? 👀 | WESTCOL
 - **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
@@ -128,16 +127,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=pSgxNwAnOFk
 
-### ¿Quién imita MEJOR a los artistas famosos? ft. SAMULX | Westcol
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** ¿Quién imita MEJOR a los artistas famosos? ft. SAMULX | Westcol
-- **Texto en pantalla:** ¿Quién imita MEJOR a los artistas famosos? ft. SAMULX | Westcol
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=lKxc4PKC_5Q
-
 ### He was fired during the pandemic… and with his severance pay, he became the most-watched streamer...
 - **Gancho A:** ¿Ya habías visto este momento de Emergente: La Línea de Tiempo? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -148,23 +137,13 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
 - **Fuente original:** https://www.youtube.com/watch?v=845tb-o8QjI
 
-### ENTREVISTA A ILUMY EN KICK CON RAFAEL WA | LA CARA DEL TRAP DE MAICAO
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: Colombian Urbano Records? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: Colombian Urbano Records.
-- **Título sugerido:** ENTREVISTA A ILUMY EN KICK CON RAFAEL WA | LA CARA DEL TRAP DE MAICAO
-- **Texto en pantalla:** ENTREVISTA A ILUMY EN KICK CON RAFAEL WA | LA CARA DEL TRAP DE MAICAO
-- **Descripción:** Fragmento relacionado con Emergente: Colombian Urbano Records. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=_E1eou0rMh8
-
 ## Noticias y contexto
 
+- **[Creadores] Westcol a sus seguidores: «Si aparezco muerto, no crean que me suicidé» - Minuto30** — 29/12/2026 04:16 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdWhrbmo5bWw5U0JUMGxOTXAtV0lZZFhhU21YYTBlRjFqN1ZWX25NRGk1VG8yTUVHVGpIQXhUMU5BRl9fLWowTkNzQXR3OUwyb25qdDVmZVh5VkNzaVprWlhxc2txekdHMkhiR0Q1VFlseDZ5LTlOUF96Q0g3N2JjdEhMbmFSX19U?oc=5)
 - **[Creadores] Westcol aseguró que si algún día aparece muerto, no se trataría de un suicidio: “Uno sabe muchas cosas de la élite y la mermelada” - Infobae** — 29/12/2026 12:42 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMigAJBVV95cUxQSzk5UFpjRGVZZUlTWmVfZ2FDRExZaTZSUUlmN1hYdlUzTXVTUUJLMFBqSmx1eEQ2UHN3amVGM0gxMTh2dXVCSE9rMTBBLVQwMVgxTHVXZjZZcF9jUUtiYnNSRWlXUzAxSDM3SVluME5pZlpWUVlZMkNiNFZXcVo2TW9BRERRUG9jdUFMZTl6S3NlMkRkMU5FZVdab1JFRjRfbDFsWE84WFZESHFEdUppajVCd1hQaHJmNzBLMHBOY1IwWHMxeGQ2TXlJVHA5dlZRYUl5Ni1nS0JiRHZCMDFHN2ktR0pJbXVrOGxzVFV1cFZDWEZUb1VvbEpHaXNfRUsx0gGbAkFVX3lxTE5WQzFiZGpsdkxSYjVnbWRLSFFyNVNMNC00dndQeS1pS3pxWGQzYkV2Yk0yY25odFZkdERycEFhWDdEMTFkNmFGUDIzUzAtajg2cTY5dmFQc1FRQmNRSU9TSWFvbXRxTV9wblYxWDFFcy1jZ3hjdmlvMEFRTlU5UHVTWm9Bb3paT3pUd0E2aU5fRkh4UkdZRHJfajdoMXB5OTI1ZUFIZHBTYV9XSTNlWWg5RUpUU3JseDd6R0ZkamZQbk9LeWMzRTd1TDdiMHZvTEc3akxCekRod25OYTE2WEozTzZ0VUtoVW83S191dHlNYTNZSWMxU0pXRjdlbFl0cWtsV2w3eDlPRlZ5ckUxdlNNZ0lZRnUzaDVZUlE?oc=5)
 - **[Creadores] La abuela de Pipe Bueno olvidó que Luisa Fernanda W es la esposa de su nieto y ella explicó qué pasó: “Tiene momentos” - Infobae** — 29/12/2026 12:38 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi8gFBVV95cUxObEQtaWVpbERhcGtIQXhjaEVZa0lQRDB2aDY1dFpmVWJwU2RvWUxGOTB0WlZRTmtyWVNIdE8wX1M3dWJkNFpkVzFGNHV2amFGVXh5OE5hYnozLVBUZGJueGtGZWFJYllaMHVhZVZOZDJoS21weUJNcTl0N3VBQXgweWVsUUUzaXM2YW1adDJKZF93MWE2X2szNDFzclhUMUpUTVVIUnFLdkpMVVFmRlpMYm4tVlNtRlBwWHVMWnBwRlA1dXlZZU1CaWpfNTN6NTRMZXBlWnFObmpUbVM5R3R1Zkk5LUhUU2dMTUlqNXVhMzhJd9IBjAJBVV95cUxOM2E1QWNyOU5zbFNvYWxwbzFnY3gxQVVmaS03ZWF6cW93TTFiNjk2Z25JZVlid3BKNG5kakdpVkVubzhOVno0N0pDUTl2bjFTNjItd1ZYMWFGdDY1QTU3OTlxM1Y4Wm1BWlZ5SnpKd19VVWRtVTRjUkpoRm14alAxOHktSWFXd0R5RW9Db2w5YjRyYUVRUkxEY3NGMVVLMTBNcWhpLTZ1N05nYklxZ3RRb3dGSlR6UmpmRkVjU184OTFlRVhmNTdNemx2SnlPM0pjcS1DNkxMZHNzUVZpbVNXQ0J4OFBFVzlXZlJDNEhTSm81V1J1ZWNzNG5WNkFwUGU5Uzc2N181Zy1LTDJL?oc=5)
-- **[Creadores] Westcol atribuye a políticas de De la Espriella la negativa de permisos para transmitir desde una cárcel - CRprensa.com** — 29/12/2026 11:10 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMifkFVX3lxTFA3TVJ0SnBSdVl4c2wxZWhpZjRnelZveVl0ZWVhWjJaOGJOZER5aGktd3Y5UmhEOWpQVmplR2ZGbzZGdEpYNlhKblVYZ19SYV90c1VweDBjNUl1X3E1cHVhOERBb2lfallPNWUxT3hNdk5uZzBGZGVwaHNQUDREUQ?oc=5)
+- **[Creadores] La abuela de Pipe Bueno olvidó que Luisa Fernanda W es la esposa de su nieto y ella explicó qué pasó: “Tiene momentos” - Infobae** — 29/12/2026 12:38 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMijAJBVV95cUxOM2E1QWNyOU5zbFNvYWxwbzFnY3gxQVVmaS03ZWF6cW93TTFiNjk2Z25JZVlid3BKNG5kakdpVkVubzhOVno0N0pDUTl2bjFTNjItd1ZYMWFGdDY1QTU3OTlxM1Y4Wm1BWlZ5SnpKd19VVWRtVTRjUkpoRm14alAxOHktSWFXd0R5RW9Db2w5YjRyYUVRUkxEY3NGMVVLMTBNcWhpLTZ1N05nYklxZ3RRb3dGSlR6UmpmRkVjU184OTFlRVhmNTdNemx2SnlPM0pjcS1DNkxMZHNzUVZpbVNXQ0J4OFBFVzlXZlJDNEhTSm81V1J1ZWNzNG5WNkFwUGU5Uzc2N181Zy1LTDJL0gGMAkFVX3lxTE4zYTVBY3I5TnNsU29hbHBvMWdjeDFBVWZpLTdlYXpxb3dNMWI2OTZnbkllWWJ3cEo0bmRqR2lWRW5vOE5WejQ3SkNROXZuMVM2Mi13VlgxYUZ0NjVBNTc5OXEzVjhabUFaVnlKekp3X1VVZG1VNGNSSmhGbXhqUDE4eS1JYVd3RHlFb0NvbDliNHJhRVFSTERjc0YxVUsxME1xaGktNnU3TmdiSXFndFFvd0ZKVHpSamZGRWNTXzg5MWVFWGY1N016bHZKeU8zSmNxLUM2TExkc3NRVmltU1dDQng4UEVXOVdmUkM0SFNKbzVXUnVlY3M0blY2QXBQZTlTNzY3XzVnLUtMMks?oc=5)
 - **[Creadores] Aida Victoria sorprendió a todos al revelar que será mamá nuevamente: "Mis navidades llenas de niños" - LOS40** — 29/12/2026 08:37 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiywFBVV95cUxNUUVEMTJLdlVfdnN4cFJGQVBNcEdFMFRrNU9Fb19sN2lxa0lsRUZSdFhzNXpIZVJpNmk2aVNBVnB0Mi1GNk5zQTh3Wmh4TlRGZ05YUVlrajhObWc4aVRlUzlWdEVlc3E3OXFoYjdtUVBTcDJXcElLUWg0dG9oNUh4dFZ0Z3NqRzQ1eHBnODNyTWI1dy1MUHh2aUo3cFJQOVhEck9vUVB3NUFmSW15ZGZDbGV4cGFGUTFRbF9kWUJFd09SN2twV1ZsSUZpVdIB3wFBVV95cUxPS19uUXBOVE1KLVlsdmF0djc4dHppendTMzBQeFY2Vm5SYUsyYllaYS13cTZIMkIyVlJMTFIxSUIxZmY5LWc4Vk0xM3c1NENxTEhJbkRONFFxWjJjbjQ5eHloMkVoSUo5VUd4VnRKbThRNktaYVRiSDRjV3E3ZWwzS1d6N2tXRVBxNEN6a0M2aTJCMmRUNWd1VEtUd1BKQXVReGZ6ZVJQXzlhNklqd0NRUFhCYlBSd1QwbEJ0bG9XSHBsTzBmR2JHUHZxMU1nNXdNb3U4QnpTcnAxaWt1anhz?oc=5)
-- **[Creadores] Aida Victoria Merlano recibió lujoso regalo de su prometido: cuesta más de $200 millones - Revista Semana** — 27/12/2026 01:35 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWC1uN1dsaFBQYWQ2WTE4NTAtZVhIUzJ6UWl4MkwtRkk0dDRuaEdKaU94Y01iWlRuOF9Fcl83UmJzNFdQbHd0TkFuMWlHVnZRZmJUYUo3U1BLYmdpSW8xYXRPZFZ1YnBaTE5iUFdtUWdsRFJoWFdhTmRRakpZdU85Z0U1ajVzeWZ6NUx4SExjMklaOFVWU2xTUWZzMFljb2dZXzhRczJaU3gwSUVrT0RrOXg4NUdTZjVXN0o4M1VlM3gwSVhfbG1CdHJVRHbSAdIBQVVfeXFMT3IyNmJNX0JvOUhIdmpCd1N3NzBNV0xTdjQxdkJ5ZnJLU1hXVzB4UVFhRGhrU3pQRzJmNWVmRkNvMTQzZHBwNmFxZWU5MXBFXzZDUmxRQzQzVVJLY0NVbUdtTUs1clJZeGZ2SFc2cUUza2Zrd2tQUGJlZVB6SHN0NGNpdGRZUWVnUnpGc3d3LXB4YW1hdk00VlNVeUZKeThXRW1oRmVtcl9PTVMwWDVYc21vOVprbTBNTjRvRHlkMllpbU9qdHZ1dER1elVpdW44dEdR?oc=5)
 
 ## Creadores principales vigilados
 
