@@ -1,11 +1,11 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 30/12/2026 08:54 AM (hora de Colombia)
+Actualizado: 30/12/2026 03:37 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 7.
-Noticias recientes: 5.
-Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente por verificar: 1.
+Clips incluidos: 9.
+Noticias recientes: 7.
+Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 2, Emergente por verificar: 4.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
@@ -17,7 +17,7 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 - Canal que publico: Aquiso Clips
 - Publicado: 28/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 41.721
+- Vistas reportadas por YouTube: 42.343
 - Puntaje heurístico de interés: 7
 - Enlace directo: https://www.youtube.com/watch?v=k-zmaude6QY
 
@@ -31,25 +31,24 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 - Puntaje heurístico de interés: 3
 - Enlace directo: https://www.youtube.com/watch?v=p9NhmKt4EZ0
 
-### MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | Free Fire
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
-- Creador relacionado en el título: MrStivenTC
-- Canal que publico: INSANO TC CLIPS
-- Publicado: 29/12/2026 07:00 PM
+### Lo mejor de Westcol en 2026: el robot, Stream Fighters 5 y el Lambo negro mate
+- Categoria: Clip de terceros
+- Creador/canal detectado: Westcol
+- Canal que publico: Parche Stream
+- Publicado: 30/12/2026 03:04 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 4.160
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=eXm9nqztdUI
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=ZS1xbXK7uAM
 
 ### REACCIONANDO A MUSICA NUEVA, DRILL Y TRAP| REY DE LA CITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
-- Publicado: 30/12/2026 08:03 AM
+- Publicado: 30/12/2026 09:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
+- Vistas reportadas por YouTube: 24
 - Puntaje heurístico de interés: 1
 - Enlace directo: https://www.youtube.com/watch?v=3tU7bOcl_PY
 
@@ -60,28 +59,47 @@ Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente
 - Canal que publico: Reydelacityclips
 - Publicado: 29/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 184
+- Vistas reportadas por YouTube: 773
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=ZSxOExIAgwc
 
-### PERDÓN...¡ SE ME SUBIÓ LA PLATA 😔 (me compré otro Lambo) | WESTCOL
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Westclipsoficial
-- Creador relacionado en el título: Westcol
-- Canal que publico: Westclipsoficial
-- Publicado: 29/12/2026 07:00 PM
+### ¿Quiénes son LOS VIAJEROS del Nexus? | Streamer colombiano
+- Categoria: Emergente por verificar
+- Creador/canal detectado: Emergente: KYO 京
+- Canal que publico: KYO 京
+- Publicado: 30/12/2026 01:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 0
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=HSNvnEBIKwE
+
+### TikTok me RESTRINGIÓ el live y no sé por qué | Streamer colombiano
+- Categoria: Emergente por verificar
+- Creador/canal detectado: Emergente: KYO 京
+- Canal que publico: KYO 京
+- Publicado: 30/12/2026 12:00 PM
 - Fuente: YouTube / yt-dlp
 - Vistas reportadas por YouTube: 1
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=ViyXfxt6PnI
+- Enlace directo: https://www.youtube.com/watch?v=5APFB03VPIQ
+
+### Streamers que NO TE HABLAN sin 7000 likes | Directo completo
+- Categoria: Emergente por verificar
+- Creador/canal detectado: Emergente: KYO 京
+- Canal que publico: KYO 京
+- Publicado: 30/12/2026 12:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 1
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=L0vXb0s9_H8
 
 ### He was fired during the pandemic… and with his severance pay, he became the most-watched streamer...
 - Categoria: Emergente por verificar
 - Creador/canal detectado: Emergente: La Línea de Tiempo
 - Canal que publico: La Línea de Tiempo
-- Publicado: 29/12/2026 01:00 PM
+- Publicado: 29/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 322
+- Vistas reportadas por YouTube: 701
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=845tb-o8QjI
 
@@ -109,15 +127,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=p9NhmKt4EZ0
 
-### MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | Free Fire
-- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+### Lo mejor de Westcol en 2026: el robot, Stream Fighters 5 y el Lambo negro mate
+- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
-- **Título sugerido:** MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | Free Fire
-- **Texto en pantalla:** MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | 
-- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Westcol.
+- **Título sugerido:** Lo mejor de Westcol en 2026: el robot, Stream Fighters 5 y el Lambo negro mate
+- **Texto en pantalla:** Lo mejor de Westcol en 2026: el robot, Stream Fighters 5 y el Lambo ne
+- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=eXm9nqztdUI
+- **Fuente original:** https://www.youtube.com/watch?v=ZS1xbXK7uAM
 
 ### REACCIONANDO A MUSICA NUEVA, DRILL Y TRAP| REY DE LA CITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -139,15 +157,35 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=ZSxOExIAgwc
 
-### PERDÓN...¡ SE ME SUBIÓ LA PLATA 😔 (me compré otro Lambo) | WESTCOL
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
+### ¿Quiénes son LOS VIAJEROS del Nexus? | Streamer colombiano
+- **Gancho A:** ¿Ya habías visto este momento de Emergente: KYO 京? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** PERDÓN...¡ SE ME SUBIÓ LA PLATA 😔 (me compré otro Lambo) | WESTCOL
-- **Texto en pantalla:** PERDÓN...¡ SE ME SUBIÓ LA PLATA 😔 (me compré otro Lambo) | WESTCOL
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=ViyXfxt6PnI
+- **Gancho C:** Un momento para revisar del contenido de Emergente: KYO 京.
+- **Título sugerido:** ¿Quiénes son LOS VIAJEROS del Nexus? | Streamer colombiano
+- **Texto en pantalla:** ¿Quiénes son LOS VIAJEROS del Nexus? | Streamer colombiano
+- **Descripción:** Fragmento relacionado con Emergente: KYO 京. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
+- **Fuente original:** https://www.youtube.com/watch?v=HSNvnEBIKwE
+
+### TikTok me RESTRINGIÓ el live y no sé por qué | Streamer colombiano
+- **Gancho A:** ¿Ya habías visto este momento de Emergente: KYO 京? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Emergente: KYO 京.
+- **Título sugerido:** TikTok me RESTRINGIÓ el live y no sé por qué | Streamer colombiano
+- **Texto en pantalla:** TikTok me RESTRINGIÓ el live y no sé por qué | Streamer colombiano
+- **Descripción:** Fragmento relacionado con Emergente: KYO 京. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
+- **Fuente original:** https://www.youtube.com/watch?v=5APFB03VPIQ
+
+### Streamers que NO TE HABLAN sin 7000 likes | Directo completo
+- **Gancho A:** ¿Ya habías visto este momento de Emergente: KYO 京? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Emergente: KYO 京.
+- **Título sugerido:** Streamers que NO TE HABLAN sin 7000 likes | Directo completo
+- **Texto en pantalla:** Streamers que NO TE HABLAN sin 7000 likes | Directo completo
+- **Descripción:** Fragmento relacionado con Emergente: KYO 京. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
+- **Fuente original:** https://www.youtube.com/watch?v=L0vXb0s9_H8
 
 ### He was fired during the pandemic… and with his severance pay, he became the most-watched streamer...
 - **Gancho A:** ¿Ya habías visto este momento de Emergente: La Línea de Tiempo? 👀
@@ -161,9 +199,11 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 ## Noticias y contexto
 
-- **[Creadores] Westcol sorprende en plena transmisión al asegurar que si algún día aparece muerto, no sería un suicidio: “Uno sabe muchas cosas” - Revista Semana** — 29/12/2026 09:34 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMigAJBVV95cUxNREo2WXQ2dlBUbk5pTUFYSnlEQ2ZlcWJheVlzbXBsNUUyMzdFeFF5MExjNGZYb2VpNTVoSlRPMmpQZ3RLTmd5RHdmSF9adVp1V0IwNTFEQmVyWEZvdzFJTzhCUDRlVm1QSlZtaU9YUXFUQy1tVTVkX25KamlCNVdNNDkwRXgxdlhUaGtpb0Z5WENja042bTNVWEFIOXVtWEtGamxEWWtMXzVwaVlmQm1rV0pSSlJ5Z0k5a1VNNUhWQmZaVVBCYnJoRVU0SGFxcTZsbHVJZ0pFb2N4VVVCMEJEenYtaVNGbE5pX1hNc3RoN2xaQWwteXgwUjJSam54V1N50gGGAkFVX3lxTFAyS3VYcnBBOGt1WHZvbWtWakFRTTdVdF9vTlBfM1J5NV9YcjNPTkhJNXNyS2F5VlRqTWVpYnhtQlZMY1AyWUdQbkQybXVuQ0J1WXY1U21Cb3NYOUdYVWNlOWVnUGpvaGx4eWJlY3pOeW1SVFAyd2MzY25TYy1Td2JqRi1naHY3dEFydmZmWjVkd29Bd1JlVUd3eERwc2RERUZNd05ORzZhSFJ6cUppM1FrVGgwT0hlM0VOQ1RBbWw4YXZFeFI3eEw2bzZsT2lVd1pibXBZZlU4QzJ1a0FPendUc0ZhbmNsVkpGS2JtZjJ6TklzdlBNanpkN2ZKakRVazZpV055SEE?oc=5)
+- **[Creadores] Yeferson Cossio advirtió que terminaría su transmisión si le enviaban regalos que no le gustaran: esto fue lo que lo llevó a cumplir su amenaza - Infobae** — 30/12/2026 01:35 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMilgJBVV95cUxOcTE5YUlpbE1VaDZxOW1oaUN6ejFZd295bkNyWXRpODNlOW9kMWpuYzAwa3B6UENwa1BTYW9Bb3pkV1V1MzVHaWN6YXJmcThKdXY1cDFPUnlwM3Y1MTRuNzBRcmU1Qkc5Y2czcS1aT1NoMVNiNE4yX0dxWHJfUUhjUi1XXzNrazYyMG1lRlhYZnVCb24yTlRlZ1NHQUlvbFJmRUVOVFk1MnIyU0pLcDJsVTVJRThCSmVsdEc2S19uME5nbUNsSkxwVUUyLUl6LVA1YXU5eHR1ZFd6NTA0czJqSjNvUFVwMldqREhLcUlEMkd1c1JEVTZxR0JMeGt5U1l1em4xbGdWWUVTMzVhcWVnTW43enRWQdIBsAJBVV95cUxORGJZT1pncU1DNWtaeXNlRXFvOGNrQTdoUG9yNU9uOVFOVWJMVmJvaFU4SWtIMlJfV0p1ak81RjNreEp1N3JQMXBuZGhsMW1sdTUzSWw2LUxZM29ZTk9nQm9YMkJHbU5BaGVvV2ZQck4zbjZ6dWV4SV9ncE9BU1dUVWdzcVd5Zm5SVm53aFJPeXhWN1VrM1NOSFJjNWRFMG1uQjQtZXpKdHk2Smw0N1h5VHZRY1N4c1RmZ3djdWFkN280aDBWUGZZamhoWkFPM0lIZUhhZW5Dbk00eE5CN2dSejJMQkhGbzBwLW54Vm0xRmQwQ0NsRmQzOHV3c21CQ1JVTVlHOGlFN1Z6QXlZY3B2RzZrREhXRFZRVTFDTmlncDZpR1ZtWTFiX0JFZWpiOTFN?oc=5)
+- **[Creadores] Westcol tiene a Abelardo agendado como «el chaleco» y no pudo grabar sus 24 horas en la cárcel - Minuto30** — 30/12/2026 11:37 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Vc1VTRmlHRUtwXzFtS1VvR0hRM3RaNnhfbkpNT0RUYVdDWE9zOENyUndXdVJPRU13MGsyUVJRUmdJOHY4cVVLbWthM1BwQ2IxTFhJU1Iyd1FodGNyeXZNUTZSZWc2bUk2TG5oZ0VNOERTY2VJbkZpZEFxOVN6cjA?oc=5)
+- **[Creadores] “Ese tipo cambió todo”: Westcol destaca gestión de De La Espriella en las cárceles - Chica Noticias** — 30/12/2026 09:51 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMid0FVX3lxTE9jRFN5TXEtYXE4LXk2enVMcUNFaUFnaDRVZU1ySmRZSmhlX1pULXEtYTN5WWVod2l2NE14VTVKX1dTQUpkSUFmek9mZm9JV2tHSmR3U2w3VnlkMnAxeU4yUEFhRGlZWEd1Z24zTWctZ2lOdzI5MXFv?oc=5)
+- **[Creadores] 'Epa Colombia' fue trasladada a la cárcel de mujeres de Armenia, Quindío: Yina Calderón denunció con un video las condiciones en las que está recluida - El Tiempo** — 29/12/2026 09:31 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMingJBVV95cUxQZ2ZTZjduTy1oNl9Sdk9PT256NUhKdkUyYS14ajE4LTBhT1AxVFo1V09xY0pyOVBjUnpQZUw2UjZ4MDlfUm1Ic0hURjRtU3REU2lvb0E3d1NHUFVBdm01OXZaX3JIenpoQUlvMXdnc0Z2WTIzemhSVnNUSEJBY3F3cG1OV3hYTzlfUk1wLS1WMVRERVpVVktDY1lONzMtQWRIN2lVV3pLWUJPd0pkcGpKX3pXUmdWWGJOTktpeTJTT3Z1dnQ1SkdZaEdKLXFCN0Q3UFRZbnlKcVFHQzhVT2x5ZktkbDJmUHQ2MjVCQkMweDUtLVRsNDM0bVdjdVlOV2sxS2g0Vk9lN0xCT3hZUVZJaU9EdlNGZXZGSWhRUGNn0gGjAkFVX3lxTE1ZVlh5SW9uakt6NlNWSF9OTjFnZW5sajNmazFlRzJ2R19jLTUzQ09FUUxXZzlmYTVWYllpUGtpWDFxNXYtY1BXWWVwbVpuYi1TX1JHNVBSOEhnaVNXd2QzcGlOT2R0cTI4MEdUc2ZNVE9meUZFWDVMRW9iWnVRNmNVZDRET1lMcmZhRi1McTZIU2VUSkNTMm41RWVnSU0zTjlEaHlnSTZnZnVlcFNBNHBZUkMtV1B0b21oR0R4eUhHMUdZU3VsQ2plYktaVXhYNllla00zSVk0amNqU1JfeXB1S0RNYThYZHVjdGcyV1hJNXRvbXN4YVo0a1FLMlRMU1hzZ0xhdFU5bVU3OTM5NUZtWnNCeWtnbHFkVjJ3eFVzaEJHYw?oc=5)
 - **[Creadores] Yina Calderón cuestiona el traslado de Epa Colombia a Armenia y denuncia inseguridad - Uruguay Al Día** — 29/12/2026 05:26 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV21CYzFaNXEzV1dlWWI0eTJ4T3dOZzBTc2tTN2M1VlA2ck1PLWk4MVNSQUFYMG9CYW5kMmdvdDk1SzJ5SlpVYzQ5VGFybjdIWV8xQVhmZGxfT1BsWEIzd2pyb2VZMkpwbFhVN1M2ZmlxVkUwUzV3QmctbU9ibHlEWGRSN291N2wxNWRzdy1RdlU5SEZaamY3U09lMWU1ME93RmRnb2NraGFYQUhxWUoyVkdVRQ?oc=5)
-- **[Creadores] Westcol a sus seguidores: «Si aparezco muerto, no crean que me suicidé» - Minuto30** — 29/12/2026 04:16 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdWhrbmo5bWw5U0JUMGxOTXAtV0lZZFhhU21YYTBlRjFqN1ZWX25NRGk1VG8yTUVHVGpIQXhUMU5BRl9fLWowTkNzQXR3OUwyb25qdDVmZVh5VkNzaVprWlhxc2txekdHMkhiR0Q1VFlseDZ5LTlOUF96Q0g3N2JjdEhMbmFSX19U?oc=5)
 - **[Creadores] La abuela de Pipe Bueno olvidó que Luisa Fernanda W es la esposa de su nieto y ella explicó qué pasó: “Tiene momentos” - Infobae** — 29/12/2026 12:38 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMijAJBVV95cUxOM2E1QWNyOU5zbFNvYWxwbzFnY3gxQVVmaS03ZWF6cW93TTFiNjk2Z25JZVlid3BKNG5kakdpVkVubzhOVno0N0pDUTl2bjFTNjItd1ZYMWFGdDY1QTU3OTlxM1Y4Wm1BWlZ5SnpKd19VVWRtVTRjUkpoRm14alAxOHktSWFXd0R5RW9Db2w5YjRyYUVRUkxEY3NGMVVLMTBNcWhpLTZ1N05nYklxZ3RRb3dGSlR6UmpmRkVjU184OTFlRVhmNTdNemx2SnlPM0pjcS1DNkxMZHNzUVZpbVNXQ0J4OFBFVzlXZlJDNEhTSm81V1J1ZWNzNG5WNkFwUGU5Uzc2N181Zy1LTDJL0gGMAkFVX3lxTE4zYTVBY3I5TnNsU29hbHBvMWdjeDFBVWZpLTdlYXpxb3dNMWI2OTZnbkllWWJ3cEo0bmRqR2lWRW5vOE5WejQ3SkNROXZuMVM2Mi13VlgxYUZ0NjVBNTc5OXEzVjhabUFaVnlKekp3X1VVZG1VNGNSSmhGbXhqUDE4eS1JYVd3RHlFb0NvbDliNHJhRVFSTERjc0YxVUsxME1xaGktNnU3TmdiSXFndFFvd0ZKVHpSamZGRWNTXzg5MWVFWGY1N016bHZKeU8zSmNxLUM2TExkc3NRVmltU1dDQng4UEVXOVdmUkM0SFNKbzVXUnVlY3M0blY2QXBQZTlTNzY3XzVnLUtMMks?oc=5)
 - **[Creadores] Aida Victoria sorprendió a todos al revelar que será mamá nuevamente: "Mis navidades llenas de niños" - LOS40** — 29/12/2026 08:37 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiywFBVV95cUxNUUVEMTJLdlVfdnN4cFJGQVBNcEdFMFRrNU9Fb19sN2lxa0lsRUZSdFhzNXpIZVJpNmk2aVNBVnB0Mi1GNk5zQTh3Wmh4TlRGZ05YUVlrajhObWc4aVRlUzlWdEVlc3E3OXFoYjdtUVBTcDJXcElLUWg0dG9oNUh4dFZ0Z3NqRzQ1eHBnODNyTWI1dy1MUHh2aUo3cFJQOVhEck9vUVB3NUFmSW15ZGZDbGV4cGFGUTFRbF9kWUJFd09SN2twV1ZsSUZpVdIB3wFBVV95cUxPS19uUXBOVE1KLVlsdmF0djc4dHppendTMzBQeFY2Vm5SYUsyYllaYS13cTZIMkIyVlJMTFIxSUIxZmY5LWc4Vk0xM3c1NENxTEhJbkRONFFxWjJjbjQ5eHloMkVoSUo5VUd4VnRKbThRNktaYVRiSDRjV3E3ZWwzS1d6N2tXRVBxNEN6a0M2aTJCMmRUNWd1VEtUd1BKQXVReGZ6ZVJQXzlhNklqd0NRUFhCYlBSd1QwbEJ0bG9XSHBsTzBmR2JHUHZxMU1nNXdNb3U4QnpTcnAxaWt1anhz?oc=5)
 
