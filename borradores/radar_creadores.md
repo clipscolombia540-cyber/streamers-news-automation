@@ -1,23 +1,33 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 30/12/2026 12:42 AM (hora de Colombia)
+Actualizado: 30/12/2026 08:54 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 5.
+Clips incluidos: 7.
 Noticias recientes: 5.
-Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente por verificar: 1.
+Distribución por categoría: Clip de terceros: 2, Cuenta de clips: 4, Emergente por verificar: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
+### The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3
+- Categoria: Clip de terceros
+- Creador/canal detectado: Series y eventos Minecraft
+- Canal que publico: Aquiso Clips
+- Publicado: 28/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 41.721
+- Puntaje heurístico de interés: 7
+- Enlace directo: https://www.youtube.com/watch?v=k-zmaude6QY
+
 ### El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
 - Categoria: Clip de terceros
 - Creador/canal detectado: Lonche de Huevito
 - Canal que publico: El Recopilador
-- Publicado: 28/12/2026 07:00 PM
+- Publicado: 29/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 138
+- Vistas reportadas por YouTube: 141
 - Puntaje heurístico de interés: 3
 - Enlace directo: https://www.youtube.com/watch?v=p9NhmKt4EZ0
 
@@ -26,22 +36,22 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente
 - Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
 - Creador relacionado en el título: MrStivenTC
 - Canal que publico: INSANO TC CLIPS
-- Publicado: 28/12/2026 07:00 PM
+- Publicado: 29/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 4.122
+- Vistas reportadas por YouTube: 4.160
 - Puntaje heurístico de interés: 2
 - Enlace directo: https://www.youtube.com/watch?v=eXm9nqztdUI
 
-### REYDELACITY, KABRITA Y PININI SUELTAN TODO EN DISCORD 💀
+### REACCIONANDO A MUSICA NUEVA, DRILL Y TRAP| REY DE LA CITY
 - Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Emm4nuelClips_
+- Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
-- Canal que publico: Emm4nuelClips_
-- Publicado: 30/12/2026 12:00 AM
+- Canal que publico: Reydelacityclips
+- Publicado: 30/12/2026 08:03 AM
 - Fuente: YouTube / yt-dlp
 - Vistas reportadas por YouTube: 0
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=qOEbhV0bJAY
+- Puntaje heurístico de interés: 1
+- Enlace directo: https://www.youtube.com/watch?v=3tU7bOcl_PY
 
 ### EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER* | REYDELACITY
 - Categoria: Cuenta de clips
@@ -50,9 +60,20 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente
 - Canal que publico: Reydelacityclips
 - Publicado: 29/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 92
+- Vistas reportadas por YouTube: 184
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=ZSxOExIAgwc
+
+### PERDÓN...¡ SE ME SUBIÓ LA PLATA 😔 (me compré otro Lambo) | WESTCOL
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Westclipsoficial
+- Creador relacionado en el título: Westcol
+- Canal que publico: Westclipsoficial
+- Publicado: 29/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 1
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=ViyXfxt6PnI
 
 ### He was fired during the pandemic… and with his severance pay, he became the most-watched streamer...
 - Categoria: Emergente por verificar
@@ -60,13 +81,23 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente
 - Canal que publico: La Línea de Tiempo
 - Publicado: 29/12/2026 01:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 135
+- Vistas reportadas por YouTube: 322
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=845tb-o8QjI
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
+
+### The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3
+- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
+- **Título sugerido:** The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3
+- **Texto en pantalla:** The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3
+- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=k-zmaude6QY
 
 ### El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
 - **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
@@ -88,15 +119,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=eXm9nqztdUI
 
-### REYDELACITY, KABRITA Y PININI SUELTAN TODO EN DISCORD 💀
+### REACCIONANDO A MUSICA NUEVA, DRILL Y TRAP| REY DE LA CITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** REYDELACITY, KABRITA Y PININI SUELTAN TODO EN DISCORD 💀
-- **Texto en pantalla:** REYDELACITY, KABRITA Y PININI SUELTAN TODO EN DISCORD 💀
+- **Título sugerido:** REACCIONANDO A MUSICA NUEVA, DRILL Y TRAP| REY DE LA CITY
+- **Texto en pantalla:** REACCIONANDO A MUSICA NUEVA, DRILL Y TRAP| REY DE LA CITY
 - **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=qOEbhV0bJAY
+- **Fuente original:** https://www.youtube.com/watch?v=3tU7bOcl_PY
 
 ### EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER* | REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -107,6 +138,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=ZSxOExIAgwc
+
+### PERDÓN...¡ SE ME SUBIÓ LA PLATA 😔 (me compré otro Lambo) | WESTCOL
+- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Westcol.
+- **Título sugerido:** PERDÓN...¡ SE ME SUBIÓ LA PLATA 😔 (me compré otro Lambo) | WESTCOL
+- **Texto en pantalla:** PERDÓN...¡ SE ME SUBIÓ LA PLATA 😔 (me compré otro Lambo) | WESTCOL
+- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=ViyXfxt6PnI
 
 ### He was fired during the pandemic… and with his severance pay, he became the most-watched streamer...
 - **Gancho A:** ¿Ya habías visto este momento de Emergente: La Línea de Tiempo? 👀
@@ -146,7 +187,7 @@ DEDsafio Minecraft, series de Minecraft de streamers, eventos de Minecraft de cr
 
 Las pistas nuevas se guardan entre ejecuciones y se vuelven a buscar. Las inferidas por títulos son candidatas, no confirmaciones oficiales.
 
-- **The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3** (candidata por revisar) — última detección: 2026-12-29
+- **The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3** (candidata por revisar) — última detección: 2026-12-30
   - https://www.youtube.com/watch?v=k-zmaude6QY
 - **Minecraft Hardcore** (candidata por revisar) — última detección: 2026-12-28
   - https://www.youtube.com/watch?v=37KPLWKNEr4
