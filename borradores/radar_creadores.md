@@ -1,91 +1,72 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 29/12/2026 06:17 PM (hora de Colombia)
+Actualizado: 30/12/2026 12:42 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 6.
+Clips incluidos: 5.
 Noticias recientes: 5.
-Distribución por categoría: Clip de terceros: 3, Cuenta de clips: 2, Emergente por verificar: 1.
+Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 3, Emergente por verificar: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3
-- Categoria: Clip de terceros
-- Creador/canal detectado: Series y eventos Minecraft
-- Canal que publico: Aquiso Clips
-- Publicado: 27/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 39.697
-- Puntaje heurístico de interés: 7
-- Enlace directo: https://www.youtube.com/watch?v=k-zmaude6QY
-
 ### El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
 - Categoria: Clip de terceros
 - Creador/canal detectado: Lonche de Huevito
 - Canal que publico: El Recopilador
-- Publicado: 28/12/2026 08:00 PM
+- Publicado: 28/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 132
+- Vistas reportadas por YouTube: 138
 - Puntaje heurístico de interés: 3
 - Enlace directo: https://www.youtube.com/watch?v=p9NhmKt4EZ0
 
-### REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
-- Categoria: Clip de terceros
-- Creador/canal detectado: Rey de la City
-- Canal que publico: xVEXARØx_44
-- Publicado: 27/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 519
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=v4jUMXHilBA
-
-### ESTAS SON MIS METAS PARA 2027 | Westcol
+### MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | Free Fire
 - Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Westclipsoficial
-- Creador relacionado en el título: Westcol
-- Canal que publico: Westclipsoficial
-- Publicado: 29/12/2026 05:00 PM
+- Creador/canal detectado: Cuenta de clips: INSANO TC CLIPS
+- Creador relacionado en el título: MrStivenTC
+- Canal que publico: INSANO TC CLIPS
+- Publicado: 28/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 4.122
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=eXm9nqztdUI
+
+### REYDELACITY, KABRITA Y PININI SUELTAN TODO EN DISCORD 💀
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Emm4nuelClips_
+- Creador relacionado en el título: Rey de la City
+- Canal que publico: Emm4nuelClips_
+- Publicado: 30/12/2026 12:00 AM
 - Fuente: YouTube / yt-dlp
 - Vistas reportadas por YouTube: 0
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=pG7Df2TnFPs
+- Enlace directo: https://www.youtube.com/watch?v=qOEbhV0bJAY
 
-### CUMPLÍ MIS METAS DE 2026? 👀 | WESTCOL
+### EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER* | REYDELACITY
 - Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Westclipsoficial
-- Creador relacionado en el título: Westcol
-- Canal que publico: Westclipsoficial
-- Publicado: 28/12/2026 11:00 PM
+- Creador/canal detectado: Cuenta de clips: Reydelacityclips
+- Creador relacionado en el título: Rey de la City
+- Canal que publico: Reydelacityclips
+- Publicado: 29/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1
+- Vistas reportadas por YouTube: 92
 - Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=pSgxNwAnOFk
+- Enlace directo: https://www.youtube.com/watch?v=ZSxOExIAgwc
 
 ### He was fired during the pandemic… and with his severance pay, he became the most-watched streamer...
 - Categoria: Emergente por verificar
 - Creador/canal detectado: Emergente: La Línea de Tiempo
 - Canal que publico: La Línea de Tiempo
-- Publicado: 29/12/2026 12:00 PM
+- Publicado: 29/12/2026 01:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 12
+- Vistas reportadas por YouTube: 135
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=845tb-o8QjI
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
-
-### The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3
-- **Gancho A:** ¿Ya habías visto este momento de Series y eventos Minecraft? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Series y eventos Minecraft.
-- **Título sugerido:** The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3
-- **Texto en pantalla:** The Best Moments of the Lazy Guys in Minecraft Murder Mystery #3
-- **Descripción:** Fragmento relacionado con Series y eventos Minecraft. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=k-zmaude6QY
 
 ### El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
 - **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
@@ -97,35 +78,35 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=p9NhmKt4EZ0
 
-### REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
+### MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | Free Fire
+- **Gancho A:** ¿Ya habías visto este momento de MrStivenTC? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de MrStivenTC.
+- **Título sugerido:** MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | Free Fire
+- **Texto en pantalla:** MrStiven juró que era la ÚLTIMA en solo… y acabó buscando mishero 😂 | 
+- **Descripción:** Fragmento relacionado con MrStivenTC. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=eXm9nqztdUI
+
+### REYDELACITY, KABRITA Y PININI SUELTAN TODO EN DISCORD 💀
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
 - **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
-- **Texto en pantalla:** REYDELACITY REUNITES WITH YOVNGCHIMI IN PUERTO RICO 🇵🇷🔥 | CONCERT
+- **Título sugerido:** REYDELACITY, KABRITA Y PININI SUELTAN TODO EN DISCORD 💀
+- **Texto en pantalla:** REYDELACITY, KABRITA Y PININI SUELTAN TODO EN DISCORD 💀
 - **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=v4jUMXHilBA
+- **Fuente original:** https://www.youtube.com/watch?v=qOEbhV0bJAY
 
-### ESTAS SON MIS METAS PARA 2027 | Westcol
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
+### EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER* | REYDELACITY
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** ESTAS SON MIS METAS PARA 2027 | Westcol
-- **Texto en pantalla:** ESTAS SON MIS METAS PARA 2027 | Westcol
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER* | REYDELACITY
+- **Texto en pantalla:** EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=pG7Df2TnFPs
-
-### CUMPLÍ MIS METAS DE 2026? 👀 | WESTCOL
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** CUMPLÍ MIS METAS DE 2026? 👀 | WESTCOL
-- **Texto en pantalla:** CUMPLÍ MIS METAS DE 2026? 👀 | WESTCOL
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=pSgxNwAnOFk
+- **Fuente original:** https://www.youtube.com/watch?v=ZSxOExIAgwc
 
 ### He was fired during the pandemic… and with his severance pay, he became the most-watched streamer...
 - **Gancho A:** ¿Ya habías visto este momento de Emergente: La Línea de Tiempo? 👀
@@ -139,9 +120,9 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 
 ## Noticias y contexto
 
+- **[Creadores] Westcol sorprende en plena transmisión al asegurar que si algún día aparece muerto, no sería un suicidio: “Uno sabe muchas cosas” - Revista Semana** — 29/12/2026 09:34 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMigAJBVV95cUxNREo2WXQ2dlBUbk5pTUFYSnlEQ2ZlcWJheVlzbXBsNUUyMzdFeFF5MExjNGZYb2VpNTVoSlRPMmpQZ3RLTmd5RHdmSF9adVp1V0IwNTFEQmVyWEZvdzFJTzhCUDRlVm1QSlZtaU9YUXFUQy1tVTVkX25KamlCNVdNNDkwRXgxdlhUaGtpb0Z5WENja042bTNVWEFIOXVtWEtGamxEWWtMXzVwaVlmQm1rV0pSSlJ5Z0k5a1VNNUhWQmZaVVBCYnJoRVU0SGFxcTZsbHVJZ0pFb2N4VVVCMEJEenYtaVNGbE5pX1hNc3RoN2xaQWwteXgwUjJSam54V1N50gGGAkFVX3lxTFAyS3VYcnBBOGt1WHZvbWtWakFRTTdVdF9vTlBfM1J5NV9YcjNPTkhJNXNyS2F5VlRqTWVpYnhtQlZMY1AyWUdQbkQybXVuQ0J1WXY1U21Cb3NYOUdYVWNlOWVnUGpvaGx4eWJlY3pOeW1SVFAyd2MzY25TYy1Td2JqRi1naHY3dEFydmZmWjVkd29Bd1JlVUd3eERwc2RERUZNd05ORzZhSFJ6cUppM1FrVGgwT0hlM0VOQ1RBbWw4YXZFeFI3eEw2bzZsT2lVd1pibXBZZlU4QzJ1a0FPendUc0ZhbmNsVkpGS2JtZjJ6TklzdlBNanpkN2ZKakRVazZpV055SEE?oc=5)
+- **[Creadores] Yina Calderón cuestiona el traslado de Epa Colombia a Armenia y denuncia inseguridad - Uruguay Al Día** — 29/12/2026 05:26 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV21CYzFaNXEzV1dlWWI0eTJ4T3dOZzBTc2tTN2M1VlA2ck1PLWk4MVNSQUFYMG9CYW5kMmdvdDk1SzJ5SlpVYzQ5VGFybjdIWV8xQVhmZGxfT1BsWEIzd2pyb2VZMkpwbFhVN1M2ZmlxVkUwUzV3QmctbU9ibHlEWGRSN291N2wxNWRzdy1RdlU5SEZaamY3U09lMWU1ME93RmRnb2NraGFYQUhxWUoyVkdVRQ?oc=5)
 - **[Creadores] Westcol a sus seguidores: «Si aparezco muerto, no crean que me suicidé» - Minuto30** — 29/12/2026 04:16 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdWhrbmo5bWw5U0JUMGxOTXAtV0lZZFhhU21YYTBlRjFqN1ZWX25NRGk1VG8yTUVHVGpIQXhUMU5BRl9fLWowTkNzQXR3OUwyb25qdDVmZVh5VkNzaVprWlhxc2txekdHMkhiR0Q1VFlseDZ5LTlOUF96Q0g3N2JjdEhMbmFSX19U?oc=5)
-- **[Creadores] Westcol aseguró que si algún día aparece muerto, no se trataría de un suicidio: “Uno sabe muchas cosas de la élite y la mermelada” - Infobae** — 29/12/2026 12:42 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMigAJBVV95cUxQSzk5UFpjRGVZZUlTWmVfZ2FDRExZaTZSUUlmN1hYdlUzTXVTUUJLMFBqSmx1eEQ2UHN3amVGM0gxMTh2dXVCSE9rMTBBLVQwMVgxTHVXZjZZcF9jUUtiYnNSRWlXUzAxSDM3SVluME5pZlpWUVlZMkNiNFZXcVo2TW9BRERRUG9jdUFMZTl6S3NlMkRkMU5FZVdab1JFRjRfbDFsWE84WFZESHFEdUppajVCd1hQaHJmNzBLMHBOY1IwWHMxeGQ2TXlJVHA5dlZRYUl5Ni1nS0JiRHZCMDFHN2ktR0pJbXVrOGxzVFV1cFZDWEZUb1VvbEpHaXNfRUsx0gGbAkFVX3lxTE5WQzFiZGpsdkxSYjVnbWRLSFFyNVNMNC00dndQeS1pS3pxWGQzYkV2Yk0yY25odFZkdERycEFhWDdEMTFkNmFGUDIzUzAtajg2cTY5dmFQc1FRQmNRSU9TSWFvbXRxTV9wblYxWDFFcy1jZ3hjdmlvMEFRTlU5UHVTWm9Bb3paT3pUd0E2aU5fRkh4UkdZRHJfajdoMXB5OTI1ZUFIZHBTYV9XSTNlWWg5RUpUU3JseDd6R0ZkamZQbk9LeWMzRTd1TDdiMHZvTEc3akxCekRod25OYTE2WEozTzZ0VUtoVW83S191dHlNYTNZSWMxU0pXRjdlbFl0cWtsV2w3eDlPRlZ5ckUxdlNNZ0lZRnUzaDVZUlE?oc=5)
-- **[Creadores] La abuela de Pipe Bueno olvidó que Luisa Fernanda W es la esposa de su nieto y ella explicó qué pasó: “Tiene momentos” - Infobae** — 29/12/2026 12:38 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMi8gFBVV95cUxObEQtaWVpbERhcGtIQXhjaEVZa0lQRDB2aDY1dFpmVWJwU2RvWUxGOTB0WlZRTmtyWVNIdE8wX1M3dWJkNFpkVzFGNHV2amFGVXh5OE5hYnozLVBUZGJueGtGZWFJYllaMHVhZVZOZDJoS21weUJNcTl0N3VBQXgweWVsUUUzaXM2YW1adDJKZF93MWE2X2szNDFzclhUMUpUTVVIUnFLdkpMVVFmRlpMYm4tVlNtRlBwWHVMWnBwRlA1dXlZZU1CaWpfNTN6NTRMZXBlWnFObmpUbVM5R3R1Zkk5LUhUU2dMTUlqNXVhMzhJd9IBjAJBVV95cUxOM2E1QWNyOU5zbFNvYWxwbzFnY3gxQVVmaS03ZWF6cW93TTFiNjk2Z25JZVlid3BKNG5kakdpVkVubzhOVno0N0pDUTl2bjFTNjItd1ZYMWFGdDY1QTU3OTlxM1Y4Wm1BWlZ5SnpKd19VVWRtVTRjUkpoRm14alAxOHktSWFXd0R5RW9Db2w5YjRyYUVRUkxEY3NGMVVLMTBNcWhpLTZ1N05nYklxZ3RRb3dGSlR6UmpmRkVjU184OTFlRVhmNTdNemx2SnlPM0pjcS1DNkxMZHNzUVZpbVNXQ0J4OFBFVzlXZlJDNEhTSm81V1J1ZWNzNG5WNkFwUGU5Uzc2N181Zy1LTDJL?oc=5)
 - **[Creadores] La abuela de Pipe Bueno olvidó que Luisa Fernanda W es la esposa de su nieto y ella explicó qué pasó: “Tiene momentos” - Infobae** — 29/12/2026 12:38 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMijAJBVV95cUxOM2E1QWNyOU5zbFNvYWxwbzFnY3gxQVVmaS03ZWF6cW93TTFiNjk2Z25JZVlid3BKNG5kakdpVkVubzhOVno0N0pDUTl2bjFTNjItd1ZYMWFGdDY1QTU3OTlxM1Y4Wm1BWlZ5SnpKd19VVWRtVTRjUkpoRm14alAxOHktSWFXd0R5RW9Db2w5YjRyYUVRUkxEY3NGMVVLMTBNcWhpLTZ1N05nYklxZ3RRb3dGSlR6UmpmRkVjU184OTFlRVhmNTdNemx2SnlPM0pjcS1DNkxMZHNzUVZpbVNXQ0J4OFBFVzlXZlJDNEhTSm81V1J1ZWNzNG5WNkFwUGU5Uzc2N181Zy1LTDJL0gGMAkFVX3lxTE4zYTVBY3I5TnNsU29hbHBvMWdjeDFBVWZpLTdlYXpxb3dNMWI2OTZnbkllWWJ3cEo0bmRqR2lWRW5vOE5WejQ3SkNROXZuMVM2Mi13VlgxYUZ0NjVBNTc5OXEzVjhabUFaVnlKekp3X1VVZG1VNGNSSmhGbXhqUDE4eS1JYVd3RHlFb0NvbDliNHJhRVFSTERjc0YxVUsxME1xaGktNnU3TmdiSXFndFFvd0ZKVHpSamZGRWNTXzg5MWVFWGY1N016bHZKeU8zSmNxLUM2TExkc3NRVmltU1dDQng4UEVXOVdmUkM0SFNKbzVXUnVlY3M0blY2QXBQZTlTNzY3XzVnLUtMMks?oc=5)
 - **[Creadores] Aida Victoria sorprendió a todos al revelar que será mamá nuevamente: "Mis navidades llenas de niños" - LOS40** — 29/12/2026 08:37 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiywFBVV95cUxNUUVEMTJLdlVfdnN4cFJGQVBNcEdFMFRrNU9Fb19sN2lxa0lsRUZSdFhzNXpIZVJpNmk2aVNBVnB0Mi1GNk5zQTh3Wmh4TlRGZ05YUVlrajhObWc4aVRlUzlWdEVlc3E3OXFoYjdtUVBTcDJXcElLUWg0dG9oNUh4dFZ0Z3NqRzQ1eHBnODNyTWI1dy1MUHh2aUo3cFJQOVhEck9vUVB3NUFmSW15ZGZDbGV4cGFGUTFRbF9kWUJFd09SN2twV1ZsSUZpVdIB3wFBVV95cUxPS19uUXBOVE1KLVlsdmF0djc4dHppendTMzBQeFY2Vm5SYUsyYllaYS13cTZIMkIyVlJMTFIxSUIxZmY5LWc4Vk0xM3c1NENxTEhJbkRONFFxWjJjbjQ5eHloMkVoSUo5VUd4VnRKbThRNktaYVRiSDRjV3E3ZWwzS1d6N2tXRVBxNEN6a0M2aTJCMmRUNWd1VEtUd1BKQXVReGZ6ZVJQXzlhNklqd0NRUFhCYlBSd1QwbEJ0bG9XSHBsTzBmR2JHUHZxMU1nNXdNb3U4QnpTcnAxaWt1anhz?oc=5)
 
