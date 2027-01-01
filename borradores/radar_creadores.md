@@ -1,6 +1,6 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 31/12/2026 09:32 PM (hora de Colombia)
+Actualizado: 01/01/2027 07:23 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
 Clips incluidos: 6.
@@ -21,57 +21,57 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2, Emergente
 - Puntaje heurístico de interés: 3
 - Enlace directo: https://www.youtube.com/watch?v=eGsgYLLtKE8
 
+### EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER* | REYDELACITY
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Reydelacityclips
+- Creador relacionado en el título: Rey de la City
+- Canal que publico: Reydelacityclips
+- Publicado: 30/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 1.904
+- Puntaje heurístico de interés: 2
+- Enlace directo: https://www.youtube.com/watch?v=ZSxOExIAgwc
+
 ### REACCIONANDO A MUSICA NUEVA, DRILL Y TRAP *LAJA SIGUE PRENDIDO*| REY DE LA CITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
-- Publicado: 30/12/2026 07:00 PM
+- Publicado: 31/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 220
+- Vistas reportadas por YouTube: 248
 - Puntaje heurístico de interés: 1
 - Enlace directo: https://www.youtube.com/watch?v=3tU7bOcl_PY
-
-### HACIENDO NUEVOS EMOTES CON CHAT GPT PARA LOS STREAMS| REYDELACITY
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
-- Publicado: 30/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 106
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=Jl1OPX8ndDQ
-
-### 30 DIBUJOS y mi chat tiene que adivinarlos | Directo completo
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: KYO 京
-- Canal que publico: KYO 京
-- Publicado: 31/12/2026 10:00 AM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=yC8r06o0e_o
-
-### MI PRIMERA BATALLA de TikTok | Directo completo
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: KYO 京
-- Canal que publico: KYO 京
-- Publicado: 31/12/2026 10:00 AM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 3
-- Puntaje heurístico de interés: 0
-- Enlace directo: https://www.youtube.com/watch?v=dwMxuqbHcMQ
 
 ### TikTok me RESTRINGIÓ el live y no sé por qué | Streamer colombiano
 - Categoria: Emergente por verificar
 - Creador/canal detectado: Emergente: KYO 京
 - Canal que publico: KYO 京
-- Publicado: 30/12/2026 07:00 PM
+- Publicado: 31/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 8
+- Vistas reportadas por YouTube: 9
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=5APFB03VPIQ
+
+### ¿Quiénes son LOS VIAJEROS del Nexus? | Streamer colombiano
+- Categoria: Emergente por verificar
+- Creador/canal detectado: Emergente: KYO 京
+- Canal que publico: KYO 京
+- Publicado: 31/12/2026 07:00 PM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 10
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=HSNvnEBIKwE
+
+### 30 DIBUJOS y mi chat tiene que adivinarlos | Directo completo
+- Categoria: Emergente por verificar
+- Creador/canal detectado: Emergente: KYO 京
+- Canal que publico: KYO 京
+- Publicado: 31/12/2026 09:00 AM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 3
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=yC8r06o0e_o
 
 ## Borradores de copy para clips (revisar antes de publicar)
 
@@ -87,6 +87,16 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=eGsgYLLtKE8
 
+### EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER* | REYDELACITY
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER* | REYDELACITY
+- **Texto en pantalla:** EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=ZSxOExIAgwc
+
 ### REACCIONANDO A MUSICA NUEVA, DRILL Y TRAP *LAJA SIGUE PRENDIDO*| REY DE LA CITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
@@ -97,15 +107,25 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=3tU7bOcl_PY
 
-### HACIENDO NUEVOS EMOTES CON CHAT GPT PARA LOS STREAMS| REYDELACITY
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
+### TikTok me RESTRINGIÓ el live y no sé por qué | Streamer colombiano
+- **Gancho A:** ¿Ya habías visto este momento de Emergente: KYO 京? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** HACIENDO NUEVOS EMOTES CON CHAT GPT PARA LOS STREAMS| REYDELACITY
-- **Texto en pantalla:** HACIENDO NUEVOS EMOTES CON CHAT GPT PARA LOS STREAMS| REYDELACITY
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=Jl1OPX8ndDQ
+- **Gancho C:** Un momento para revisar del contenido de Emergente: KYO 京.
+- **Título sugerido:** TikTok me RESTRINGIÓ el live y no sé por qué | Streamer colombiano
+- **Texto en pantalla:** TikTok me RESTRINGIÓ el live y no sé por qué | Streamer colombiano
+- **Descripción:** Fragmento relacionado con Emergente: KYO 京. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
+- **Fuente original:** https://www.youtube.com/watch?v=5APFB03VPIQ
+
+### ¿Quiénes son LOS VIAJEROS del Nexus? | Streamer colombiano
+- **Gancho A:** ¿Ya habías visto este momento de Emergente: KYO 京? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de Emergente: KYO 京.
+- **Título sugerido:** ¿Quiénes son LOS VIAJEROS del Nexus? | Streamer colombiano
+- **Texto en pantalla:** ¿Quiénes son LOS VIAJEROS del Nexus? | Streamer colombiano
+- **Descripción:** Fragmento relacionado con Emergente: KYO 京. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
+- **Fuente original:** https://www.youtube.com/watch?v=HSNvnEBIKwE
 
 ### 30 DIBUJOS y mi chat tiene que adivinarlos | Directo completo
 - **Gancho A:** ¿Ya habías visto este momento de Emergente: KYO 京? 👀
@@ -116,26 +136,6 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Descripción:** Fragmento relacionado con Emergente: KYO 京. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
 - **Fuente original:** https://www.youtube.com/watch?v=yC8r06o0e_o
-
-### MI PRIMERA BATALLA de TikTok | Directo completo
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: KYO 京? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: KYO 京.
-- **Título sugerido:** MI PRIMERA BATALLA de TikTok | Directo completo
-- **Texto en pantalla:** MI PRIMERA BATALLA de TikTok | Directo completo
-- **Descripción:** Fragmento relacionado con Emergente: KYO 京. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=dwMxuqbHcMQ
-
-### TikTok me RESTRINGIÓ el live y no sé por qué | Streamer colombiano
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: KYO 京? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: KYO 京.
-- **Título sugerido:** TikTok me RESTRINGIÓ el live y no sé por qué | Streamer colombiano
-- **Texto en pantalla:** TikTok me RESTRINGIÓ el live y no sé por qué | Streamer colombiano
-- **Descripción:** Fragmento relacionado con Emergente: KYO 京. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=5APFB03VPIQ
 
 ## Noticias y contexto
 
