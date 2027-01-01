@@ -1,36 +1,25 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 31/12/2026 03:49 PM (hora de Colombia)
+Actualizado: 31/12/2026 09:32 PM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 7.
-Noticias recientes: 7.
-Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2, Emergente por verificar: 4.
+Clips incluidos: 6.
+Noticias recientes: 6.
+Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2, Emergente por verificar: 3.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
 
-### El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
+### WestCOL repasa los momentos virales de su año y sus streams con La Ganga
 - Categoria: Clip de terceros
-- Creador/canal detectado: Lonche de Huevito
-- Canal que publico: El Recopilador
-- Publicado: 29/12/2026 07:00 PM
+- Creador/canal detectado: Westcol
+- Canal que publico: La Bóveda de West
+- Publicado: 31/12/2026 10:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 149
+- Vistas reportadas por YouTube: 0
 - Puntaje heurístico de interés: 3
-- Enlace directo: https://www.youtube.com/watch?v=p9NhmKt4EZ0
-
-### EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER* | REYDELACITY
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Reydelacityclips
-- Creador relacionado en el título: Rey de la City
-- Canal que publico: Reydelacityclips
-- Publicado: 30/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.322
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=ZSxOExIAgwc
+- Enlace directo: https://www.youtube.com/watch?v=eGsgYLLtKE8
 
 ### REACCIONANDO A MUSICA NUEVA, DRILL Y TRAP *LAJA SIGUE PRENDIDO*| REY DE LA CITY
 - Categoria: Cuenta de clips
@@ -39,19 +28,20 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2, Emergente
 - Canal que publico: Reydelacityclips
 - Publicado: 30/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 175
+- Vistas reportadas por YouTube: 220
 - Puntaje heurístico de interés: 1
 - Enlace directo: https://www.youtube.com/watch?v=3tU7bOcl_PY
 
-### He was fired during the pandemic… and with his severance pay, he became the most-watched streamer...
-- Categoria: Emergente por verificar
-- Creador/canal detectado: Emergente: La Línea de Tiempo
-- Canal que publico: La Línea de Tiempo
-- Publicado: 29/12/2026 07:00 PM
+### HACIENDO NUEVOS EMOTES CON CHAT GPT PARA LOS STREAMS| REYDELACITY
+- Categoria: Cuenta de clips
+- Creador/canal detectado: Cuenta de clips: Reydelacityclips
+- Creador relacionado en el título: Rey de la City
+- Canal que publico: Reydelacityclips
+- Publicado: 30/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1.173
-- Puntaje heurístico de interés: 2
-- Enlace directo: https://www.youtube.com/watch?v=845tb-o8QjI
+- Vistas reportadas por YouTube: 106
+- Puntaje heurístico de interés: 0
+- Enlace directo: https://www.youtube.com/watch?v=Jl1OPX8ndDQ
 
 ### 30 DIBUJOS y mi chat tiene que adivinarlos | Directo completo
 - Categoria: Emergente por verificar
@@ -59,7 +49,7 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2, Emergente
 - Canal que publico: KYO 京
 - Publicado: 31/12/2026 10:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1
+- Vistas reportadas por YouTube: 3
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=yC8r06o0e_o
 
@@ -69,7 +59,7 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2, Emergente
 - Canal que publico: KYO 京
 - Publicado: 31/12/2026 10:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 1
+- Vistas reportadas por YouTube: 3
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=dwMxuqbHcMQ
 
@@ -79,7 +69,7 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2, Emergente
 - Canal que publico: KYO 京
 - Publicado: 30/12/2026 07:00 PM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 7
+- Vistas reportadas por YouTube: 8
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=5APFB03VPIQ
 
@@ -87,25 +77,15 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2, Emergente
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
 
-### El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
-- **Gancho A:** ¿Ya habías visto este momento de Lonche de Huevito? 👀
+### WestCOL repasa los momentos virales de su año y sus streams con La Ganga
+- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Lonche de Huevito.
-- **Título sugerido:** El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
-- **Texto en pantalla:** El dúo más divertido de Kick: Mejores momentos de Lonche y Willito
-- **Descripción:** Fragmento relacionado con Lonche de Huevito. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Gancho C:** Un momento para revisar del contenido de Westcol.
+- **Título sugerido:** WestCOL repasa los momentos virales de su año y sus streams con La Ganga
+- **Texto en pantalla:** WestCOL repasa los momentos virales de su año y sus streams con La Gan
+- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=p9NhmKt4EZ0
-
-### EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER* | REYDELACITY
-- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
-- **Título sugerido:** EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER* | REYDELACITY
-- **Texto en pantalla:** EL MEJOR PARTY DE PUERTO RICO EN LLOREN TORRES‼️ *YOVNG CHIMI, SLAYTER
-- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=ZSxOExIAgwc
+- **Fuente original:** https://www.youtube.com/watch?v=eGsgYLLtKE8
 
 ### REACCIONANDO A MUSICA NUEVA, DRILL Y TRAP *LAJA SIGUE PRENDIDO*| REY DE LA CITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -117,15 +97,15 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
 - **Fuente original:** https://www.youtube.com/watch?v=3tU7bOcl_PY
 
-### He was fired during the pandemic… and with his severance pay, he became the most-watched streamer...
-- **Gancho A:** ¿Ya habías visto este momento de Emergente: La Línea de Tiempo? 👀
+### HACIENDO NUEVOS EMOTES CON CHAT GPT PARA LOS STREAMS| REYDELACITY
+- **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
 - **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Emergente: La Línea de Tiempo.
-- **Título sugerido:** He was fired during the pandemic… and with his severance pay, he became the most-watched streamer...
-- **Texto en pantalla:** He was fired during the pandemic… and with his severance pay, he becam
-- **Descripción:** Fragmento relacionado con Emergente: La Línea de Tiempo. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
-- **Fuente original:** https://www.youtube.com/watch?v=845tb-o8QjI
+- **Gancho C:** Un momento para revisar del contenido de Rey de la City.
+- **Título sugerido:** HACIENDO NUEVOS EMOTES CON CHAT GPT PARA LOS STREAMS| REYDELACITY
+- **Texto en pantalla:** HACIENDO NUEVOS EMOTES CON CHAT GPT PARA LOS STREAMS| REYDELACITY
+- **Descripción:** Fragmento relacionado con Rey de la City. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
+- **Fuente original:** https://www.youtube.com/watch?v=Jl1OPX8ndDQ
 
 ### 30 DIBUJOS y mi chat tiene que adivinarlos | Directo completo
 - **Gancho A:** ¿Ya habías visto este momento de Emergente: KYO 京? 👀
@@ -164,8 +144,7 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **[Creadores] “La Liendra” trató de llevar regalos al barrio donde nació en La Tebaida, Quindío, pero no pudo ir por amenazas y extorsiones: “No quise pagar vacuna” - Infobae** — 31/12/2026 09:32 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMilwJBVV95cUxQelNuQXh6cEZJRTdwOHZySmFFNEdwWWltUXVLcHFtQk5uaWQ4bTZNc1B2RF9HNGc3WWc1dHBoU1JNaVlCR05LRk5MMUl3dE0zbnUxMGFkWFdrcXQ2Z0RuYVhOdDJYdUtXdE8ycVZxdVNKbTU3VFFzQ2stcVNmZWVhSXhZU2s0dklUeWZFSm1Rby1fOXN2OF8xVk1FTy1ZamZZMmVmOW1pZ1ZJM2YtT2ctWkthZmw4ck5vVHVpMUp6cVhVNTlpbHNnX2dtZTVBaEVjQnd4UDhKQ21pVVM1QkN4ckZQeDNHeHpqaE1GQXJRbHIxa05iMG01Y3hwb0xWem5aZ2liWEFVdmd5TTlFSEdQVkMwNXA2UFXSAbICQVVfeXFMTjFhZTFCWjR3bVZONm15X2REUGhnUGJxc19lZnZOaGZHbDVLQWV2dDJBck9fTnlTVGhZQkxhemlSak1KYzZnb0p0cEJaNC1yc21WVU0tX244X2VFR3N0T2VOeHJQYmx6WWRCZjA5Qk5TWmxEY25SejZPTnJzR1RxMVhmdjI2WkpRUHV3d2d2bjV0WlZ0blY3aksyWl96LUphbW1Xc0N0Rmo0aE95MGZuWExYdnk2MUR2SmpoYjZWVDUzd1FpZWFJdnBPaTdKYmZrZkFUU0MtcE9uaC03bnE0aDcwRUhFT3hZeGo1Smx1cU01Rld3TUFBMXJNTzlEMXN5cFRmYjYzaUVFUnN3cXRkYXlrc1JSUHFPUmRjQVhVT2U3RVdyVFdEc1ctaFNpQWRzZzdR?oc=5)
 - **[Creadores] Yeferson Cossio advirtió que terminaría su transmisión si le enviaban regalos que no le gustaran: esto fue lo que lo llevó a cumplir su amenaza - Infobae** — 30/12/2026 01:35 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMilgJBVV95cUxOcTE5YUlpbE1VaDZxOW1oaUN6ejFZd295bkNyWXRpODNlOW9kMWpuYzAwa3B6UENwa1BTYW9Bb3pkV1V1MzVHaWN6YXJmcThKdXY1cDFPUnlwM3Y1MTRuNzBRcmU1Qkc5Y2czcS1aT1NoMVNiNE4yX0dxWHJfUUhjUi1XXzNrazYyMG1lRlhYZnVCb24yTlRlZ1NHQUlvbFJmRUVOVFk1MnIyU0pLcDJsVTVJRThCSmVsdEc2S19uME5nbUNsSkxwVUUyLUl6LVA1YXU5eHR1ZFd6NTA0czJqSjNvUFVwMldqREhLcUlEMkd1c1JEVTZxR0JMeGt5U1l1em4xbGdWWUVTMzVhcWVnTW43enRWQdIBsAJBVV95cUxORGJZT1pncU1DNWtaeXNlRXFvOGNrQTdoUG9yNU9uOVFOVWJMVmJvaFU4SWtIMlJfV0p1ak81RjNreEp1N3JQMXBuZGhsMW1sdTUzSWw2LUxZM29ZTk9nQm9YMkJHbU5BaGVvV2ZQck4zbjZ6dWV4SV9ncE9BU1dUVWdzcVd5Zm5SVm53aFJPeXhWN1VrM1NOSFJjNWRFMG1uQjQtZXpKdHk2Smw0N1h5VHZRY1N4c1RmZ3djdWFkN280aDBWUGZZamhoWkFPM0lIZUhhZW5Dbk00eE5CN2dSejJMQkhGbzBwLW54Vm0xRmQwQ0NsRmQzOHV3c21CQ1JVTVlHOGlFN1Z6QXlZY3B2RzZrREhXRFZRVTFDTmlncDZpR1ZtWTFiX0JFZWpiOTFN?oc=5)
 - **[Creadores] Westcol tiene a Abelardo agendado como «el chaleco» y no pudo grabar sus 24 horas en la cárcel - Minuto30** — 30/12/2026 11:37 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Vc1VTRmlHRUtwXzFtS1VvR0hRM3RaNnhfbkpNT0RUYVdDWE9zOENyUndXdVJPRU13MGsyUVJRUmdJOHY4cVVLbWthM1BwQ2IxTFhJU1Iyd1FodGNyeXZNUTZSZWc2bUk2TG5oZ0VNOERTY2VJbkZpZEFxOVN6cjA?oc=5)
-- **[Creadores] “Ese tipo cambió todo”: Westcol destaca gestión de De La Espriella en las cárceles - Chica Noticias** — 30/12/2026 09:51 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMid0FVX3lxTE9jRFN5TXEtYXE4LXk2enVMcUNFaUFnaDRVZU1ySmRZSmhlX1pULXEtYTN5WWVod2l2NE14VTVKX1dTQUpkSUFmek9mZm9JV2tHSmR3U2w3VnlkMnAxeU4yUEFhRGlZWEd1Z24zTWctZ2lOdzI5MXFv?oc=5)
-- **[Creadores] Yina Calderón lanzó dura advertencia al Inpec por el traslado de 'Epa Colombia' a Armenia - Minuto60** — 29/12/2026 07:12 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdlRXb1BpR2ExZzhmaS00VXA0a19EWHd0TG9IVEJtN2JWWEItYzFxanA3a3BFaFRWVFFiQXlucHRtM2ZsNWZKcWk3WjZEeVBwcVdnYWV6MXNWTzhscUFYcTdrU042TWQwa2JlTl9paU9hd3pYYnZtSk9uRFlTVElXbDhETXZnTFlYYzI3SVVQWkdOV2VKekZwaEktdHppOVBSdGc?oc=5)
+- **[Creadores] Westcol reveló en vivo lo que Abelardo De La Espriella ha hecho en las cárceles: contó cómo lo guardó en su celular - Revista Semana** — 30/12/2026 09:03 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPckVLZWpjbk53RUZsXzRuc0pSbEpqR1JPYl9pUWc0ZXlNVDlqZVdRWkJhSjdXeGJuSnBFUGRNU0JuVm9UelRxNmJsSjdIbk9WdnhKb3llS1hDb0FnZmFFNzZnVFNSV1NYUXpIU0VKbjlOdmd3VzR5ZXYxcnh4MDdpRkJpcEx5UE9ybW1wdkdER0Q4S0dkdXBXMTUxOEFwb2o0Z3ZwTlNsU1FOeS1OMTdwZzlNaWhncWU2a3JkTEdlclRfSlJiWWQ5N2FiVUpXLWpraFNIb2VNQVZsU29GSEZmaDd2cVpLWEJBMjQ3U0NOaUMyZ9IB9wFBVV95cUxQTTBIUXhJd2lYQjdFUHdCWDltWTFHd2lwWkExbS1EX2VRSDR2SHJDY1F1NmJIejVrTVZVcjJLOEJ0NWY2ZEFkc0tXTFZyc185R3FHZHJUV2lKOTRfTWhXcm5sMDRoenRYVVZGTjUySHhZNU5QYXJmOF9wYVIzenNCSm1RNlJWZi1DRlBJS0g0WU5MaXNoQ3FidVQteDZrQXZZMGpUdmRlcllNUUU3WjRENGlnSjNZWjJ2VmphZVFzelYwcGY2QW1TcGJUS0NjbjRYWHpLME84dGFnalpqSmpKWnNFZGlvUHZZYlYxdWcyRmFaUWhNaHpV?oc=5)
 
 ## Creadores principales vigilados
 
