@@ -1,45 +1,24 @@
 # Radar automatico de creadores y clips
 
-Actualizado: 01/01/2027 09:30 PM (hora de Colombia)
+Actualizado: 02/01/2027 06:13 AM (hora de Colombia)
 
 Ventana objetivo: ultimas 48 horas.
-Clips incluidos: 5.
-Noticias recientes: 0.
-Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2, Emergente por verificar: 2.
+Clips incluidos: 4.
+Noticias recientes: 6.
+Distribución por categoría: Cuenta de clips: 1, Emergente por verificar: 2, Influencer de respaldo: 1.
 
 > Radar basado en metadatos publicos. Verifica cada enlace y los derechos antes de publicar.
 
 ## Clips y Shorts candidatos de YouTube
-
-### WestCOL repasa los momentos virales de su año y sus streams con La Ganga
-- Categoria: Clip de terceros
-- Creador/canal detectado: Westcol
-- Canal que publico: La Bóveda de West
-- Publicado: 31/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
-- Puntaje heurístico de interés: 3
-- Enlace directo: https://www.youtube.com/watch?v=eGsgYLLtKE8
-
-### 😂 WESTCOL EN SU ÚLTIMO STREAM DEL AÑO: TIPS PARA EL 2027, ROBOTS Y MÁS | MEJORES MOMENTOS
-- Categoria: Cuenta de clips
-- Creador/canal detectado: Cuenta de clips: Clips_nemi tho
-- Creador relacionado en el título: Westcol
-- Canal que publico: Clips_nemi tho
-- Publicado: 31/12/2026 07:00 PM
-- Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 0
-- Puntaje heurístico de interés: 3
-- Enlace directo: https://www.youtube.com/watch?v=plpiGLgxGb4
 
 ### REACCIONANDO A THE GREFG EN RD | REYDELACITY
 - Categoria: Cuenta de clips
 - Creador/canal detectado: Cuenta de clips: Reydelacityclips
 - Creador relacionado en el título: Rey de la City
 - Canal que publico: Reydelacityclips
-- Publicado: 01/01/2027 12:00 PM
+- Publicado: 01/01/2027 11:00 AM
 - Fuente: YouTube / yt-dlp
-- Vistas reportadas por YouTube: 60
+- Vistas reportadas por YouTube: 112
 - Puntaje heurístico de interés: 1
 - Enlace directo: https://www.youtube.com/watch?v=0a_Q8NPUJqU
 
@@ -63,29 +42,19 @@ Distribución por categoría: Clip de terceros: 1, Cuenta de clips: 2, Emergente
 - Puntaje heurístico de interés: 0
 - Enlace directo: https://www.youtube.com/watch?v=dwMxuqbHcMQ
 
+### Today's Bounty⁉️ A Whole Bag of Fried Tofu Tossed Out, Plenty of Cassava Leaves
+- Categoria: Influencer de respaldo
+- Creador/canal detectado: JuanDa
+- Canal que publico: Juanda Carlos Mariles
+- Publicado: 02/01/2027 01:00 AM
+- Fuente: YouTube / yt-dlp
+- Vistas reportadas por YouTube: 13.091
+- Puntaje heurístico de interés: 4
+- Enlace directo: https://www.youtube.com/watch?v=FN_CnmLe5TQ
+
 ## Borradores de copy para clips (revisar antes de publicar)
 
 Los textos son propuestas iniciales basadas solo en el título y los metadatos. Verifica el contenido real, evita sacar frases de contexto y publica únicamente con derechos o permiso.
-
-### WestCOL repasa los momentos virales de su año y sus streams con La Ganga
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** WestCOL repasa los momentos virales de su año y sus streams con La Ganga
-- **Texto en pantalla:** WestCOL repasa los momentos virales de su año y sus streams con La Gan
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=eGsgYLLtKE8
-
-### 😂 WESTCOL EN SU ÚLTIMO STREAM DEL AÑO: TIPS PARA EL 2027, ROBOTS Y MÁS | MEJORES MOMENTOS
-- **Gancho A:** ¿Ya habías visto este momento de Westcol? 👀
-- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
-- **Gancho C:** Un momento para revisar del contenido de Westcol.
-- **Título sugerido:** 😂 WESTCOL EN SU ÚLTIMO STREAM DEL AÑO: TIPS PARA EL 2027, ROBOTS Y MÁS | MEJORES MOMENTOS
-- **Texto en pantalla:** 😂 WESTCOL EN SU ÚLTIMO STREAM DEL AÑO: TIPS PARA EL 2027, ROBOTS Y MÁS
-- **Descripción:** Fragmento relacionado con Westcol. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
-- **Hashtags:** #StreamersColombia #ClipsColombia #CreadoresColombianos #EnDirecto
-- **Fuente original:** https://www.youtube.com/watch?v=plpiGLgxGb4
 
 ### REACCIONANDO A THE GREFG EN RD | REYDELACITY
 - **Gancho A:** ¿Ya habías visto este momento de Rey de la City? 👀
@@ -117,9 +86,24 @@ Los textos son propuestas iniciales basadas solo en el título y los metadatos. 
 - **Hashtags:** #StreamerEmergente #StreamersColombia #ClipsColombia #GamingColombia
 - **Fuente original:** https://www.youtube.com/watch?v=dwMxuqbHcMQ
 
+### Today's Bounty⁉️ A Whole Bag of Fried Tofu Tossed Out, Plenty of Cassava Leaves
+- **Gancho A:** ¿Ya habías visto este momento de JuanDa? 👀
+- **Gancho B:** Mira este fragmento y cuéntanos qué opinas 👇
+- **Gancho C:** Un momento para revisar del contenido de JuanDa.
+- **Título sugerido:** Today's Bounty⁉️ A Whole Bag of Fried Tofu Tossed Out, Plenty of Cassava Leaves
+- **Texto en pantalla:** Today's Bounty⁉️ A Whole Bag of Fried Tofu Tossed Out, Plenty of Cassa
+- **Descripción:** Fragmento relacionado con JuanDa. Revisa el contexto completo en la fuente original y deja tu opinión con respeto. Publicar solo si tienes permiso o autorización para usar el material.
+- **Hashtags:** #InfluencersColombia #CreadoresColombianos #ClipsColombia
+- **Fuente original:** https://www.youtube.com/watch?v=FN_CnmLe5TQ
+
 ## Noticias y contexto
 
-No se encontraron noticias recientes en Google News RSS.
+- **[Creadores] Kris R acusó a WestCol de infidelidad en pleno concierto: "me dejaste como un infiel otra vez" - LOS40** — 01/01/2027 05:22 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUEJENERsVHdmWEpNN0Q1QmhXTGpFR1ZaS3BTdmRDdmItbE8xWVdfNlB5UnlBWlQ0V0NXRXpDMHctbHNQWlZSR25sUkw5MDdQMjJMYkNycWtKWXFOMkI1RkV3Rnc2Ml9yaXBkZF9va3E5aHE3UWJrVElmaGszbWxSeFVnOXBMdHJpU3JQc21oeGJNQ0lmWGc4SkRGOWZoeWJGNVEtMVo3bmJVN2lMaWpsRWc4enEtcDR4WHZheGpsSUlrQdIB1gFBVV95cUxPTlR2R1FobUNsR2drN3M5S2lHdlVFQ25GSE5LeFRhY0ttQmdwcGE0T1lFTUdON2lYXzYyWTF4elFweW5uS0xJOUVPMDM2ekhpMERveHgwVy1xU3g3MFNVM3J2Qy1US2dDSXFZaC1pWUlVbmtmdVNtV29NYVRfZ05qa003WDViUWdvQjhRVEZPTXlEME5zWUpmWHJ5VEZ5bDNSamRCMjZXRWFkT1YyMXV5UW5ORENWczhzVllWa3JzS3hUNWZxSGF4dUJRcnpINEJmNzZjWjFn?oc=5)
+- **[Creadores] La verdad detrás de las fotos de Carolina Gómez y Yeferson Cossio ¿Volvieron? - LOS40** — 01/01/2027 03:23 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjEtTVZJSDFTc0wwQm1MSlFPN1N4M3psUVVuU3Bfdm9YWWpoX3R5S04tdVRtdFBsbGppSExoVlJmalVnX0pnWEJkam52b0xYdENqMHZuOWJ4eERFMXllZXRYYnFpLU42c1ZLTGJBem9sYTZCQ1JUd2hHWWxRN0ttUlQ1N2lQOVlVeGdRVjE4aFc1MU56NDNRUlFNdjR2WVhnUGI0LTRhMmNOblF60gHAAUFVX3lxTE5HbzB2MUNINjJtT2NIOHF3eDRIVHRGRHpQSWlsZ2RwODdKY0ZWQXBOU0o0SHJxU0NKMG81RXRnR1duMnJHUGV5RVR6bEVULTE0Qm5HZDBfTW9XTUdDQURXWGVoMTc0U3h4VEpPUjk4QzFka3ZNMXFaR1JJN0EzOU9yaGMyQVhzNEhlc2JPemJDOWt3ODBMbUNMbjBZRWJwR0pHSUxibUdURURvUXJmQV84YkllM1JtZjBCSnJmT1c0LQ?oc=5)
+- **[Creadores] La Liendra accidentalmente sufrió una lesión que le requirió atención médica - Uruguay Al Día** — 01/01/2027 09:36 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFNXYjVRVmlhZnVIdkxFVXdqNDhMMW92TUJzaGdldXlxQ2M3c2xVNF94V0cwYmx3eGpBcjd6VlFNYXRoYXdJNGsyOW9pNm1Wc203eFJTeU9QT1ZKdmdZX0F1bms0RzVnNlBtS3RkR3pEVFhKSS1uZW9wdTNGT3JGS0Y3X3FlZzAzcHpWaERfSnhaQ1IzaXlVcmg0cHc5c1IwTXRBN0dKMi0?oc=5)
+- **[Creadores] La Liendra preocupó a sus seguidores por accidente por el que tuvo que ser atendido: “Bonita forma de terminar el año” - Infobae** — 01/01/2027 08:42 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSDlQTGdSV0N6dnB2dzBFakFzZHJMNUNicmxDMHdYQl8xREtYYVJibVFBX2psTkFSem5sLVpNNkZQQnVzY2JvYUN1V3FIb01hWGxUZklwYm41X3Fib3hBNTVZeThzaHZtakVoa0xrYUZIcm1PN0JUTjhvY1M1bGc2TTZhaGU3NFVBTHY0ZjkxWjVFWG5fdElqLUJXMEVpazdERC1ieDRlNmtPY2NTTDk4SVNqeHJmWnFhRlFObkJJLVBJVmZ5U180UFA3N1FYWHB5VEtxczdFeW94OXFuNE11dDBfbDZhMy0wWC1vemZqei1rd9IBjAJBVV95cUxQVnRFM0NOMmpoZ1RnYUJNZGxDYWUySnlTWjU0Rzc1WllDQ1ZWa2c1MUFVR2xteHBFTVVsY2J0bHdJdGhlczhfRnMyM1FHUEZGbDdMbDRtWndRSWRhVnRMLUJleklnaDFRMzJLeF9UdllYd1pQM0NYbFdyVUMzWDRnY0l4SGZyLWpIZktqbF9QX3BRRmhLaDlRMk5KbElnYUEyYlI5cE1EUkR5R3hQQXlwRjVXYjU2Y2xBdmhZMHpBV3lTaTR2blpPUDJWZUVFME5yRzdRSWRrTGR0Z0lFaEUxMzc0anllaktfN2pyYlNJRlZJNVIzZnhIWmJiOXZGRGtKanhWbGdWLTlfdUN1?oc=5)
+- **[Creadores] De Luisa Fernanda W a Jhonny Rivera, estas fueron las bodas de famosos más sonadas de 2026, ¿cuál fue la mejor? - Colombia.com** — 31/12/2026 02:16 PM — [Abrir fuente](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOGZwcWM0U3ZzR2NUVmNnTnBMQnZNT203am9QZThZVzBuTTlBWDVaSGZYU0d1ckZsdDFQeV8tRDR4V0RRWWFoYzFIVXA1clhTUW5lTWE0UGh2Yng5aDF6NnBlMFRCcmdJVS1RYjZRMVIxTkJGNGR4ZHFuVHluZ2lFTWJPaGZfNVVUZTQweVl2YVd1Z3cydm1TeUVpaDRTeFdUb0ViNG94dUhURVVIZUN1amVsOXh3ZFFKRWdVS3BMU3VJV3FSUnl4b2t1cjI?oc=5)
+- **[Creadores] Luisa Fernanda W defendió a Pipe Bueno tras agarrón en plena presentación en la Feria de Cali: “A cualquiera se le hubiera agotado la paciencia” - Infobae** — 31/12/2026 10:52 AM — [Abrir fuente](https://news.google.com/rss/articles/CBMilAJBVV95cUxQOXJyUTE3TTNEX2RaanU5eXBJbGtmMHUyY0pEZ1lXcnY1UmRLRGY3MFJFZ1lsR3RDRkp6c0VOMU90RVRxcGlJRUw3TEpSZ3ljV1ZjNURjX0dmclR5TDh5RXNQUzFNejhDQ1VsRWoyLXhmamI0WHFtNGwxQ0JGRjl5SEprRGlDQjFpSThFSjdtR1EtUmNZaFZ6RV9KbWNqaFBTWlBuaGFUbnRqZ0RLdElBNnlXY2hXTWlDclIzRWtsd2pEZ2tqX0liX3FmSWMyZnRQaTctYURucUVPcnJTVnZReU16TTVxM0NUSjY5SXdQWHRCd2FBT3FVUVZoNl9Pc2lpa29YUm9jU2dEYTRKNXFKRWlyZ2LSAa8CQVVfeXFMTzhFNzhzOW9uNV9zR1VpRXR3LU9hcmdTOTdRdGdCTHc0MmEyZ0lTVlRxcEhKVmg0bG1yOU95V1RPWFd4ZFFFaDZoM0lfVEhkLXNQaEZFbTE2T2FaUzE0YlpIYTF1MjVPTlFXbkJtcU9ObDVYUHFhY1cxVDlCdGQxZjdta2IzV204SWwxbWJlMm14RHlSWEhWSVJ4OWJLMERYQk5BVndyT3ZjMW1RdDN6R0h1S2R5VVd1WEIxcWFVY3FwTnF2VEZyVlYwbk1ZNkl2QVQ3UUw2eTljcXVSNmNOZ0hEZmJmV0IxNUJZTXpGbWhnbmw3XzdLMXV0VG1JcVNORXBDdVREbXJ3d3JXcm5nME41MXRZYVhzWC1PbHdNYmpsSGdOSG93TWczdHFyRUpB?oc=5)
 
 ## Creadores principales vigilados
 
